@@ -117,6 +117,7 @@ main:has([data-on="answer"]:not([hidden])) { padding-bottom: 1.5rem; }
 #still:not([hidden]) + form:has(#choices:not([hidden])) { .count { font-size: 1.9rem; height: 1.9rem; } legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } fieldset { gap: .3rem; } #choices span { min-height: 2.3rem; font-size: .9rem; } .last { margin-top: .6rem; } }
 #answer:has(#choices:not([hidden])) .last { grid-template-columns: 1fr; margin-top: .9rem; }
 #answer .last { display: grid; grid-template-columns: 1fr 1.25fr; gap: .9rem; align-items: end; }
+#answer .last label { white-space: nowrap; } /* a long year label widens its column instead of pushing the button down */
 #answer .last .key { margin-bottom: 0; }
 #answer input:disabled { background: #ffffff90; opacity: 1; -webkit-text-fill-color: var(--ink); }
 .gain { font-size: 4.6rem; line-height: 1; text-align: center; padding: .9rem 0; }
