@@ -2,6 +2,10 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.5.0 (2026-12-27)
+
+- **Changelog** on the main screen, at the bottom next to the legal notices: what changed in each version (in English).
+
 ## 2.4.1 (2026-12-27)
 
 - A crafted message from a phone could stop the server: it is now ignored.
@@ -31,30 +35,30 @@ The number comes from `package.json`. Every version published since 2.4.0 has it
 - The game no longer freezes when Deezer fails. The main screen says what happened, and "Play without Deezer" carries on: with film images and video clips if "Film & TV" is part of the game, back to the settings otherwise.
 - Any other clip that cannot be loaded can now be skipped.
 
-## 2.2.4 (26 December 2026)
+## 2.2.4 (2026-12-26)
 
 - The message shown when a clip does not start now stays until the clip plays, even when a phone joins or goes to sleep in the meantime.
 
-## 2.2.3 (26 December 2026)
+## 2.2.3 (2026-12-26)
 
 - When a clip does not start, the message that says so now stays on screen. It used to disappear at once.
 
-## 2.2.2 (26 December 2026)
+## 2.2.2 (2026-12-26)
 
 - The game keeps using Deezer for as long as it works. The README and the legal notices now add that another source of music will be looked for if Deezer closes this access.
 
-## 2.2.1 (26 December 2026)
+## 2.2.1 (2026-12-26)
 
 - The README and the legal notices now state that the game must only be played in private: at home, free of charge, among family and friends.
 - They also warn that Deezer's public API, which songs and film music depend on, may close in January 2027.
 
-## 2.2.0 (26 December 2026)
+## 2.2.0 (2026-12-26)
 
 - **Film and series titles are now in English everywhere**, except in the language they were made in: "The Godfather" on a French, Italian or Chinese device, "Intouchables" on a French one, "La casa de papel" on a Spanish one. Japanese series follow the same rule ("Grendizer", not "Goldorak").
 - The titles used in each country are still accepted as answers: "Le Parrain", "El padrino" and "Il padrino" all count.
 - 151 wrong answers are no longer accepted (characters, jokes, episodes, other films), such as "Mad" for "Scream 4". Common short names now count: "Albator", "Se7en", "Mesrine".
 
-## 2.1.0 (26 December 2026)
+## 2.1.0 (2026-12-26)
 
 - **Twelve languages**: English, French, Spanish, German, Italian, Portuguese, Indonesian, Russian, Arabic, Hindi, Simplified and Traditional Chinese. Each device follows its browser, and the language can be changed in the settings or on the phone's welcome page. Arabic is laid out from right to left.
 - Film and series titles are shown in the language of each device, and a correct answer counts in any of the twelve, including the titles used in Spain, Latin America, Portugal and Brazil.
@@ -67,25 +71,25 @@ The number comes from `package.json`. Every version published since 2.4.0 has it
 - Fixed: "The Woman in Red" was announced as a TV series.
 - The double-click launchers are gone. Past games of a copy started that way are in its `historique.json`.
 
-## 2.0.0 (25 December 2026)
+## 2.0.0 (2026-12-25)
 
 - The game is now called **Tubes & Bobines** and becomes free software (MIT License).
 - **macOS, Windows and Linux**: one file to double-click, which installs Bun if it is missing and opens the main screen.
 - Film images are loaded from TMDB during the game: the folder goes from 120 MB to 3 MB. 66 images replaced, "Star Trek Beyond" removed for lack of an image. 1,543 remain.
 - The address given to the phones is no longer that of a virtual machine, Docker or a VPN.
 
-## 1.2.1 (25 December 2026)
+## 1.2.1 (2026-12-25)
 
 - Videos: "Jumanji" removed (title readable on the box), other passages chosen for "The Blacklist" and "Riverdale" (creator in the credits). 743 remain: 609 films and 134 series.
 
-## 1.2.0 (25 December 2026)
+## 1.2.0 (2026-12-25)
 
 - **744 video clips**: 610 films and 134 series, all checked by reading the on-screen text automatically, then by eye.
 - Series on video: the first answer is the creator or an actor.
 - Lead actors completed for 1,100 images: "Jennifer Lawrence" is at last accepted for "The Hunger Games". Actors are listed in billing order.
 - The game goes on even if the past games cannot be saved.
 
-## 1.1.0 (25 December 2026)
+## 1.1.0 (2026-12-25)
 
 - **New difficulty levels.** Each title has a mark that combines its success on release (French sales, number ones, American chart) and its presence today in French playlists for blind tests, parties, weddings and karaoke, plus its streams. The five levels mean the same thing in every genre: "Easy" now only contains hits that everyone recognises.
 - 305 missing hits added ("Bohemian Rhapsody", "Voyage voyage", "Macarena"…).
@@ -97,7 +101,7 @@ The number comes from `package.json`. Every version published since 2.4.0 has it
 - The year only accepts digits.
 - Version number shown on the main screen and on the phones.
 
-## 1.0.0 (25 December 2026)
+## 1.0.0 (2026-12-25)
 
 First version saved in this repository: the game as it already ran.
 

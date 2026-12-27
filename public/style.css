@@ -171,6 +171,7 @@ select { font: 700 1.05rem/1.2 var(--type); color: inherit; background: #fff; bo
 .host #about { position: relative; height: 1.9rem; padding-inline: clamp(1rem, 2.4vw, 2.4rem); } #about button { font: 600 .85rem/1.3 var(--type); color: inherit; border: 0; padding: .2rem 0; background: none; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 #credits section + section { margin-top: .8rem; } #credits h3 small { font-size: 1rem; } #credits dl { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.2rem; margin: .6rem 0; } #credits dd { margin: 0; } #credits img { display: block; margin-top: .3rem; height: auto; }
 .legal { font-size: .95rem; } .legal h3 { font-size: 1.1rem !important; margin: .9rem 0 .15rem !important; } .legal h3:first-child { margin-top: 0 !important; } .legal p + p { margin-top: .4rem; }
+#about button + button { margin-inline-start: 1.5rem; } #changelog ul { list-style: disc; padding-inline-start: 1.2rem; }
 #gear { position: absolute; top: .9rem; inset-inline-end: clamp(.8rem, 1.6vw, 1.6rem); z-index: 5; border-radius: 14px; } #gear span { padding: .5rem; border-radius: 14px; } #gear svg { display: block; width: 1.65rem; height: 1.65rem; fill: var(--ink); fill-rule: evenodd; shape-rendering: crispEdges; }
 #settings input:not(#internet) { width: 100%; } .secret { -webkit-text-security: disc; }
 #settings .qr { display: block; width: 100%; max-width: 11.5rem; margin: .8rem auto 0; border-radius: 10px; } figcaption { text-align: center; font-weight: 700; margin-top: .2rem; } figure { margin: 0; }

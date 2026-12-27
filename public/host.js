@@ -256,7 +256,7 @@ function sendAccess() {
 }
 for (const id of ["#internet", "#password"]) $(id).addEventListener("change", sendAccess);
 $("#gear").addEventListener("click", () => $("#settings").showModal());
-$("#about button").addEventListener("click", () => $("#credits").showModal());
+for (const button of document.querySelectorAll("#about button")) button.addEventListener("click", () => $(`#${button.dataset.open}`).showModal());
 $("#settings").addEventListener("close", () => ($("#remote").open = false));
 for (const button of document.querySelectorAll("[data-sound]")) button.addEventListener("click", () => (audio.load(), video.load(), link.send("sound")));
 

@@ -256,6 +256,7 @@
   "error.busy": "Cloudflare ha recibido demasiadas solicitudes. Vuelve a intentarlo en unos minutos.",
   "error.program": "Falta el programa {program}. Para instalarlo: {how}",
   "credits": "Créditos y aviso legal",
+  "changelog": "Novedades",
   "credits.version": "Versión {version}",
   "credits.total": "{total} canciones, imágenes y vídeos",
   "credits.detail": "Canciones: {songs}. Música de cine y TV: {music}. Imágenes de películas: {images}. Clips de vídeo: {videos}.",

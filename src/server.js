@@ -460,13 +460,24 @@ function languageOf(request) {
 const count = (sort) => catalogue.filter((t) => (t.kind ? medium(t) : "song") === sort).length;
 const FACTS = { version, author, file: HISTORY, url: `${REPOSITORY}/issues`, n: MAX_PLAYERS, total: catalogue.length, songs: count("song"), music: count("music"), images: count("image"), videos: count("video") };
 
+// The main screen shows CHANGELOG.md as it is written (in English), without the note above the newest version.
+const CHANGELOG = esc(await Bun.file(new URL("CHANGELOG.md", ROOT)).text())
+  .replace(/^[\s\S]*?(?=^## )/m, "")
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+  .replace(/`(.+?)`/g, "<code>$1</code>")
+  .replace(/^## (.*)$/gm, "<h3>$1</h3>")
+  .replace(/^- (.*)$/gm, "<li>$1</li>")
+  .replace(/(<li>.*<\/li>\r?\n?)+/g, "<ul>$&</ul>")
+  .replace(/^(?!<|$)(.+)$/gm, "<p>$1</p>");
+
 // Pages are written in the device's language: each key in {{…}} becomes its sentence, and the scripts receive all the others.
 async function page(name, lang) {
   const html = (await Bun.file(new URL(`public/${name}`, ROOT)).text())
     .replace(/\{\{([\w.]+)\}\}/g, (_, key) => esc(say[lang](key, FACTS)).replace(FACTS.url, (url) => `<a href="${url}" target="_blank" rel="noopener">${url}</a>`))
     .replace("%LANG%", lang).replace("%DIR%", lang === "ar" ? "rtl" : "ltr")
     .replace("%LANGUAGES%", Object.entries(LANGUAGES).map(([code, own]) => `<option value="${code}" lang="${code}"${code === lang ? " selected" : ""}>${own}</option>`).join(""))
-    .replace("%TEXTS%", () => JSON.stringify(texts[lang]).replaceAll("<", "\\u003c"));
+    .replace("%TEXTS%", () => JSON.stringify(texts[lang]).replaceAll("<", "\\u003c"))
+    .replace("%CHANGELOG%", () => CHANGELOG);
   return new Response(html, { headers: { "content-type": "text/html;charset=utf-8", "cache-control": "no-cache" } });
 }
 

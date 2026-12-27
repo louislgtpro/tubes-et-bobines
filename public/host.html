@@ -111,7 +111,7 @@
 
 <button type="button" id="gear" class="key small cream" aria-label="{{settings}}" title="{{settings}}"><span><svg viewBox="0 0 11 11" aria-hidden="true"><path d="M4 0h3v2h1V1h2v2H9v1h2v3H9v1h1v2H8V9H7v2H4V9H3v1H1V8h1V7H0V4h2V3H1V1h2v1h1zM4 4v3h3V4z"/></svg></span></button>
 
-<footer id="about"><button type="button">{{credits.version}} · {{credits}}</button></footer>
+<footer id="about"><button type="button" data-open="credits">{{credits.version}} · {{credits}}</button><button type="button" data-open="changelog">{{changelog}}</button></footer>
 
 <dialog id="settings" aria-labelledby="settings-title">
   <form method="dialog"><h2 id="settings-title">{{settings}}</h2><button class="key small coral"><span>{{close}}</span></button></form>
@@ -175,6 +175,11 @@
     <h3>{{legal.contact}}</h3><p>{{legal.contactText}}</p>
     <p><small>{{legal.prevails}}</small></p>
   </section>
+</dialog>
+
+<dialog id="changelog" aria-labelledby="changelog-title">
+  <form method="dialog"><h2 id="changelog-title">{{changelog}}</h2><button class="key small coral"><span>{{close}}</span></button></form>
+  <section class="panel legal" lang="en" dir="ltr">%CHANGELOG%</section>
 </dialog>
 
 <dialog id="history" aria-labelledby="history-title">

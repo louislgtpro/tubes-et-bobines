@@ -55,6 +55,10 @@ test("access: the main screen stays reserved for this computer", async () => {
   const { version } = await Bun.file(new URL("package.json", ROOT)).json();
   for (const host of ["localhost", "mbp.local"]) expect(await (await fetch(HTTP, { headers: { host } })).text()).toContain(`Version ${version}`);
   expect((await fetch(`${HTTP}/clip`, { headers: { host: "mbp.local" } })).status).toBe(404);
+  // The main screen shows CHANGELOG.md: a version pushed without its entry fails here.
+  const log = (await (await fetch(HTTP)).text()).split('id="changelog"')[1].split("</dialog>")[0];
+  expect(log.match(/<h3>([\d.]+) \(/)?.[1]).toBe(version);
+  expect(log).not.toMatch(/\*\*|`|%CHANGELOG%/);
 });
 
 test("a crafted message or request neither stops the server nor shows its files", async () => {

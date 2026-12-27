@@ -247,6 +247,7 @@
   "error.busy": "Cloudflare menerima terlalu banyak permintaan. Coba lagi dalam beberapa menit.",
   "error.program": "Program {program} belum terpasang. Cara memasangnya: {how}",
   "credits": "Kredit dan informasi hukum",
+  "changelog": "Yang baru",
   "credits.version": "Versi {version}",
   "credits.total": "{total} lagu, gambar, dan video",
   "credits.detail": "Lagu: {songs}. Musik film dan TV: {music}. Gambar film: {images}. Cuplikan video: {videos}.",

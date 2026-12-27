@@ -256,6 +256,7 @@
   "error.busy": "Cloudflare को बहुत ज़्यादा अनुरोध मिले हैं। कुछ मिनट बाद फिर कोशिश करें।",
   "error.program": "{program} प्रोग्राम इंस्टॉल नहीं है। इसे इंस्टॉल करने के लिए: {how}",
   "credits": "क्रेडिट और कानूनी सूचनाएं",
+  "changelog": "नया क्या है",
   "credits.version": "वर्शन {version}",
   "credits.total": "{total} गाने, तस्वीरें और वीडियो",
   "credits.detail": "गाने: {songs}। फ़िल्म और टीवी का संगीत: {music}। फ़िल्मों की तस्वीरें: {images}। वीडियो क्लिप: {videos}।",

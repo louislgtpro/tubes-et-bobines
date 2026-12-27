@@ -229,6 +229,7 @@
   "error.busy": "Cloudflare 收到的请求过多，请过几分钟再试。",
   "error.program": "缺少程序 {program}。安装方法：{how}",
   "credits": "致谢与法律声明",
+  "changelog": "更新日志",
   "credits.version": "版本 {version}",
   "credits.total": "歌曲、图片和视频共 {total} 项",
   "credits.detail": "歌曲 {songs} 首，影视音乐 {music} 首，电影图片 {images} 张，视频片段 {videos} 段。",

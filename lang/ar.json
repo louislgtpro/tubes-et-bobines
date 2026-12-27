@@ -299,6 +299,7 @@
   "error.busy": "تلقّت خدمة Cloudflare عددًا كبيرًا جدًا من الطلبات. يُرجى إعادة المحاولة بعد بضع دقائق.",
   "error.program": "البرنامج {program} غير مثبّت. لتثبيته: {how}",
   "credits": "المصادر والإشعارات القانونية",
+  "changelog": "ما الجديد",
   "credits.version": "الإصدار {version}",
   "credits.total": "الأغاني والصور ومقاطع الفيديو: {total}",
   "credits.detail": "الأغاني: {songs}. موسيقى الأفلام والمسلسلات: {music}. صور الأفلام: {images}. مقاطع الفيديو: {videos}.",
