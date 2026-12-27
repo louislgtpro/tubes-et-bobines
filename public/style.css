@@ -81,7 +81,8 @@ html:has(.phone) { overflow: hidden; overscroll-behavior: none; }
 .phone .timer { flex: none; border-width: 0 0 3px; height: calc(34px + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
 .phone[data-phase="join"] .timer, .phone[data-phase="lobby"] .timer, .phone[data-phase="finished"] .timer { display: none; }
 #head { flex: none; display: flex; align-items: center; gap: .6rem; padding: .6rem 1rem; background: var(--ink); color: var(--cream); font-weight: 600; }
-#head strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-inline-end: auto; font-size: 1.1rem; }
+#head strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.1rem; }
+#round { margin-inline-start: auto; } /* not on the name: its own direction would flip the margin in Arabic */
 #head span:not(.chip) { white-space: nowrap; }
 #head .chip { border-color: var(--cream); }
 .phone main { flex: 1; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; padding: .8rem max(1rem, 50% - 15rem) 3.2rem; }
@@ -243,7 +244,7 @@ input[type=range]::-moz-range-thumb { width: 2rem; height: 2.6rem; border-radius
 #codes .all { justify-content: center; padding: 1.2rem; background: var(--cream); } #codes .all .qr { max-width: none; margin: 0; }
 #codes .players { align-items: stretch; text-align: start; background: var(--cream); padding: 1.2rem; } .players h3 { font-size: 1.5rem; line-height: 1.1; margin-bottom: .7rem; }
 .players ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem; } #codes .players ol li { flex-direction: row; gap: .6rem; background: #fff; border-radius: 12px; padding: .35rem; padding-inline-start: .7rem; animation: pop .5s var(--bounce); }
-.players b { margin-inline-end: auto; text-align: start; } .players button { font: 800 1.5rem/1 var(--type); border: 0; background: none; color: inherit; width: 2.4rem; height: 2.4rem; border-radius: 9px; cursor: pointer; } .players button:hover { background: var(--coral); }
+.players b { text-align: start; } .players b + * { margin-inline-start: auto; } .players button { font: 800 1.5rem/1 var(--type); border: 0; background: none; color: inherit; width: 2.4rem; height: 2.4rem; border-radius: 9px; cursor: pointer; } .players button:hover { background: var(--coral); }
 .lobby footer { display: flex; justify-content: space-between; align-items: end; padding-top: .5rem; }
 
 .game { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(19rem, 1fr); gap: 2rem; align-items: center; }

@@ -21,7 +21,7 @@ Un computer riproduce le clip, ognuno risponde dal proprio telefono.
 </div>
 
 > [!IMPORTANT]
-> **Solo per uso privato.** Gioca a casa, gratuitamente, in famiglia e tra amici. Non in pubblico, in un locale, durante un evento, in una diretta streaming o a scopo di lucro.
+> **Solo per uso privato.** Gioca a casa, gratuitamente, in famiglia e tra amici. Non in pubblico, in un locale, durante un evento, in streaming o a scopo di lucro.
 >
 > **Deezer potrebbe chiudere la sua API pubblica** a gennaio 2027. In tal caso le canzoni e le musiche da film non si potrebbero più riprodurre. I dettagli su entrambi i punti si trovano nelle [Note legali](#legal).
 
@@ -35,7 +35,7 @@ Un computer riproduce le clip, ognuno risponde dal proprio telefono.
 - **Risposta scritta**, con tolleranza per gli errori di ortografia, oppure **risposta multipla**.
 - **Cinque livelli di difficoltà**, da «Facile» a «Sotto chiave con musica 24 ore su 24 fin dalla culla».
 - **Le tue regole**: anni, generi, numero di manche, durata delle clip e del tempo per rispondere.
-- **Dodici lingue**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Ogni dispositivo usa la propria. Film e serie compaiono con il titolo inglese, oppure con il titolo originale nella lingua in cui sono stati girati: un film francese mantiene il titolo francese su un dispositivo impostato in francese.
+- **Dodici lingue**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Ogni dispositivo usa la propria. Film e serie compaiono con il titolo inglese, oppure con il titolo originale nella lingua in cui sono stati girati: un film francese mantiene il titolo francese su un dispositivo impostato in francese.
 - **Chi è in 4G / 5G** può partecipare tramite un indirizzo temporaneo, che si può proteggere con una password.
 - **Controllo da un tablet**, cronologia delle partite, aggiornamenti proposti all'avvio.
 
@@ -112,7 +112,7 @@ Tieni aperta la finestra del terminale mentre giochi: se la chiudi, il gioco si 
 
 ## Aggiornamento
 
-Quando esce una nuova versione, il gioco lo segnala all'avvio: digita <kbd>U</kbd> e premi <kbd>Enter</kbd> per installarla, oppure premi solo <kbd>Enter</kbd> per giocare. Le partite passate vengono conservate. Se il download non riesce, la versione attuale resta al suo posto.
+Quando esce una nuova versione, il gioco lo segnala all'avvio: digita <kbd>U</kbd> e premi <kbd>Invio</kbd> per installarla, oppure premi solo <kbd>Invio</kbd> per giocare. Le partite passate vengono conservate. Se il download non riesce, la versione attuale resta al suo posto.
 
 <a id="uninstall"></a>
 
@@ -134,7 +134,7 @@ Remove-Item -Recurse "$env:LOCALAPPDATA\tubes-et-bobines"
 
 ## Configurazione
 
-La maggior parte delle impostazioni si trova nello schermo principale, dietro l'icona a ingranaggio: lingua, accesso in 4G / 5G, codice QR del Wi-Fi, controllo da un altro dispositivo.
+La maggior parte delle impostazioni si apre dall'icona a ingranaggio dello schermo principale: lingua, accesso in 4G / 5G, codice QR del Wi-Fi, controllo da un altro dispositivo.
 
 Per il resto bastano poche variabili d'ambiente:
 
@@ -207,7 +207,7 @@ Nessuna dipendenza, niente da compilare. `bun test` gioca partite vere in circa 
 | `public/` | Le pagine dello schermo principale e dei telefoni |
 | `lang/` | Un file per lingua |
 | `data/` | Il catalogo, un titolo per riga: canzoni, musiche da film, immagini di film, clip video |
-| `data/titles.json` | Titoli di film e serie TV: in inglese, in lingua originale e gli altri nomi accettati come risposta |
+| `data/titles.json` | Titoli di film e serie TV: in inglese e in lingua originale, più gli altri nomi accettati come risposta |
 | `tests/` | `bun test` |
 | `catalogue/` | Gli script Python che hanno costruito il catalogo e i relativi elenchi scritti a mano (`lists/`), non necessari per giocare |
 
@@ -227,14 +227,14 @@ Le modifiche di ogni versione sono elencate in [CHANGELOG.md](../CHANGELOG.md).
 
 Questa è una traduzione: in caso di dubbio, prevale la [versione inglese](../README.md#legal).
 
-**Il codice** è rilasciato con [licenza MIT](../LICENSE). Tale licenza non copre alcuna musica, film, serie, immagine o marchio.
+**Il codice** è rilasciato con [licenza MIT](../LICENSE). Tale licenza non copre né musiche, né film, né serie, né immagini, né marchi.
 
 **Le opere.** Questo repository non contiene alcun audio, alcun video né alcuna immagine di film. Durante una partita, il computer richiede anteprime a Deezer e Apple e immagini a TMDB. Questi contenuti appartengono ai rispettivi titolari dei diritti. Il progetto non ha alcun accordo con questi servizi e non concede alcun diritto sui loro contenuti.
 
-**Solo per uso privato.** Con la musica, gli estratti e le immagini che carica, il gioco va usato solo in privato: a casa, gratuitamente, in famiglia e tra amici. Qualsiasi uso in pubblico, in un locale, durante un evento, in una diretta streaming o a scopo di lucro è vietato senza la previa autorizzazione dei titolari dei diritti. Le condizioni d'uso di Deezer, Apple e TMDB si applicano a te anche in privato ed è tua responsabilità rispettarle.
+**Solo per uso privato.** Con la musica, gli estratti e le immagini che carica, il gioco va usato solo in privato: a casa, gratuitamente, in famiglia e tra amici. Qualsiasi uso in pubblico, in un locale, durante un evento, in streaming o a scopo di lucro è vietato senza la previa autorizzazione dei titolari dei diritti. Le condizioni d'uso di Deezer, Apple e TMDB si applicano a te anche in privato ed è tua responsabilità rispettarle.
 
 > [!IMPORTANT]
-> Nel dicembre 2026 Deezer [ha annunciato sul suo forum](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774) la fine dell'accesso libero alla sua API pubblica a gennaio 2027, poi ha indicato che [il calendario era in fase di valutazione](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). Nessuna data è confermata. Le canzoni e le musiche da film, circa tre quarti del catalogo, provengono da Deezer e possono smettere di funzionare senza preavviso. Le immagini dei film e le clip video non dipendono da Deezer. Se Deezer chiuderà questo accesso, si cercherà un'altra fonte musicale.
+> Nel dicembre 2026 Deezer [ha annunciato sul suo forum](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774) la fine dell'accesso libero alla sua API pubblica a gennaio 2027, poi ha indicato che [il calendario era in fase di revisione](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). Nessuna data è confermata. Le canzoni e le musiche da film, circa tre quarti del catalogo, provengono da Deezer e possono smettere di funzionare senza preavviso. Le immagini dei film e le clip video non dipendono da Deezer. Se Deezer chiuderà questo accesso, si cercherà un'altra fonte musicale.
 
 **Dati personali.** I nomi, le risposte e i punteggi restano sul tuo computer. Durante una partita, Deezer, Apple e TMDB ricevono richieste e quindi il tuo indirizzo IP. All'avvio, il gioco chiede a GitHub se esiste una nuova versione. Se attivi l'accesso in 4G / 5G, il traffico di chi lo utilizza passa attraverso Cloudflare.
 

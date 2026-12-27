@@ -35,7 +35,7 @@
 - **填充題**（容許拼字錯誤）或**選擇題**。
 - **五種難度**，從「簡單」到「從出生就被關在 24 小時放歌的房間裡」。
 - **規則自訂**：年份、類型、題數、片段長度與作答時間。
-- **十二種語言**：English、Français、Español、Deutsch、Italiano、Português、Bahasa Indonesia、Русский、العربية、हिन्दी、简体中文、繁體中文。每台裝置各自使用自己的語言。電影和影集顯示英文片名；如果裝置語言正是作品的原始語言，則顯示原名：在設為法語的裝置上，法國電影會保留法語片名。
+- **十二種語言**：English、Français、Español、Deutsch、Italiano、Português (Brasil)、Bahasa Indonesia、Русский、العربية、हिन्दी、简体中文、繁體中文。每台裝置各自使用自己的語言。電影和影集顯示英文片名；如果裝置語言正是作品的原始語言，則顯示原名：在設為法語的裝置上，法國電影會保留法語片名。
 - **使用 4G / 5G 的玩家**可透過臨時網址加入，該網址可用密碼保護。
 - **用平板操控**、遊戲紀錄、啟動時提示更新。
 
@@ -171,7 +171,7 @@ PORT=3000 tubes
 <details>
 <summary><b>片段載入不了</b></summary>
 
-按**重試**。片段是在遊戲進行時從網路取得的，請檢查網路連線。按**跳過本回合**即可繼續。
+按**重試**。片段是在遊戲進行時從網路取得的，請檢查網路連線。按**跳過本題**即可繼續。
 
 如果是 Deezer 本身故障，只要本場遊戲包含**影視**類型，按**不用 Deezer 繼續玩**就會用電影圖片和影片片段取代歌曲和影視音樂。另請參閱[關於 Deezer 的說明](#legal)。
 </details>
@@ -231,18 +231,18 @@ bun tubes.js
 
 **著作**。本儲存庫不含任何音訊、影片或電影圖片。遊戲進行時，電腦會向 Deezer 和 Apple 請求預覽片段，向 TMDB 請求圖片。這些內容屬其權利人所有。本專案與上述服務沒有任何協議，亦不授予對其內容的任何權利。
 
-**僅供私人使用**。鑑於本遊戲會載入音樂、片段與圖片，只能在私人場合遊玩：在家中，免費，與家人和朋友一起。未經權利人事先授權，禁止於公開場合、營業場所、活動或直播中使用，亦禁止以營利為目的使用。Deezer、Apple 與 TMDB 的使用條款在私人使用時同樣適用於您，您應自行遵守。
+**僅供私人使用**。鑑於本遊戲會載入音樂、片段與圖片，只能在私人場合遊玩，即在家中與家人、朋友免費遊玩。未經權利人事先授權，禁止於公開場合、營業場所、活動或直播中使用，亦禁止以營利為目的使用。Deezer、Apple 與 TMDB 的使用條款在私人使用時同樣適用於您，您應自行遵守。
 
 > [!IMPORTANT]
 > 2026 年 12 月，Deezer [在其論壇上宣布](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774)將於 2027 年 1 月終止其公開 API 的免費開放存取，隨後又表示[時程仍在評估中](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699)。目前沒有確認的日期。歌曲與影視音樂約占題庫的四分之三，均來自 Deezer，可能在未另行通知的情況下無法播放。電影圖片與影片片段不受影響。如果 Deezer 關閉此存取，將另尋其他音樂來源。
 
-**隱私**。名字、答案與分數保存在您的電腦上。遊戲進行時，Deezer、Apple 與 TMDB 會收到請求，因此會得知您的 IP 位址。遊戲啟動時會向 GitHub 查詢是否有新版本。若您開啟 4G / 5G 連線，以該方式加入的玩家，其流量會經由 Cloudflare 傳輸。
+**隱私**。名字、答案與分數儲存在您的電腦上。遊戲進行時，Deezer、Apple 與 TMDB 會收到請求，因此會得知您的 IP 位址。遊戲啟動時會向 GitHub 查詢是否有新版本。若您開啟 4G / 5G 連線，以該方式加入的玩家，其流量會經由 Cloudflare 傳輸。
 
 **致謝**
 
 - 電影圖片：<a href="https://www.themoviedb.org"><img src="../public/tmdb.svg" alt="TMDB" height="12"></a>。<span lang="en" dir="ltr">This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</span>
 - 歌曲試聽片段與專輯封面：[Deezer](https://www.deezer.com)。影視預覽片段：<span lang="en" dir="ltr">Provided courtesy of iTunes.</span>
-- 名稱、日期與演職人員資訊：[Wikidata](https://www.wikidata.org) 與 [MusicBrainz](https://musicbrainz.org)，公眾領域（CC0）。影視作品在西班牙與巴西的譯名：[西班牙文](https://es.wikipedia.org)與[葡萄牙文](https://pt.wikipedia.org) Wikipedia（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- 名稱、日期與演職人員資訊：[Wikidata](https://www.wikidata.org) 與 [MusicBrainz](https://musicbrainz.org)，公眾領域（CC0）。影視作品在西班牙與巴西的譯名：[西班牙文](https://es.wikipedia.org)與[葡萄牙文](https://pt.wikipedia.org)維基百科（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
 - 字型：[Jost](https://indestructibletype.com/Jost.html)，[SIL Open Font License](../public/jost-OFL.txt)。
 
 Tubes & Bobines 是獨立專案，與文中提及的任何公司均無關聯。完整聲明收錄在遊戲中，位於主控螢幕左下角。

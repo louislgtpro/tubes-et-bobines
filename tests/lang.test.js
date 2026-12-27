@@ -2,6 +2,7 @@
 import { expect, test } from "bun:test";
 import { existsSync, readFileSync } from "node:fs";
 import { LEVELS, normalize, STYLES } from "../src/game.js";
+import { list } from "../public/common.js";
 import { chooseLanguage, digitsOnly, LANGUAGES, systemLanguage, translator } from "../public/i18n.js";
 
 const ROOT = new URL("../", import.meta.url); // the game folder
@@ -47,6 +48,7 @@ test("plurals and digits: those of each language, always read as 0-9", () => {
   expect([1, 3, 5, 21].map((n) => say("a", { n }))).toEqual(["1 игра", "3 игры", "5 игр", "21 игра"]);
   expect(translator({ a: "{n}" }, "ar")("a", { n: 1984 })).toMatch(/^1.?984$/);
   expect(["١٩٨٤", "۱۹۸۴", "१९८४", "１９８４", "19a8b4 !"].map(digitsOnly)).toEqual(Array(5).fill("1984"));
+  expect(list(["Ana", "Isabelle"], "es")).toBe("\u2068Ana\u2069 e \u2068Isabelle\u2069"); // the next name decides between “y” and “e”
 });
 
 test("titles: English everywhere, except in the original language; no accepted alternative name is the title of another work", async () => {

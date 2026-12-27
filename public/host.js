@@ -337,7 +337,7 @@ function drawGame(before) {
 
   put($("#scores"), state.teams.map((team, i) => {
     const status = !team.online && !team.submitted ? t("offline.player") : team.submitted ? t("game.submitted") : running ? t("game.thinking") : "";
-    const marks = team.marks && Object.entries(fieldNames(state)).map(([f, field]) => `<button type="button" data-team="${i}" data-mark="${f}" aria-pressed="${team.marks[f]}" title="${esc(t("game.correct", { field }))}"><b dir="ltr">${team.marks[f] ? "+1" : "0"}</b><bdi>${esc(team.answer[f]?.trim() || t("game.noAnswer"))}</bdi></button>`).join("");
+    const marks = team.marks && Object.entries(fieldNames(state)).map(([f, field]) => `<button type="button" data-team="${i}" data-mark="${f}" aria-pressed="${team.marks[f]}" title="${esc(t("game.correct", { field }))}"><b><bdi dir="ltr">${team.marks[f] ? "+1" : "0"}</bdi></b><bdi>${esc(team.answer[f]?.trim() || t("game.noAnswer"))}</bdi></button>`).join("");
     return `<li style="--team:${TEAM_COLORS[i]}" class="${team.submitted ? "done" : ""}"><div><strong dir="auto">${esc(team.name)}</strong><small>${esc(status)}</small></div>${pixels(team.score)}${marks ? `<div class="marks">${marks}</div>` : ""}</li>`;
   }).join(""));
 }
@@ -370,7 +370,7 @@ function pastGame(g) {
     const { answer = {}, marks = {} } = r.results[i] ?? {};
     const won = Object.values(marks).filter(Boolean).length;
     const given = ["artist", "title", "year"].map((f) => answer[f]?.trim()).filter(Boolean).map((text) => `<bdi>${esc(text)}</bdi>`).join(" · ");
-    return `<li style="--team:${TEAM_COLORS[i]}"><span class="chip"></span><b dir="auto">${esc(name)}</b><span>${given || esc(t("game.noAnswer"))}</span><em dir="ltr">${won ? `+${won}` : "0"}</em></li>`;
+    return `<li style="--team:${TEAM_COLORS[i]}"><span class="chip"></span><b dir="auto">${esc(name)}</b><span>${given || esc(t("game.noAnswer"))}</span><em><bdi dir="ltr">${won ? `+${won}` : "0"}</bdi></em></li>`;
   }).join("");
   const about = (r) => [r.kind ? t(r.kind === "series" ? "field.series" : "field.film") : genre(r.style), ["image", "video"].includes(r.sort) && t(`phase.${r.sort}`), r.song && t("track.music", { song: r.song })].filter(Boolean).join(" · ");
   return `<details class="panel"><summary><strong>${esc(day(g.id))}</strong><span>${esc(winners.length > 1 ? t("history.tie") : t("history.winner", { name: winners[0].name }))}</span><small>${esc(facts.join(" · "))}</small></summary>

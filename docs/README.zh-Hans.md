@@ -35,7 +35,7 @@
 - **填空题**（容许拼写错误）或**选择题**。
 - **五档难度**，从“简单”到“从出生起就被关在 24 小时放歌的房间里”。
 - **规则自定**：年份、类型、题数、片段时长和作答时间。
-- **十二种语言**：English、Français、Español、Deutsch、Italiano、Português、Bahasa Indonesia、Русский、العربية、हिन्दी、简体中文、繁體中文。每台设备使用各自的语言。电影和剧集显示英文名；如果设备语言正是作品的原始语言，则显示原名：在设为法语的设备上，法国电影保留法语片名。
+- **十二种语言**：English、Français、Español、Deutsch、Italiano、Português (Brasil)、Bahasa Indonesia、Русский、العربية、हिन्दी、简体中文、繁體中文。每台设备使用各自的语言。电影和剧集显示英文名；如果设备语言正是作品的原始语言，则显示原名：在设为法语的设备上，法国电影保留法语片名。
 - **使用 4G / 5G 的玩家**可通过临时地址加入，该地址可用密码保护。
 - **用平板控制**、游戏记录、启动时提示更新。
 
@@ -97,7 +97,7 @@ tubes
 1. 主控屏幕会在浏览器中打开。条件允许的话，把它放到电视上：声音从那里播放。
 2. 选择队伍、类型和难度，然后点**创建游戏**。
 3. 每队扫描自己的二维码。如果电脑询问是否接受传入连接，请选择允许：这样手机才能连进来。
-4. 点**开始**，听，然后作答。歌手、歌名和年份各计 1 分。
+4. 点**开始**，仔细听，然后作答。歌手、歌名和年份各计 1 分。
 
 游戏期间请勿关闭终端窗口，关闭后游戏会停止。
 
@@ -171,7 +171,7 @@ PORT=3000 tubes
 <details>
 <summary><b>片段加载不出来</b></summary>
 
-点击**重试**。片段是在游戏过程中从网络获取的，请检查网络连接。点**跳过本轮**可继续下一题。
+点击**重试**。片段是在游戏过程中从网络获取的，请检查网络连接。点**跳过本题**可继续下一题。
 
 如果是 Deezer 本身出了故障，只要本局包含**影视**类型，点**不用 Deezer 继续玩**即可用电影图片和视频片段替换歌曲和影视音乐。另见[关于 Deezer 的说明](#legal)。
 </details>
@@ -231,7 +231,7 @@ bun tubes.js
 
 **作品**。本仓库不包含任何音频、视频或电影图片。游戏过程中，电脑会向 Deezer 和 Apple 请求预览片段，向 TMDB 请求图片。这些内容归其权利人所有。本项目与上述服务没有任何协议，也不授予对其内容的任何权利。
 
-**仅限私人使用**。鉴于本游戏会加载音乐、片段和图片，只能在私人场合游玩：在家中，免费，与家人和朋友一起。未经权利人事先许可，禁止在公开场合、营业场所、活动或直播中使用，也禁止以营利为目的使用。Deezer、Apple 和 TMDB 的使用条款在私人使用时同样对您适用，您应自行遵守。
+**仅限私人使用**。鉴于本游戏会加载音乐、片段和图片，只能在私人场合游玩，即在家中与家人、朋友免费游玩。未经权利人事先许可，禁止在公开场合、营业场所、活动或直播中使用，也禁止以营利为目的使用。Deezer、Apple 和 TMDB 的使用条款在私人使用时同样对您适用，您应自行遵守。
 
 > [!IMPORTANT]
 > 2026 年 12 月，Deezer [在其论坛上宣布](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774)将于 2027 年 1 月终止对其公共 API 的免费开放访问，随后又表示[时间安排仍在评估中](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699)。目前没有确认的日期。歌曲和影视音乐约占题库的四分之三，均来自 Deezer，可能在不另行通知的情况下无法播放。电影图片和视频片段不受影响。如果 Deezer 关闭此访问，将另寻其他音乐来源。
@@ -242,7 +242,7 @@ bun tubes.js
 
 - 电影图片：<a href="https://www.themoviedb.org"><img src="../public/tmdb.svg" alt="TMDB" height="12"></a>。<span lang="en" dir="ltr">This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</span>
 - 歌曲试听片段和专辑封面：[Deezer](https://www.deezer.com)。影视预览片段：<span lang="en" dir="ltr">Provided courtesy of iTunes.</span>
-- 名称、日期和演职人员信息：[Wikidata](https://www.wikidata.org) 和 [MusicBrainz](https://musicbrainz.org)，公共领域（CC0）。影视作品在西班牙和巴西的译名：[西班牙语](https://es.wikipedia.org)和[葡萄牙语](https://pt.wikipedia.org) Wikipedia（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- 名称、日期和演职人员信息：[Wikidata](https://www.wikidata.org) 和 [MusicBrainz](https://musicbrainz.org)，公共领域（CC0）。影视作品在西班牙和巴西的译名：[西班牙语](https://es.wikipedia.org)和[葡萄牙语](https://pt.wikipedia.org)维基百科（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
 - 字体：[Jost](https://indestructibletype.com/Jost.html)，[SIL Open Font License](../public/jost-OFL.txt)。
 
 Tubes & Bobines 是独立项目，与文中提及的任何公司均无关联。完整声明见游戏内主控屏幕的左下角。

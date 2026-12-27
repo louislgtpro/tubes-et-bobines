@@ -5,7 +5,8 @@ export const lang = globalThis.document?.documentElement.lang;
 export const t = lang && translator(JSON.parse(document.querySelector("#texts").textContent), lang, true);
 // Same in HTML: each value slipped into the sentence is wrapped in <bdi>, to highlight it.
 export const rich = (key, values) => esc(t(key, values)).replace(/\u2068(.*?)\u2069/g, "<bdi>$1</bdi>");
-export const list = (names) => new Intl.ListFormat(lang).format(names.map((name) => `\u2068${name}\u2069`)); // isolated: a Latin name keeps its place in an Arabic sentence
+// Isolated once joined, so that Spanish still sees the next name and writes “e Isabelle”, not “y Isabelle”.
+export const list = (names, locale = lang) => new Intl.ListFormat(locale).formatToParts(names).map(({ type, value }) => (type === "element" ? `\u2068${value}\u2069` : value)).join("");
 
 // A language choice applies to this device: kept in a cookie, which the server reads to write the page.
 globalThis.document?.querySelector("#language").addEventListener("change", ({ target }) => {

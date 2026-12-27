@@ -16,7 +16,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 
 [Instalación](#install) · [Cómo jugar](#how-to-play) · [Configuración](#configuration) · [Solución de problemas](#troubleshooting) · [Desarrollo](#development) · [Aviso legal](#legal)
 
-<img src="round.png" alt="Pantalla principal durante una ronda: gira una cinta de casete, ha respondido un equipo de tres" width="840">
+<img src="round.png" alt="Pantalla principal durante una ronda: gira una cinta de casete, ha respondido uno de los tres equipos" width="840">
 
 </div>
 
@@ -35,7 +35,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 - **Respuesta escrita**, con tolerancia a las faltas de ortografía, u **opción múltiple**.
 - **Cinco niveles de dificultad**, desde «Fácil» hasta «Bajo llave y con música 24/7 desde la cuna».
 - **Tus reglas**: años, géneros, número de rondas, duración de los clips y del tiempo de respuesta.
-- **Doce idiomas**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Cada dispositivo usa el suyo. Las películas y las series aparecen con su título en inglés, o con su título original en el idioma en el que se rodaron: una película francesa conserva su título francés en un dispositivo configurado en francés.
+- **Doce idiomas**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Cada dispositivo usa el suyo. Las películas y las series aparecen con su título en inglés, o con su título original en el idioma en el que se rodaron: una película francesa conserva su título francés en un dispositivo configurado en francés.
 - **Quienes usen 4G / 5G** pueden unirse mediante una dirección temporal, que se puede proteger con contraseña.
 - **Control desde una tableta**, historial de partidas y actualizaciones que se ofrecen al arrancar.
 
@@ -97,7 +97,7 @@ tubes
 1. La pantalla principal se abre en tu navegador. Si puedes, ponla en la tele: el sonido sale de ahí.
 2. Elige los equipos, los géneros y la dificultad, y pulsa **Crear partida**.
 3. Cada equipo escanea su código QR. Si tu ordenador pregunta si debe aceptar conexiones entrantes, di que sí: es lo que permite que entren los teléfonos.
-4. **Empezar**, escuchar y responder. El artista, el título y el año valen un punto cada uno.
+4. Pulsa **Empezar**, escucha y responde. El artista, el título y el año valen un punto cada uno.
 
 Deja abierta la ventana del terminal durante la partida: si la cierras, el juego se detiene.
 
@@ -112,7 +112,7 @@ Deja abierta la ventana del terminal durante la partida: si la cierras, el juego
 
 ## Actualización
 
-Cuando hay una nueva versión, el juego lo avisa al arrancar: escribe <kbd>U</kbd> y pulsa <kbd>Enter</kbd> para instalarla, o pulsa solo <kbd>Enter</kbd> para jugar. Tus partidas anteriores se conservan. Si la descarga falla, tu versión actual se queda como está.
+Cuando hay una nueva versión, el juego te avisa al arrancar: escribe <kbd>U</kbd> y pulsa <kbd>Intro</kbd> para instalarla, o pulsa solo <kbd>Intro</kbd> para jugar. Tus partidas anteriores se conservan. Si la descarga falla, tu versión actual se queda como está.
 
 <a id="uninstall"></a>
 
@@ -134,7 +134,7 @@ Remove-Item -Recurse "$env:LOCALAPPDATA\tubes-et-bobines"
 
 ## Configuración
 
-La mayoría de los ajustes están en la pantalla principal, detrás del icono del engranaje: idioma, acceso por 4G / 5G, código QR del Wi-Fi y control desde otro dispositivo.
+La mayoría de los ajustes están en la pantalla principal, en el icono del engranaje: idioma, acceso por 4G / 5G, código QR del Wi-Fi y control desde otro dispositivo.
 
 Unas pocas variables de entorno cubren el resto:
 
@@ -150,7 +150,7 @@ PORT=3000 tubes
 ```
 
 > [!NOTE]
-> El acceso por 4G / 5G abre una dirección de Internet temporal a través de Cloudflare, que se cierra con el juego. Pon una contraseña: sin ella, cualquiera que tenga la dirección puede unirse.
+> El acceso por 4G / 5G abre, a través de Cloudflare, una dirección de Internet temporal que se cierra con el juego. Pon una contraseña: sin ella, cualquiera que tenga la dirección puede unirse.
 
 <a id="troubleshooting"></a>
 

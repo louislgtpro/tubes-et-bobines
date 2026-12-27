@@ -16,7 +16,7 @@ Um computador toca os trechos, e cada um responde no próprio celular.
 
 [Instalação](#install) · [Como jogar](#how-to-play) · [Configuração](#configuration) · [Solução de problemas](#troubleshooting) · [Desenvolvimento](#development) · [Avisos legais](#legal)
 
-<img src="round.png" alt="Tela principal durante uma rodada: uma fita cassete gira, uma de três equipes já respondeu" width="840">
+<img src="round.png" alt="Tela principal durante uma rodada: uma fita cassete gira, uma das três equipes já respondeu" width="840">
 
 </div>
 
@@ -35,7 +35,7 @@ Um computador toca os trechos, e cada um responde no próprio celular.
 - **Resposta escrita**, com tolerância a erros de ortografia, ou **múltipla escolha**.
 - **Cinco níveis de dificuldade**, de “Fácil” a “Num quarto trancado, com música 24h desde o berço”.
 - **Suas regras**: período, gêneros, número de rodadas, duração dos trechos e do tempo de resposta.
-- **Doze idiomas**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Cada dispositivo usa o seu. Filmes e séries aparecem com o título em inglês ou com o título original no idioma em que foram feitos: um filme francês mantém o título em francês em um dispositivo configurado em francês.
+- **Doze idiomas**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Cada dispositivo usa o seu. Filmes e séries aparecem com o título em inglês ou com o título original no idioma em que foram feitos: um filme francês mantém o título em francês em um dispositivo configurado em francês.
 - **Quem está no 4G / 5G** pode entrar por um endereço temporário, que pode ser protegido por senha.
 - **Controle por tablet**, histórico de partidas, atualizações oferecidas na inicialização.
 
@@ -97,7 +97,7 @@ tubes
 1. A tela principal abre no seu navegador. Se puder, coloque-a na TV: é de lá que sai o som.
 2. Escolha as equipes, os gêneros e a dificuldade e clique em **Criar partida**.
 3. Cada equipe escaneia o seu QR Code. Se o computador perguntar se deve aceitar conexões de entrada, responda que sim: é isso que permite a entrada dos celulares.
-4. **Começar**, ouvir, responder. Artista, título e ano valem um ponto cada.
+4. **Começar**, ouvir, responder. Artista, título e ano valem um ponto cada um.
 
 Deixe a janela do terminal aberta enquanto joga: se você a fechar, o jogo para.
 
@@ -140,7 +140,7 @@ Algumas variáveis de ambiente cuidam do resto:
 
 | Variável | Padrão | |
 | --- | --- | --- |
-| `PORT` | `80`, depois de `8080` a `8082` | Porta do jogo |
+| `PORT` | `80`; depois, de `8080` a `8082` | Porta do jogo |
 | `HOST` | todas as redes | Endereço em que o jogo escuta. `127.0.0.1` deixa os celulares de fora. |
 | `HISTORY` | `history.json`, na pasta do jogo | Arquivo do histórico de partidas |
 | `NO_COLOR` | | Sem cores no terminal |
@@ -231,10 +231,10 @@ Esta é uma tradução: em caso de dúvida, prevalece a [versão em inglês](../
 
 **As obras.** Este repositório não contém nenhum áudio, nenhum vídeo nem imagens de filmes. Durante uma partida, o computador solicita prévias ao Deezer e à Apple e imagens ao TMDB. Elas pertencem aos respectivos titulares de direitos. O projeto não tem nenhum acordo com esses serviços e não concede nenhum direito sobre o conteúdo deles.
 
-**Somente para uso privado.** Com as músicas, os trechos e as imagens que carrega, o jogo só deve ser usado em ambiente privado: em casa, gratuitamente, em família e entre amigos. Qualquer uso em público, em um estabelecimento, em um evento, em uma transmissão ao vivo ou com fins lucrativos é proibido sem a autorização prévia dos titulares de direitos. Os termos de uso do Deezer, da Apple e do TMDB se aplicam a você mesmo em ambiente privado, e cabe a você cumpri-los.
+**Somente para uso privado.** Com as músicas, os trechos e as imagens que carrega, o jogo só deve ser usado em ambiente privado: em casa, gratuitamente, em família e entre amigos. Qualquer uso em público, em um estabelecimento, em um evento, em uma transmissão ao vivo ou com fins lucrativos é proibido sem a autorização prévia dos titulares de direitos. Os termos de uso do Deezer, da Apple e do TMDB se aplicam a você, mesmo em ambiente privado, e cabe a você cumpri-los.
 
 > [!IMPORTANT]
-> Em dezembro de 2026, o Deezer [anunciou em seu fórum](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774) que encerraria o acesso livre à sua API pública em janeiro de 2027 e depois informou que [o cronograma estava em análise](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). Nenhuma data está confirmada. As músicas e as trilhas de filmes, cerca de três quartos do catálogo, vêm de lá e podem parar de tocar sem aviso. As imagens de filmes e os trechos de vídeo não dependem disso. Se o Deezer encerrar esse acesso, outra fonte de música será buscada.
+> Em dezembro de 2026, o Deezer [anunciou em seu fórum](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774) que encerraria o acesso livre à sua API pública em janeiro de 2027 e depois informou que [o cronograma estava em análise](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). Nenhuma data está confirmada. As músicas e as trilhas de filmes, cerca de três quartos do catálogo, vêm de lá e podem parar de tocar sem aviso. As imagens de filmes e os trechos de vídeo não dependem dele. Se o Deezer encerrar esse acesso, outra fonte de música será buscada.
 
 **Privacidade.** Os nomes, as respostas e as pontuações ficam no seu computador. Durante uma partida, Deezer, Apple e TMDB recebem solicitações e, portanto, o seu endereço IP. Ao ser iniciado, o jogo consulta o GitHub para saber se existe uma nova versão. Se você ativar o acesso pelo 4G / 5G, o tráfego de quem o utiliza passa pela Cloudflare.
 
@@ -242,7 +242,7 @@ Esta é uma tradução: em caso de dúvida, prevalece a [versão em inglês](../
 
 - Imagens de filmes: <a href="https://www.themoviedb.org"><img src="../public/tmdb.svg" alt="TMDB" height="12"></a>. <span lang="en" dir="ltr">This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</span>
 - Prévias das músicas e capas dos álbuns: [Deezer](https://www.deezer.com). Prévias de filmes e séries: <span lang="en" dir="ltr">Provided courtesy of iTunes.</span>
-- Títulos, datas e créditos: [Wikidata](https://www.wikidata.org) e [MusicBrainz](https://musicbrainz.org), domínio público (CC0). Títulos de lançamento na Espanha e no Brasil: Wikipedia em [espanhol](https://es.wikipedia.org) e em [português](https://pt.wikipedia.org) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+- Títulos, datas e créditos: [Wikidata](https://www.wikidata.org) e [MusicBrainz](https://musicbrainz.org), domínio público (CC0). Títulos de lançamento na Espanha e no Brasil: Wikipédia em [espanhol](https://es.wikipedia.org) e em [português](https://pt.wikipedia.org) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
 - Fonte tipográfica: [Jost](https://indestructibletype.com/Jost.html), [SIL Open Font License](../public/jost-OFL.txt).
 
 Tubes & Bobines é um projeto independente, não afiliado a nenhuma das empresas mencionadas. Os avisos completos estão no jogo, no canto inferior esquerdo da tela principal.

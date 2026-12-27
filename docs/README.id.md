@@ -23,7 +23,7 @@ Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 > [!IMPORTANT]
 > **Hanya untuk penggunaan pribadi.** Mainkan di rumah, tanpa biaya, bersama keluarga dan teman. Bukan di muka umum, di tempat usaha, dalam acara, dalam siaran streaming, atau untuk mencari keuntungan.
 >
-> **Deezer mungkin menutup API publiknya** pada Januari 2027. Lagu dan musik film kemudian tidak akan bisa diputar lagi. Rincian kedua hal ini ada di bagian [Informasi hukum](#legal).
+> **Deezer mungkin menutup API publiknya** pada Januari 2027. Jika itu terjadi, lagu dan musik film tidak akan bisa diputar lagi. Rincian kedua hal ini ada di bagian [Informasi hukum](#legal).
 
 <a id="features"></a>
 
@@ -35,7 +35,7 @@ Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 - **Jawaban tertulis**, dengan toleransi terhadap salah eja, atau **pilihan ganda**.
 - **Lima tingkat kesulitan**, dari “Mudah” hingga “Sejak lahir dikurung di kamar, musik nonstop 24 jam”.
 - **Aturanmu sendiri**: tahun, genre, jumlah ronde, serta durasi cuplikan dan waktu menjawab.
-- **Dua belas bahasa**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Setiap perangkat mengikuti bahasanya sendiri. Film dan serial memakai judul bahasa Inggrisnya, atau judul aslinya dalam bahasa pembuatannya: film Prancis tetap memakai judul Prancisnya di perangkat yang disetel ke bahasa Prancis.
+- **Dua belas bahasa**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Setiap perangkat mengikuti bahasanya sendiri. Film dan serial memakai judul bahasa Inggrisnya, atau judul aslinya dalam bahasa pembuatannya: film Prancis tetap memakai judul Prancisnya di perangkat yang disetel ke bahasa Prancis.
 - **Pemain dengan 4G / 5G** bisa bergabung lewat alamat sementara yang bisa dilindungi kata sandi.
 - **Kendali dari tablet**, riwayat game, tawaran pembaruan saat game dimulai.
 
@@ -171,7 +171,7 @@ Port yang biasa sedang terpakai atau dicadangkan. Semuanya tetap berfungsi seper
 <details>
 <summary><b>Cuplikan tidak termuat</b></summary>
 
-Klik **Coba lagi**. Cuplikan diambil dari internet selama permainan, jadi periksa koneksi. **Lewati ronde ini** untuk melanjutkan.
+Klik **Coba lagi**. Cuplikan diambil dari internet selama permainan, jadi periksa koneksi. Atau klik **Lewati ronde ini** untuk terus bermain.
 
 Jika Deezer sendiri yang bermasalah, **Main tanpa Deezer** mengganti lagu dan musik film dengan gambar film dan cuplikan video, asalkan **Film & TV** termasuk dalam game. Lihat juga [catatan tentang Deezer](#legal).
 </details>
@@ -216,7 +216,7 @@ Tanpa dependensi, tidak ada yang perlu di-build. `bun test` memainkan game sungg
 ### Berkontribusi
 
 - **Tahunnya salah, judul masuk genre yang keliru, jawaban benar ditolak?** [Buat issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
-- **Terjemahannya kaku?** Edit file di `lang/`, atau README dalam bahasamu di `docs/`. Terjemahan ini belum diperiksa oleh penutur asli, jadi koreksi sangat diharapkan.
+- **Terjemahannya kaku?** Edit file di `lang/`, atau README dalam bahasamu di `docs/`. Semua terjemahan belum diperiksa oleh penutur asli, jadi koreksi sangat diharapkan.
 - **Bahasa baru?** Salin `lang/en.json`, terjemahkan, tambahkan bahasa tersebut ke `public/i18n.js`, taruh terjemahan README ini di `docs/`, lalu jalankan `bun test tests/lang.test.js`.
 
 Perubahan di setiap versi tercantum di [CHANGELOG.md](../CHANGELOG.md).

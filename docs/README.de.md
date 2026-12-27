@@ -32,12 +32,12 @@ Ein Computer spielt die Ausschnitte ab, alle antworten auf ihrem Handy.
 - **9.867 Titel**: 6.221 Songs aus 16 Genres seit 1960, 1.360 Stücke Film- und Serienmusik, 1.543 Filmbilder und 743 Videoausschnitte. Etwa ein Viertel der Songs ist französisch.
 - **Auf den Handys muss nichts installiert werden**, kein Konto: Wer mitspielt, scannt einen QR-Code.
 - **In Teams oder einzeln**, bis zu 6 Teams oder 12 Personen.
-- **Antworten eintippen**, wobei Rechtschreibfehler verziehen werden, oder **Multiple Choice**.
+- **Eingetippte Antworten**, bei denen Rechtschreibfehler verziehen werden, oder **Multiple Choice**.
 - **Fünf Schwierigkeitsstufen**, von „Leicht“ bis „Von Geburt an mit Dauerbeschallung eingesperrt“.
 - **Eure Regeln**: Zeitraum, Genres, Anzahl der Runden, Länge der Ausschnitte und der Antwortzeit.
-- **Zwölf Sprachen**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Jedes Gerät nutzt seine eigene. Filme und Serien laufen unter ihrem englischen Titel oder unter ihrem Originaltitel in der Sprache, in der sie gedreht wurden: Ein französischer Film behält auf einem auf Französisch eingestellten Gerät seinen französischen Titel.
+- **Zwölf Sprachen**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Jedes Gerät nutzt seine eigene. Filme und Serien laufen unter ihrem englischen Titel oder unter ihrem Originaltitel in der Sprache, in der sie gedreht wurden: Ein französischer Film behält auf einem auf Französisch eingestellten Gerät seinen französischen Titel.
 - **Wer über 4G / 5G mitspielt**, kommt über eine temporäre Adresse dazu, die sich mit einem Passwort schützen lässt.
-- **Steuerung per Tablet**, frühere Spiele, Aktualisierungen werden beim Start angeboten.
+- **Steuerung per Tablet**, Liste früherer Spiele, Update-Angebot beim Start.
 
 | Setup | Beitreten |
 | --- | --- |
@@ -198,7 +198,7 @@ cd tubes-et-bobines
 bun tubes.js
 ```
 
-Keine Abhängigkeiten, nichts zu bauen. `bun test` spielt in etwa einer Minute echte Partien durch und braucht Internet.
+Keine Abhängigkeiten, kein Build-Schritt. `bun test` spielt in etwa einer Minute echte Partien durch und braucht Internet.
 
 | | |
 | --- | --- |
@@ -236,7 +236,7 @@ Dies ist eine Übersetzung: Im Zweifelsfall ist die [englische Fassung](../READM
 > [!IMPORTANT]
 > Im Dezember 2026 [kündigte Deezer in seinem Forum an](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774), den freien Zugang zu seiner öffentlichen API im Januar 2027 zu beenden, und erklärte danach, [der Zeitplan werde geprüft](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). Ein Datum ist nicht bestätigt. Songs und Filmmusik, etwa drei Viertel des Katalogs, stammen von dort und können ohne Vorankündigung ausfallen. Filmbilder und Videoausschnitte sind davon nicht betroffen. Sollte Deezer diesen Zugang schließen, wird eine andere Musikquelle gesucht.
 
-**Datenschutz.** Vornamen, Antworten und Punktestände bleiben auf dem eigenen Computer. Während einer Partie erhalten Deezer, Apple und TMDB Anfragen und damit die IP-Adresse des Internetanschlusses. Beim Start fragt das Spiel bei GitHub ab, ob es eine neue Version gibt. Ist der Zugriff über 4G / 5G eingeschaltet, läuft der Datenverkehr aller, die ihn nutzen, über Cloudflare.
+**Datenschutz.** Vornamen, Antworten und Punktestände bleiben auf dem eigenen Computer. Während einer Partie erhalten Deezer, Apple und TMDB Anfragen und damit die IP-Adresse des Internetanschlusses. Beim Start fragt das Spiel bei GitHub nach, ob es eine neue Version gibt. Ist der Zugriff über 4G / 5G eingeschaltet, läuft der Datenverkehr aller, die ihn nutzen, über Cloudflare.
 
 **Quellen**
 

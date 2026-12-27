@@ -33,7 +33,7 @@ One computer plays the clips, everyone answers on their phone.
 - **Typed answers**, with tolerance for spelling mistakes, or **multiple choice**.
 - **Five difficulty levels**, from "Easy" to "Locked in a room with music on 24/7 since birth".
 - **Your rules**: years, genres, number of rounds, length of the clips and of the answering time.
-- **Twelve languages**: English, Français, Español, Deutsch, Italiano, Português, Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Each device follows its own. Films and series go by their English title, or by their original title in the language they were made in: a French film keeps its French title on a device set to French.
+- **Twelve languages**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Each device follows its own. Films and series go by their English title, or by their original title in the language they were made in: a French film keeps its French title on a device set to French.
 - **Players on 4G / 5G** can join through a temporary address, which you can protect with a password.
 - **Control from a tablet**, past games, updates offered at startup.
 

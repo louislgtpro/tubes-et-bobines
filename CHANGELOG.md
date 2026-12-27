@@ -2,6 +2,13 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.5.1 (2026-12-27)
+
+- Every translation has been reread: clearer and more natural sentences on the screens, in the legal notices and in the READMEs, in all the languages besides English.
+- French: the level above Medium is now called “Difficile”.
+- Spanish: a list of names now reads “e Isabelle”, not “y Isabelle”.
+- Arabic: a name written in Latin letters stays next to its colour, on the main screen and on phones.
+
 ## 2.5.0 (2026-12-27)
 
 - **Changelog** on the main screen, at the bottom next to the legal notices: what changed in each version (in English).
