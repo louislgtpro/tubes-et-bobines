@@ -234,7 +234,7 @@ bun tubes.js
 **仅限私人使用**。鉴于本游戏会加载音乐、片段和图片，只能在私人场合游玩，即在家中与家人、朋友免费游玩。未经权利人事先许可，禁止在公开场合、营业场所、活动或直播中使用，也禁止以营利为目的使用。Deezer、Apple 和 TMDB 的使用条款在私人使用时同样对您适用，您应自行遵守。
 
 > [!IMPORTANT]
-> 2026 年 12 月，Deezer [在其论坛上宣布](https://en.deezercommunity.com/features-feedback-44/deezer-api-shutdown-in-january-2027-why-has-there-been-no-formal-announcement-83774)将于 2027 年 1 月终止对其公共 API 的免费开放访问，随后又表示[时间安排仍在评估中](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699)。目前没有确认的日期。歌曲和影视音乐约占题库的四分之三，均来自 Deezer，可能在不另行通知的情况下无法播放。电影图片和视频片段不受影响。如果 Deezer 关闭此访问，将另寻其他音乐来源。
+> 2026 年 12 月，Deezer [在其论坛的一条回复中称](https://web.archive.org/web/20261221073927/https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699)，将于 2027 年 1 月终止对其公共 API 的免登录访问。该回复此后已被改写，现在称 [Deezer 正在评估时间安排](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699)。是否关闭、何时关闭，目前均未确认。歌曲和影视音乐约占题库的四分之三，均来自 Deezer，可能在不另行通知的情况下无法播放。电影图片和视频片段不受影响。如果 Deezer 关闭此访问，将另寻其他音乐来源。
 
 **隐私**。名字、答案和分数保存在您的电脑上。游戏过程中，Deezer、Apple 和 TMDB 会收到请求，因此会获知您的 IP 地址。游戏启动时会向 GitHub 查询是否有新版本。如果您开启 4G / 5G 访问，以该方式加入的玩家，其流量会经由 Cloudflare 传输。
 

@@ -2,6 +2,10 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.5.2 (2026-12-28)
+
+- The Deezer notice, in the legal notices and the READMEs, now matches what is known: in December, Deezer wrote on its forum that access to its public API without signing in would end in January 2027, then rewrote that reply to say the timeline is under review. Neither the closure nor a date is confirmed. The README links to an archived copy of the first reply and to the current one.
+
 ## 2.5.1 (2026-12-27)
 
 - Every translation has been reread: clearer and more natural sentences on the screens, in the legal notices and in the READMEs, in all the languages besides English.
