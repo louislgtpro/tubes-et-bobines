@@ -43,7 +43,7 @@ function receive(message) {
   if (message.type === "password") {
     // Already given on this phone: sent again automatically after a dropout or a reload.
     if (!message.error && localStorage.getItem("password")) return link.send("password", { password: localStorage.getItem("password") });
-    localStorage.removeItem("password");
+    if (message.error?.[0] !== "error.attempts") localStorage.removeItem("password"); // too many tries: the saved one may well be right
     notice = message.error ? t(...message.error) : "";
     return welcome(false, true);
   }
@@ -104,6 +104,7 @@ function receive(message) {
   } else if (phase === "playing" || phase === "answering") {
     if (round !== state.round) {
       round = state.round;
+      $("#still").removeAttribute("src"); // the same address can come back in a later game
       for (const f of fields) f.value = state.answer[f.name] ?? "";
       drawChoices();
     } else if (fresh && !team.submitted) flush(); // network dropout: what is written here is newer than what the server has

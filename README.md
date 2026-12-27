@@ -27,7 +27,7 @@ One computer plays the clips, everyone answers on their phone.
 
 ## Features
 
-- **9,868 titles**: 6,222 songs in 16 genres since 1960, 1,360 pieces of film and TV music, 1,543 film images and 743 video clips. About a quarter of the songs are French.
+- **9,867 titles**: 6,221 songs in 16 genres since 1960, 1,360 pieces of film and TV music, 1,543 film images and 743 video clips. About a quarter of the songs are French.
 - **Nothing to install on the phones**, no account: players scan a QR code.
 - **Teams or individual players**, up to 6 teams or 12 players.
 - **Typed answers**, with tolerance for spelling mistakes, or **multiple choice**.

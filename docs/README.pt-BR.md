@@ -29,7 +29,7 @@ Um computador toca os trechos, e cada um responde no próprio celular.
 
 ## Recursos
 
-- **9.868 títulos**: 6.222 músicas de 16 gêneros desde 1960, 1.360 trilhas de filmes e séries, 1.543 imagens de filmes e 743 trechos de vídeo. Cerca de um quarto das músicas são francesas.
+- **9.867 títulos**: 6.221 músicas de 16 gêneros desde 1960, 1.360 trilhas de filmes e séries, 1.543 imagens de filmes e 743 trechos de vídeo. Cerca de um quarto das músicas são francesas.
 - **Nada para instalar nos celulares**, sem conta: os participantes escaneiam um QR Code.
 - **Em equipes ou individual**, até 6 equipes ou 12 participantes.
 - **Resposta escrita**, com tolerância a erros de ortografia, ou **múltipla escolha**.

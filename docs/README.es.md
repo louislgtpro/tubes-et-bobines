@@ -29,7 +29,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 
 ## Características
 
-- **9868 títulos**: 6222 canciones de 16 géneros desde 1960, 1360 piezas de música de cine y TV, 1543 imágenes de películas y 743 clips de vídeo. Alrededor de una cuarta parte de las canciones son francesas.
+- **9867 títulos**: 6221 canciones de 16 géneros desde 1960, 1360 piezas de música de cine y TV, 1543 imágenes de películas y 743 clips de vídeo. Alrededor de una cuarta parte de las canciones son francesas.
 - **Nada que instalar en los teléfonos**, sin cuentas: basta con escanear un código QR.
 - **Por equipos o individual**, hasta 6 equipos o 12 participantes.
 - **Respuesta escrita**, con tolerancia a las faltas de ortografía, u **opción múltiple**.

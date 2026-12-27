@@ -29,7 +29,7 @@ Ein Computer spielt die Ausschnitte ab, alle antworten auf ihrem Handy.
 
 ## Funktionen
 
-- **9.868 Titel**: 6.222 Songs aus 16 Genres seit 1960, 1.360 Stücke Film- und Serienmusik, 1.543 Filmbilder und 743 Videoausschnitte. Etwa ein Viertel der Songs ist französisch.
+- **9.867 Titel**: 6.221 Songs aus 16 Genres seit 1960, 1.360 Stücke Film- und Serienmusik, 1.543 Filmbilder und 743 Videoausschnitte. Etwa ein Viertel der Songs ist französisch.
 - **Auf den Handys muss nichts installiert werden**, kein Konto: Wer mitspielt, scannt einen QR-Code.
 - **In Teams oder einzeln**, bis zu 6 Teams oder 12 Personen.
 - **Antworten eintippen**, wobei Rechtschreibfehler verziehen werden, oder **Multiple Choice**.

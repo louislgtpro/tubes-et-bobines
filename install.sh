@@ -116,6 +116,7 @@ main() {
   esac
   for tool in curl tar; do has "$tool" || fail "$tool is missing. Install it, then try again."; done
   PATH="$PATH:$HOME/.bun/bin"
+  has bun || has unzip || fail "unzip is missing. Install it, then try again." # Bun's installer needs it
   if [ -e "$BIN/tubes" ] && ! grep -q "Tubes & Bobines" "$BIN/tubes"; then fail "Another program already uses the name $BIN/tubes. Nothing was changed."; fi
   WORK=$(mktemp -d) || fail "Could not create a temporary folder."
   trap 'rm -rf "$WORK" "$DIR/app.new"' EXIT

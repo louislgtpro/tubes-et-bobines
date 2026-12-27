@@ -29,7 +29,7 @@ Un computer riproduce le clip, ognuno risponde dal proprio telefono.
 
 ## Funzionalità
 
-- **9868 titoli**: 6222 canzoni di 16 generi dal 1960, 1360 musiche di film e serie TV, 1543 immagini di film e 743 clip video. Circa un quarto delle canzoni è francese.
+- **9867 titoli**: 6221 canzoni di 16 generi dal 1960, 1360 musiche di film e serie TV, 1543 immagini di film e 743 clip video. Circa un quarto delle canzoni è francese.
 - **Niente da installare sui telefoni**, nessun account: basta inquadrare un codice QR.
 - **A squadre o individuale**, fino a 6 squadre o 12 partecipanti.
 - **Risposta scritta**, con tolleranza per gli errori di ortografia, oppure **risposta multipla**.

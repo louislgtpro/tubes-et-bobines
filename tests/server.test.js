@@ -57,6 +57,21 @@ test("access: the main screen stays reserved for this computer", async () => {
   expect((await fetch(`${HTTP}/clip`, { headers: { host: "mbp.local" } })).status).toBe(404);
 });
 
+test("a crafted message or request neither stops the server nor shows its files", async () => {
+  const host = client("host=crafted");
+  await host.until((m) => m.phase);
+  await host.send("create", { solo: true, styles: ["pop"], count: 10, level: "easy", from: 1980, to: 2010, clip: 10, answer: 10 });
+  const phone = client("code=");
+  await phone.until((m) => m.solo);
+  await phone.send("enter", { name: { toString: 1 } }); // a "name" that cannot be turned into text
+  await phone.send("enter", { name: "Still here" });
+  expect(phone.last.phase).toBe("lobby");
+  const page = await fetch(`${HTTP}/ws`, { headers: { origin: "null" } });
+  expect(await page.text()).not.toContain("server.js");
+  await host.send("reset");
+  for (const c of [phone, host]) c.ws.close();
+});
+
 test("iPad: the secret key, and only it, opens the main screen; the music comes out of one device only", async () => {
   const mac = client("host=mac");
   const { key } = await mac.until((m) => m.phase);
@@ -123,6 +138,11 @@ test.skipIf(process.platform === "win32")("4G/5G: separate door, password before
   for (let i = 0; i < 30; i++) pirate.ws.send(JSON.stringify({ type: "password", password: `attempt ${i}` }));
   await pirate.send("password", { password: "sunshine" });
   expect(pirate.last.error).toEqual(["error.attempts"]);
+  // Wrong guesses lock out the device that made them, not the others.
+  const other = client("code=", { headers: { "cf-connecting-ip": "203.0.113.2" } }, door);
+  await other.until((m) => m.type === "password");
+  await other.send("password", { password: "sunshine" });
+  expect(other.last.type).toBe("unknown");
 
   await mac.send("internet", { on: false });
   expect(mac.last.internet.status).toBe("off");
@@ -251,13 +271,20 @@ test("individual players: joining by first name, removal, return, next game", as
   await host.send("kick", { team: 2 });
   expect(intruder.last).toEqual({ type: "unknown", solo: true });
   expect(host.last.teams.length).toBe(2);
+  const others = [];
   for (let n = 3; n <= 13; n++) {
     const p = client("code=");
     await p.until((m) => m.solo);
     await p.send("enter", { name: `Player ${n}` });
     expect(p.last.type).toBe(n === 13 ? "refused" : "state");
-    p.ws.close();
+    others.push(p);
   }
+  // Full: a newcomer takes the seat of someone who left without scoring.
+  others[0].ws.close();
+  await host.until((m) => !m.teams[2].online);
+  await others.at(-1).send("enter", { name: "Player 13" });
+  expect(others.at(-1).last.me).toBe(2);
+  for (const p of others) p.ws.close();
 
   // Léa loses her page and comes back with her code; Tom has cleared everything and comes back with his first name.
   léa.ws.close();
@@ -277,6 +304,24 @@ test("individual players: joining by first name, removal, return, next game", as
   await host.until((m) => m.phase === "revealed", 1000);
   await intruder.send("enter", { name: "Player 5" });
   expect(intruder.last.teams[intruder.last.me].marks).toEqual({ artist: false, title: false, year: false });
+  // Someone new during the reveal: a point corrected for them is saved with the round.
+  const late = client("code=");
+  await late.until((m) => m.solo);
+  await late.send("enter", { name: "Late" });
+  const seat = late.last.me;
+  await host.send("toggle", { team: seat, field: "year" });
+  const saved = (await (await fetch(`${HTTP}/history`)).json()).at(-1);
+  expect([saved.teams[seat].name, saved.teams[seat].score, saved.rounds.at(-1).results[seat].marks.year]).toEqual(["Late", 1, true]);
+  late.ws.close();
+  await host.until((m) => !m.teams[seat].online);
+  // Gone but holding a point: the seat stays theirs.
+  const next = client("code=");
+  await next.until((m) => m.solo);
+  await next.send("enter", { name: "Next" });
+  expect(next.last.me).not.toBe(seat);
+  expect(host.last.teams[seat].name).toBe("Late");
+  next.ws.close();
+  await host.until((m) => !m.teams[next.last.me].online);
 
   await host.send("reset");
   await host.send("create", settings);
@@ -475,19 +520,27 @@ globalThis.fetch = Object.assign((input, init) => {
   }
 }, 150_000);
 
-test("past games from before 2.3.0: the file is renamed and its French ids are read as English", async () => {
-  const dir = mkdtempSync(join(fake, "former-"));
-  await Bun.write(join(dir, "historique.json"), JSON.stringify([{ id: "2026-01-01", level: "facile", qcm: true, styles: ["ecran", "variete"], rounds: [{ id: "x", kind: "serie", style: "ecran", results: [] }] }]));
+// A server of its own: what it locks out and the files it finds do not disturb the other tests.
+test("an unreadable history is set aside, and team codes cannot be guessed", async () => {
+  const dir = mkdtempSync(join(fake, "alone-"));
+  await Bun.write(join(dir, "history.json"), "{}");
   const base = "http://127.0.0.1:4398";
-  const old = Bun.spawn(["bun", "src/server.js"], { cwd: join(import.meta.dir, ".."), env: { ...process.env, HOST: "127.0.0.1", PORT: "4398", HISTORY: join(dir, "history.json") }, stdout: "ignore" });
+  const alone = Bun.spawn(["bun", "src/server.js"], { cwd: join(import.meta.dir, ".."), env: { ...process.env, HOST: "127.0.0.1", PORT: "4398", HISTORY: join(dir, "history.json") }, stdout: "ignore" });
   try {
     for (let i = 0; i < 50; i++) if (await fetch(base).then(() => true, () => false)) break;
       else await Bun.sleep(100);
-    const [game] = await (await fetch(`${base}/history`)).json();
-    expect([game.multiple, game.level, game.styles, game.rounds[0].style, game.rounds[0].kind]).toEqual([true, "easy", ["screen", "french"], "screen", "series"]);
-    expect((await readdir(dir)).sort()).toEqual(["history.json"]);
+    expect(await readdir(dir)).toEqual([expect.stringMatching(/^history\.json\.unreadable-\d+$/)]);
+    const host = client("host", {}, base);
+    await host.until((m) => m.phase);
+    await host.send("create", { teams: [{ name: "A", players: 1 }], styles: ["pop"], count: 10, level: "easy", from: 1980, to: 2010, clip: 10, answer: 10 });
+    const { code } = host.last.teams[0];
+    for (let i = 0; i < 30; i++) await client("code=ZZZZ", {}, base).until((m) => m.type === "unknown");
+    const thief = client(`code=${code}`, {}, base); // even the right code is no longer looked up
+    await thief.until((m) => m.type || m.phase);
+    expect(thief.last.type).toBe("unknown");
+    host.ws.close();
   } finally {
-    old.kill();
-    await old.exited;
+    alone.kill();
+    await alone.exited;
   }
 });

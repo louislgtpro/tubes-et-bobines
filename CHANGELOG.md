@@ -2,6 +2,19 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.4.1 (2026-12-27)
+
+- A crafted message from a phone could stop the server: it is now ignored.
+- An error page could show file paths of the computer running the game.
+- A phone could show the picture of an earlier game during an image round.
+- Guessing team codes or the password is limited per device, so one device no longer locks everyone out.
+- Individual players: absent players without points give up their seat when the game is full, and a player joining during the reveal is saved to the history.
+- A very long browser header no longer slows the game down.
+- The installer asks for `unzip` before installing Bun on Linux.
+- A release is published only after the tests pass.
+- Histories from before 2.3.0 (`historique.json`) are no longer imported.
+- A song listed twice was removed.
+
 ## 2.4.0 (2026-12-27)
 
 - The README is available in the twelve languages of the game, with a language bar at the top.

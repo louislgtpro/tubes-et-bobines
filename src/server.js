@@ -1,7 +1,7 @@
 // Tubes & Bobines local server. Start: bun tubes.js, or bun src/server.js without opening the main screen  (PORT, HOST and HISTORY optional)
 import { existsSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { hostname, networkInterfaces, tmpdir } from "node:os";
-import { basename, delimiter, dirname, join } from "node:path";
+import { delimiter } from "node:path";
 import { fileURLToPath } from "node:url";
 import { choices, correct, drawSession, drawTrack, judgeChoice, LEVELS, mainArtist, medium, STYLES, vocabulary } from "./game.js";
 import { lanAddress, localUrl, PORTS, REPOSITORY } from "./network.js";
@@ -49,17 +49,12 @@ function labels({ track, choices }, lang) {
 // ---------- History: a single file, next to the game, rewritten at each revealed answer ----------
 
 const HISTORY = process.env.HISTORY ?? fileURLToPath(new URL("history.json", ROOT));
-// Before 2.3.0 the file was called historique.json and some ids were French: past games are carried over.
-const FORMER = join(dirname(HISTORY), "historique.json");
-if (basename(HISTORY) === "history.json" && !existsSync(HISTORY) && existsSync(FORMER)) renameSync(FORMER, HISTORY);
-const RENAMED = { variete: "french", ecran: "screen", serie: "series", facile: "easy", moyen: "medium", intermediaire: "intermediate", melomane: "expert", h24: "nonstop" };
-const renamed = (id) => RENAMED[id] ?? id;
-const upgrade = ({ qcm, ...g }) => ({ ...g, multiple: g.multiple ?? qcm, level: renamed(g.level), styles: g.styles?.map(renamed), rounds: g.rounds.map((r) => ({ ...r, style: renamed(r.style), kind: renamed(r.kind) })) });
-
 function readHistory() {
   if (!existsSync(HISTORY)) return [];
   try {
-    return JSON.parse(readFileSync(HISTORY, "utf8")).map(upgrade);
+    const games = JSON.parse(readFileSync(HISTORY, "utf8"));
+    if (!games.every((g) => Array.isArray(g.rounds))) throw new Error("not a history");
+    return games;
   } catch {
     renameSync(HISTORY, `${HISTORY}.unreadable-${Date.now()}`); // set aside, never overwritten
     return [];
@@ -236,10 +231,17 @@ function enter(ws, message) {
   let player = game.teams.find((t) => t.name.toLowerCase() === name.toLowerCase());
   if (player && onlineCodes().has(player.code)) return ["error.taken"];
   if (!player) {
-    if (game.teams.length >= MAX_PLAYERS) return ["error.full", { n: MAX_PLAYERS }];
+    // When full, a newcomer takes the seat of someone who left without scoring. Same number: results are stored by seat.
+    const online = onlineCodes();
+    const seat = game.teams.length < MAX_PLAYERS ? game.teams.length : game.teams.findIndex((t) => !t.score && !online.has(t.code));
+    if (seat < 0) return ["error.full", { n: MAX_PLAYERS }];
     player = newTeam(name, 1, newCode(new Set(game.teams.map((t) => t.code))));
-    if (game.phase === "revealed") player.marks = mark(player).marks;
-    game.teams.push(player);
+    game.teams[seat] = player;
+    for (const round of game.rounds) if (round.results?.[seat]) round.results[seat] = { answer: {}, marks: {} };
+    if (game.phase === "revealed") {
+      player.marks = mark(player).marks;
+      current().results[seat] = { answer: player.answer, marks: player.marks };
+    }
   }
   ws.data.code = player.code;
   ws.send(JSON.stringify({ type: "welcome", code: player.code }));
@@ -452,7 +454,7 @@ const PUBLIC = Object.fromEntries(["style.css", "common.js", "i18n.js", "play.js
 // A device's language: the one chosen on it, otherwise its browser's.
 function languageOf(request) {
   const chosen = (request.headers.get("cookie") ?? "").match(/(?:^|; *)lang=([\w-]+)/)?.[1];
-  return Object.hasOwn(LANGUAGES, chosen) ? chosen : chooseLanguage(request.headers.get("accept-language"));
+  return Object.hasOwn(LANGUAGES, chosen) ? chosen : chooseLanguage(request.headers.get("accept-language")?.slice(0, 200)); // a huge header costs time
 }
 
 const count = (sort) => catalogue.filter((t) => (t.kind ? medium(t) : "song") === sort).length;
@@ -485,7 +487,9 @@ function answer(request, server, { here = false, outside = false }) {
     const asHost = url.searchParams.has("host");
     if (asHost && !host) return new Response("Main screen only", { status: 403 });
     const wanted = url.searchParams.get("lang");
-    const data = { lang: Object.hasOwn(LANGUAGES, wanted) ? wanted : languageOf(request), host: asHost, here, outside: outside && !host, screen: url.searchParams.get("host"), code: asHost ? null : (url.searchParams.get("code") ?? "").toUpperCase().slice(0, 4) };
+    // Through the tunnel every visitor comes from this computer: Cloudflare gives their address in a header.
+    const from = outside ? request.headers.get("cf-connecting-ip") ?? "" : server.requestIP(request)?.address;
+    const data = { from, lang: Object.hasOwn(LANGUAGES, wanted) ? wanted : languageOf(request), host: asHost, here, outside: outside && !host, screen: url.searchParams.get("host"), code: asHost ? null : (url.searchParams.get("code") ?? "").toUpperCase().slice(0, 4) };
     return server.upgrade(request, { data }) ? undefined : new Response("WebSocket expected", { status: 400 });
   }
   if (url.pathname === "/clip") {
@@ -504,8 +508,29 @@ function answer(request, server, { here = false, outside = false }) {
   return PUBLIC[url.pathname] ? file(PUBLIC[url.pathname]) : new Response("Not found", { status: 404 });
 }
 
+// What a phone or the main screen asks for.
+function receive(ws, message) {
+  if (typeof message?.type !== "string") return;
+  if (!sockets.has(ws)) return message.type === "password" && unlock(ws, message.password); // not admitted yet, or replaced
+  if (ws.data.host) {
+    if (!Object.hasOwn(hostActions, message.type)) return;
+    const error = hostActions[message.type](message, ws);
+    if (error) return ws.send(JSON.stringify({ type: "error", error }));
+    return broadcast();
+  }
+  if (message.type === "enter") {
+    const error = enter(ws, message);
+    return error ? ws.send(JSON.stringify({ type: "refused", error })) : broadcast();
+  }
+  const team = game?.teams.find((t) => t.code === ws.data.code);
+  if (!team || !Object.hasOwn(teamActions, message.type)) return;
+  teamActions[message.type](team, message);
+  if (message.type !== "draft") broadcast();
+}
+
 const options = {
   hostname: process.env.HOST ?? "::",
+  development: false, // an error page never shows source lines or file paths
   fetch: (request, server) => answer(request, server, { here: isHere(request, server) }),
   websocket: {
     idleTimeout: 30,
@@ -518,28 +543,12 @@ const options = {
       if (sockets.delete(ws)) broadcast();
     },
     message(ws, raw) {
-      let message;
+      // A crafted message (a name that is not text…) must never stop the game.
       try {
-        message = JSON.parse(raw);
-      } catch {
-        return;
+        receive(ws, JSON.parse(raw));
+      } catch (error) {
+        if (!(error instanceof SyntaxError)) console.error(`  ${error.message}`);
       }
-      if (typeof message?.type !== "string") return;
-      if (!sockets.has(ws)) return message.type === "password" && unlock(ws, message.password); // not admitted yet, or replaced
-      if (ws.data.host) {
-        if (!Object.hasOwn(hostActions, message.type)) return;
-        const error = hostActions[message.type](message, ws);
-        if (error) return ws.send(JSON.stringify({ type: "error", error }));
-        return broadcast();
-      }
-      if (message.type === "enter") {
-        const error = enter(ws, message);
-        return error ? ws.send(JSON.stringify({ type: "refused", error })) : broadcast();
-      }
-      const team = game?.teams.find((t) => t.code === ws.data.code);
-      if (!team || !Object.hasOwn(teamActions, message.type)) return;
-      teamActions[message.type](team, message);
-      if (message.type !== "draft") broadcast();
     },
   },
 };
@@ -553,7 +562,28 @@ function listen() {
     }
 }
 
+// Wrong passwords and team codes are counted per device, so that a prankster only locks themself out, with a ceiling
+// for everyone together against a guesser that keeps changing address: 30 a minute per device, 100 in all.
+function guesses() {
+  let wrong = []; // [when, device] over the last minute
+  return {
+    over(from) {
+      wrong = wrong.filter(([at]) => at > Date.now() - 60_000);
+      return wrong.length >= 100 || wrong.filter(([, by]) => by === from).length >= 30;
+    },
+    add: (from) => wrong.push([Date.now(), from]),
+  };
+}
+const badCodes = guesses();
+const badPasswords = guesses();
+
 function admit(ws) {
+  const { data } = ws;
+  // A code that leads to no team counts as a guess; past the limit, none is looked up.
+  if (data.code) {
+    if (badCodes.over(data.from)) data.code = "";
+    else if (!game?.teams.some((t) => t.code === data.code)) badCodes.add(data.from);
+  }
   // Only one phone answers per team or per player: the last one connected takes over.
   if (ws.data.code)
     for (const other of sockets)
@@ -566,16 +596,14 @@ function admit(ws) {
   broadcast();
 }
 
-// Password asked of players coming from the Internet. Case and surrounding spaces do not matter; 30 mistakes a minute at most, all phones combined.
+// Password asked of players coming from the Internet. Case and surrounding spaces do not matter.
 let password = "";
-let mistakes = [];
 function unlock(ws, given) {
   if (!ws.data.outside) return;
-  mistakes = mistakes.filter((at) => at > Date.now() - 60_000);
   const refuse = (error) => ws.send(JSON.stringify({ type: "password", error }));
-  if (mistakes.length >= 30) return refuse(["error.attempts"]);
+  if (badPasswords.over(ws.data.from)) return refuse(["error.attempts"]);
   if (password && String(given ?? "").trim().toLowerCase() !== password.toLowerCase()) {
-    mistakes.push(Date.now());
+    badPasswords.add(ws.data.from);
     return refuse(["error.password"]);
   }
   admit(ws);

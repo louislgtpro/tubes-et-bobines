@@ -29,7 +29,7 @@ Un ordinateur diffuse les extraits, chacun répond sur son téléphone.
 
 ## Fonctionnalités
 
-- **9 868 titres** : 6 222 chansons dans 16 styles depuis 1960, 1 360 musiques de films et de séries, 1 543 images de films et 743 extraits vidéo. Environ un quart des chansons sont françaises.
+- **9 867 titres** : 6 221 chansons dans 16 styles depuis 1960, 1 360 musiques de films et de séries, 1 543 images de films et 743 extraits vidéo. Environ un quart des chansons sont françaises.
 - **Rien à installer sur les téléphones**, aucun compte : les joueurs scannent un QR code.
 - **En équipes ou en joueurs individuels**, jusqu'à 6 équipes ou 12 joueurs.
 - **Réponses à écrire**, avec une tolérance pour les fautes d'orthographe, ou **choix multiples**.

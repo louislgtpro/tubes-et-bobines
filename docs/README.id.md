@@ -29,7 +29,7 @@ Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 
 ## Fitur
 
-- **9.868 judul**: 6.222 lagu dalam 16 genre sejak 1960, 1.360 karya musik film dan TV, 1.543 gambar film, dan 743 cuplikan video. Sekitar seperempat lagunya adalah lagu Prancis.
+- **9.867 judul**: 6.221 lagu dalam 16 genre sejak 1960, 1.360 karya musik film dan TV, 1.543 gambar film, dan 743 cuplikan video. Sekitar seperempat lagunya adalah lagu Prancis.
 - **Tidak perlu memasang apa pun di ponsel**, tanpa akun: pemain cukup memindai kode QR.
 - **Tim atau perorangan**, hingga 6 tim atau 12 pemain.
 - **Jawaban tertulis**, dengan toleransi terhadap salah eja, atau **pilihan ganda**.
