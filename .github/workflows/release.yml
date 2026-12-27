@@ -1,0 +1,24 @@
+# A vX.Y.Z tag publishes the release: the installer and "tubes update" download this archive.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Archive and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          version=$(jq -r .version package.json)
+          [ "$TAG" = "v$version" ] || { echo "Tag $TAG does not match package.json ($version)"; exit 1; }
+          awk -v title="## $version" 'index($0, "## ") == 1 { on = index($0, title " ") == 1; next } on' CHANGELOG.md > notes.md
+          [ -s notes.md ] || { echo "No notes for $version in CHANGELOG.md"; exit 1; }
+          git archive --format=tar.gz -o tubes-et-bobines.tar.gz "$TAG"
+          gh release create "$TAG" tubes-et-bobines.tar.gz --title "Tubes & Bobines $version" --notes-file notes.md

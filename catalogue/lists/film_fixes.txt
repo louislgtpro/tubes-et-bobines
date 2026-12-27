@@ -1,0 +1,47 @@
+# Manual fixes: "no | film or track title" excludes it; "no | French title | year" excludes only the album found automatically; "year | French title | year read | correct year".
+no | XXx
+no | Star Academy
+no | Secret Story
+no | Frenchie Shore
+no | La France a un incroyable talent
+no | Taratata
+no | Saturday Night Live
+no | Jackass
+no | As Aventuras de Gui & Estopa
+no | VisionQuest
+no | Blade Runner 2099
+no | Chillin' Like a Villain
+no | Do You Hear The People Sing?
+no | Les Schtroumpfs | 2011
+no | 365 Jours | 2020
+no | Jusqu'à la garde | 2017
+no | The Apprentice | 2024
+no | Innocents: The Dreamers | 2003
+no | Sex and the City | 1998
+no | Engrenages | 2005
+no | Esprits criminels | 2005
+no | You Can See Everything | 2026
+no | Les As de la jungle | 2013
+no | La Rafle | 2010
+no | Bienvenue chez les Loud | 2016
+no | Victoria | 2016
+no | La Belle et la Bête | 2014
+no | Insaisissables | 2013
+no | Comme un chef | 2012
+no | Le Solitaire | 1987
+no | L'Été dernier | 2023
+no | La guerre est déclarée | 2011
+no | Traitement de choc | 1973
+no | Le Tueur | 1972
+no | Xanadu | 2011
+no | Les Liaisons dangereuses | 2003
+no | La Dernière Vague | 2019
+no | La Révolution | 2020
+no | Les Seigneurs | 2012
+no | Cendrillon | 2015
+no | Civil War | 2024
+no | Babel | 2006
+no | Sans toit ni loi | 1985
+no | Heroes | 2006
+no | Lucifer | 2016
+no | Mentalist | 2008

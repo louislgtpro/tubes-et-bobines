@@ -1,0 +1,14 @@
+{
+  "name": "tubes-et-bobines",
+  "version": "2.4.0",
+  "description": "Music, film and TV quiz for the living room: one computer plays the clips, everyone answers on their phone.",
+  "author": "louislgtpro",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "repository": "github:louislgtpro/tubes-et-bobines",
+  "scripts": {
+    "start": "bun tubes.js",
+    "test": "bun test"
+  }
+}

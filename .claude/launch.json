@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "test-local", "runtimeExecutable": "env", "runtimeArgs": ["HOST=127.0.0.1", "PORT=4321", "HISTORY=/tmp/tubes-test.json", "bun", "src/server.js"], "port": 4321 }
+  ]
+}

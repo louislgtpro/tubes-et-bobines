@@ -1,0 +1,705 @@
+# Signature tunes picked by hand: French title | year | artist on Deezer | track | artist to display (optional)
+Love Story | 1970 | Francis Lai | Theme from Love Story
+Le Parrain | 1972 | Nino Rota | Love Theme from The Godfather
+Shaft | 1971 | Isaac Hayes | Theme From Shaft
+Super Fly | 1972 | Curtis Mayfield | Superfly
+L'Arnaque | 1973 | Marvin Hamlisch | The Entertainer
+L'Exorciste | 1973 | Mike Oldfield | Tubular Bells
+Les Dents de la mer | 1975 | John Williams | Main Title (Theme From Jaws)
+Rocky | 1976 | Bill Conti | Gonna Fly Now
+Rocky 3 | 1982 | Survivor | Eye of the Tiger
+Rocky 4 | 1985 | Survivor | Burning Heart
+La Fièvre du samedi soir | 1977 | Bee Gees | Stayin' Alive
+Grease | 1978 | John Travolta | You're The One That I Want
+La Guerre des étoiles | 1977 | John Williams | Star Wars Main Title
+L'Empire contre-attaque | 1980 | John Williams | The Imperial March
+Superman | 1978 | John Williams | Theme from Superman
+Midnight Express | 1978 | Giorgio Moroder | Chase
+Halloween : La Nuit des masques | 1978 | John Carpenter | Halloween Theme
+Voyage au bout de l'enfer | 1978 | John Williams | Cavatina
+Apocalypse Now | 1979 | The Doors | The End
+Hair | 1979 | Galt MacDermot | Aquarius
+Fame | 1980 | Irene Cara | Fame
+Flashdance | 1983 | Irene Cara | Flashdance... What a Feeling
+Footloose | 1984 | Kenny Loggins | Footloose
+Les Blues Brothers | 1980 | The Blues Brothers | Everybody Needs Somebody to Love
+American Gigolo | 1980 | Blondie | Call Me
+Shining | 1980 | Wendy Carlos | The Shining
+Flash Gordon | 1980 | Queen | Flash
+Les Aventuriers de l'arche perdue | 1981 | John Williams | Raiders March
+Les Chariots de feu | 1981 | Vangelis | Chariots of Fire
+Le Professionnel | 1981 | Ennio Morricone | Chi mai
+E.T., l'extra-terrestre | 1982 | John Williams | Flying Theme
+Blade Runner | 1982 | Vangelis | Blade Runner (End Titles)
+Officier et Gentleman | 1982 | Joe Cocker | Up Where We Belong
+Furyo | 1983 | Ryuichi Sakamoto | Merry Christmas Mr. Lawrence
+Scarface | 1983 | Paul Engemann | Scarface (Push It to the Limit)
+Risky Business | 1983 | Bob Seger | Old Time Rock & Roll
+SOS Fantômes | 1984 | Ray Parker Jr. | Ghostbusters
+Le Flic de Beverly Hills | 1984 | Harold Faltermeyer | Axel F
+L'Histoire sans fin | 1984 | Limahl | Never Ending Story
+Terminator | 1984 | Brad Fiedel | The Terminator Theme
+Terminator 2 : Le Jugement dernier | 1991 | Guns N' Roses | You Could Be Mine
+Il était une fois en Amérique | 1984 | Ennio Morricone | Deborah's Theme
+La Fille en rouge | 1984 | Stevie Wonder | I Just Called To Say I Love You
+Purple Rain | 1984 | Prince | Purple Rain
+Paris, Texas | 1984 | Ry Cooder | Paris, Texas
+Gremlins | 1984 | Jerry Goldsmith | The Gremlin Rag
+Retour vers le futur | 1985 | Huey Lewis & The News | The Power Of Love
+Breakfast Club | 1985 | Simple Minds | Don't You (Forget About Me)
+Les Goonies | 1985 | Cyndi Lauper | The Goonies 'R' Good Enough
+Out of Africa | 1985 | John Barry | Main Title (I Had A Farm in Africa)
+Mad Max : Au-delà du dôme du tonnerre | 1985 | Tina Turner | We Don't Need Another Hero
+Soleil de nuit | 1985 | Lionel Richie | Say You, Say Me
+Top Gun | 1986 | Berlin | Take My Breath Away
+Top Gun : Maverick | 2022 | Lady Gaga | Hold My Hand
+Mission | 1986 | Ennio Morricone | Gabriel's Oboe
+9 Semaines ½ | 1986 | Joe Cocker | You Can Leave Your Hat On
+Highlander | 1986 | Queen | A Kind of Magic
+Stand by Me | 1986 | Ben E. King | Stand By Me
+Labyrinthe | 1986 | David Bowie | Magic Dance
+La Folle Journée de Ferris Bueller | 1986 | Yello | Oh Yeah
+Dirty Dancing | 1987 | Bill Medley | (I've Had) The Time of My Life
+Good Morning, Vietnam | 1987 | Louis Armstrong | What A Wonderful World
+Full Metal Jacket | 1987 | Nancy Sinatra | These Boots Are Made for Walkin'
+La Bamba | 1987 | Los Lobos | La Bamba
+Bagdad Café | 1987 | Jevetta Steele | Calling You
+Cocktail | 1988 | The Beach Boys | Kokomo
+Rain Man | 1988 | Hans Zimmer | Leaving Wallbrook
+Beetlejuice | 1988 | Harry Belafonte | Day-O (The Banana Boat Song)
+Cinema Paradiso | 1988 | Ennio Morricone | Cinema Paradiso
+Batman | 1989 | Danny Elfman | The Batman Theme
+Le Cercle des poètes disparus | 1989 | Maurice Jarre | Keating's Triumph
+Pretty Woman | 1990 | Roy Orbison | Oh, Pretty Woman
+Ghost | 1990 | The Righteous Brothers | Unchained Melody
+Danse avec les loups | 1990 | John Barry | The John Dunbar Theme
+Edward aux mains d'argent | 1990 | Danny Elfman | Ice Dance
+Maman, j'ai raté l'avion ! | 1990 | John Williams | Somewhere in My Memory
+Les Affranchis | 1990 | Derek & The Dominos | Layla
+Robin des Bois : Prince des voleurs | 1991 | Bryan Adams | (Everything I Do) I Do It for You
+Thelma et Louise | 1991 | Marianne Faithfull | The Ballad Of Lucy Jordan
+La Famille Addams | 1991 | MC Hammer | Addams Groove
+Bodyguard | 1992 | Whitney Houston | I Will Always Love You
+Reservoir Dogs | 1992 | Stealers Wheel | Stuck In The Middle With You
+Le Dernier des Mohicans | 1992 | Trevor Jones | Promontory
+1492 : Christophe Colomb | 1992 | Vangelis | Conquest of Paradise
+Wayne's World | 1992 | Queen | Bohemian Rhapsody
+Des hommes d'honneur | 1992 | Marc Shaiman | Code Red
+La Liste de Schindler | 1993 | John Williams | Theme from Schindler's List
+Jurassic Park | 1993 | John Williams | Theme From Jurassic Park
+Philadelphia | 1993 | Bruce Springsteen | Streets Of Philadelphia
+La Leçon de piano | 1993 | Michael Nyman | The Heart Asks Pleasure First
+L'Étrange Noël de monsieur Jack | 1993 | Danny Elfman | This Is Halloween
+Last Action Hero | 1993 | AC/DC | Big Gun
+Rasta Rockett | 1993 | Jimmy Cliff | I Can See Clearly Now
+Mrs. Doubtfire | 1993 | Aerosmith | Dude (Looks Like A Lady)
+True Romance | 1993 | Hans Zimmer | You're So Cool
+L'Impasse | 1993 | Joe Cocker | You Are So Beautiful
+Pulp Fiction | 1994 | Dick Dale | Misirlou
+Forrest Gump | 1994 | Alan Silvestri | I'm Forrest... Forrest Gump
+Le Roi lion | 1994 | Elton John | Can You Feel The Love Tonight
+Quatre Mariages et un enterrement | 1994 | Wet Wet Wet | Love Is All Around
+Léon | 1994 | Sting | Shape Of My Heart
+Tueurs nés | 1994 | Leonard Cohen | Waiting for the Miracle
+Priscilla, folle du désert | 1994 | Gloria Gaynor | I Will Survive
+The Mask | 1994 | Royal Crown Revue | Hey Pachuco
+Toy Story | 1995 | Randy Newman | You've Got a Friend in Me
+Braveheart | 1995 | James Horner | For the Love of a Princess
+Batman Forever | 1995 | Seal | Kiss from a Rose
+Bad Boys | 1995 | Inner Circle | Bad Boys
+Seven | 1995 | David Bowie | The Hearts Filthy Lesson
+Heat | 1995 | Moby | God Moving Over the Face of the Waters
+Esprits rebelles | 1995 | Coolio | Gangsta's Paradise
+Desperado | 1995 | Antonio Banderas | Cancion del Mariachi
+Pocahontas | 1995 | Vanessa Williams | Colors of the Wind
+Trainspotting | 1996 | Underworld | Born Slippy
+Roméo + Juliette | 1996 | The Cardigans | Lovefool
+Scream | 1996 | Nick Cave & The Bad Seeds | Red Right Hand
+Space Jam | 1996 | R. Kelly | I Believe I Can Fly
+Une nuit en enfer | 1996 | Tito & Tarantula | After Dark
+Titanic | 1997 | Céline Dion | My Heart Will Go On
+Men in Black | 1997 | Will Smith | Men In Black
+Will Hunting | 1997 | Elliott Smith | Miss Misery
+Jackie Brown | 1997 | Bobby Womack | Across 110th Street
+Le Mariage de mon meilleur ami | 1997 | Diana King | I Say a Little Prayer
+Le Cinquième Élément | 1997 | Eric Serra | The Diva Dance
+Boogie Nights | 1997 | Night Ranger | Sister Christian
+Las Vegas Parano | 1998 | Jefferson Airplane | White Rabbit
+Armageddon | 1998 | Aerosmith | I Don't Want to Miss a Thing
+La Cité des anges | 1998 | The Goo Goo Dolls | Iris
+Mulan | 1998 | Christina Aguilera | Reflection
+The Big Lebowski | 1998 | Kenny Rogers | Just Dropped In (To See What Condition My Condition Was In)
+Le Prince d'Égypte | 1998 | Whitney Houston | When You Believe
+Docteur Dolittle | 1998 | Aaliyah | Are You That Somebody
+Il faut sauver le soldat Ryan | 1998 | John Williams | Hymn to the Fallen
+Matrix | 1999 | Rage Against the Machine | Wake Up
+Fight Club | 1999 | Pixies | Where Is My Mind?
+Coup de foudre à Notting Hill | 1999 | Elvis Costello | She
+American Beauty | 1999 | Thomas Newman | Any Other Name
+Sexe Intentions | 1999 | The Verve | Bitter Sweet Symphony
+Wild Wild West | 1999 | Will Smith | Wild Wild West
+Tarzan | 1999 | Phil Collins | You'll Be in My Heart
+Austin Powers | 1997 | Quincy Jones | Soul Bossa Nova
+American Pie | 1999 | blink-182 | Mutt
+Magnolia | 1999 | Aimee Mann | Save Me
+Eyes Wide Shut | 1999 | Chris Isaak | Baby Did A Bad Bad Thing
+Virgin Suicides | 1999 | Air | Playground Love
+Gladiator | 2000 | Hans Zimmer | Now We Are Free
+Requiem for a Dream | 2000 | Clint Mansell | Lux Aeterna
+Snatch : Tu braques ou tu raques | 2000 | The Stranglers | Golden Brown
+Billy Elliot | 2000 | T. Rex | Cosmic Dancer
+In the Mood for Love | 2000 | Shigeru Umebayashi | Yumeji's Theme
+Charlie et ses drôles de dames | 2000 | Destiny's Child | Independent Women
+O'Brother | 2000 | The Soggy Bottom Boys | I Am A Man Of Constant Sorrow
+Mission impossible 2 | 2000 | Limp Bizkit | Take A Look Around
+Coyote Girls | 2000 | LeAnn Rimes | Can't Fight The Moonlight
+Presque célèbre | 2000 | Elton John | Tiny Dancer
+Shrek | 2001 | Smash Mouth | All Star
+Shrek 2 | 2004 | Counting Crows | Accidentally In Love
+Moulin Rouge | 2001 | Christina Aguilera | Lady Marmalade
+Le Fabuleux Destin d'Amélie Poulain | 2001 | Yann Tiersen | Comptine d'un autre été, l'après-midi
+Le Journal de Bridget Jones | 2001 | Jamie O'Neal | All By Myself
+Donnie Darko | 2001 | Gary Jules | Mad World
+Fast and Furious | 2001 | Ja Rule | Furious
+Lara Croft : Tomb Raider | 2001 | U2 | Elevation
+Le Seigneur des anneaux : La Communauté de l'anneau | 2001 | Enya | May It Be
+Le Seigneur des anneaux : Le Retour du roi | 2003 | Annie Lennox | Into the West
+Harry Potter à l'école des sorciers | 2001 | John Williams | Hedwig's Theme
+Vanilla Sky | 2001 | R.E.M. | All the Right Friends
+Pearl Harbor | 2001 | Faith Hill | There You'll Be
+La Famille Tenenbaum | 2001 | Nico | These Days
+Ocean's Eleven | 2001 | Elvis Presley | A Little Less Conversation
+Spider-Man | 2002 | Chad Kroeger | Hero
+8 Mile | 2002 | Eminem | Lose Yourself
+La Mémoire dans la peau | 2002 | Moby | Extreme Ways
+Arrête-moi si tu peux | 2002 | John Williams | Catch Me If You Can
+28 Jours plus tard | 2002 | John Murphy | In The House - In A Heartbeat
+Chicago | 2002 | Catherine Zeta-Jones | All That Jazz
+Lilo et Stitch | 2002 | Elvis Presley | Burning Love
+Frida | 2002 | Lila Downs | La Llorona
+Kill Bill : Volume 1 | 2003 | Nancy Sinatra | Bang Bang (My Baby Shot Me Down)
+Love Actually | 2003 | Mariah Carey | All I Want for Christmas Is You
+Pirates des Caraïbes : La Malédiction du Black Pearl | 2003 | Klaus Badelt | He's a Pirate
+Lost in Translation | 2003 | The Jesus And Mary Chain | Just Like Honey
+Daredevil | 2003 | Evanescence | Bring Me To Life
+Rock Academy | 2003 | School Of Rock | School of Rock
+La Coccinelle revient | 2005 | Lindsay Lohan | First
+Collatéral | 2004 | Audioslave | Shadow On the Sun
+Troie | 2004 | Josh Groban | Remember
+Garden State | 2004 | The Shins | New Slang
+Lolita malgré moi | 2004 | Kelis | Milkshake
+Starsky et Hutch | 2004 | David Soul | Don't Give Up on Us
+Le Château ambulant | 2004 | Joe Hisaishi | Merry-Go-Round of Life
+Le Voyage de Chihiro | 2001 | Joe Hisaishi | One Summer's Day
+Mon voisin Totoro | 1988 | Azumi Inoue | My Neighbor Totoro
+Princesse Mononoké | 1997 | Joe Hisaishi | The Legend of Ashitaka
+Charlie et la Chocolaterie | 2005 | Danny Elfman | Wonka's Welcome Song
+Hustle and Flow | 2005 | Three 6 Mafia | It's Hard out Here for a Pimp
+Get Rich or Die Tryin' | 2005 | 50 Cent | Hustler's Ambition
+Casino Royale | 2006 | Chris Cornell | You Know My Name
+Quantum of Solace | 2008 | Jack White | Another Way to Die
+Skyfall | 2012 | Adele | Skyfall
+007 Spectre | 2015 | Sam Smith | Writing's On The Wall
+Mourir peut attendre | 2021 | Billie Eilish | No Time To Die
+Les diamants sont éternels | 1971 | Shirley Bassey | Diamonds Are Forever
+L'Homme au pistolet d'or | 1974 | Lulu | The Man With The Golden Gun
+L'Espion qui m'aimait | 1977 | Carly Simon | Nobody Does It Better
+Moonraker | 1979 | Shirley Bassey | Moonraker
+Rien que pour vos yeux | 1981 | Sheena Easton | For Your Eyes Only
+Octopussy | 1983 | Rita Coolidge | All Time High
+Dangereusement vôtre | 1985 | Duran Duran | A View To A Kill
+Tuer n'est pas jouer | 1987 | a-ha | The Living Daylights
+Permis de tuer | 1989 | Gladys Knight | Licence To Kill
+GoldenEye | 1995 | Tina Turner | GoldenEye
+Demain ne meurt jamais | 1997 | Sheryl Crow | Tomorrow Never Dies
+Le monde ne suffit pas | 1999 | Garbage | The World Is Not Enough
+Meurs un autre jour | 2002 | Madonna | Die Another Day
+Le Diable s'habille en Prada | 2006 | KT Tunstall | Suddenly I See
+Marie-Antoinette | 2006 | Bow Wow Wow | I Want Candy
+The Holiday | 2006 | Hans Zimmer | Maestro
+Sexy Dance | 2006 | Ciara | Get Up
+Cars | 2006 | Rascal Flatts | Life Is A Highway
+Dreamgirls | 2006 | Jennifer Hudson | And I Am Telling You I'm Not Going
+High School Musical | 2006 | High School Musical Cast | We're All In This Together
+Little Miss Sunshine | 2006 | DeVotchKa | The Winner Is
+Into the Wild | 2007 | Eddie Vedder | Society
+Juno | 2007 | The Moldy Peaches | Anyone Else But You
+Once | 2007 | Glen Hansard | Falling Slowly
+Transformers | 2007 | Linkin Park | What I've Done
+SuperGrave | 2007 | Van Halen | Panama
+Il était une fois | 2007 | Amy Adams | That's How You Know
+Je suis une légende | 2007 | Bob Marley | Three Little Birds
+Slumdog Millionaire | 2008 | A.R. Rahman | Jai Ho
+Twilight, chapitre II : Tentation | 2009 | Death Cab for Cutie | Meet Me on the Equinox
+Iron Man | 2008 | Black Sabbath | Iron Man
+Iron Man 2 | 2010 | AC/DC | Shoot To Thrill
+Mamma Mia ! | 2008 | Meryl Streep | Mamma Mia
+Camp Rock | 2008 | Demi Lovato | This Is Me
+The Dark Knight : Le Chevalier noir | 2008 | Hans Zimmer | Why So Serious?
+Tonnerre sous les tropiques | 2008 | The Rolling Stones | Sympathy For The Devil
+Avatar | 2009 | Leona Lewis | I See You
+Là-haut | 2009 | Michael Giacchino | Married Life
+Inglourious Basterds | 2009 | David Bowie | Cat People (Putting Out The Fire)
+(500) jours ensemble | 2009 | Regina Spektor | Us
+Hannah Montana, le film | 2009 | Miley Cyrus | The Climb
+Watchmen : Les Gardiens | 2009 | Bob Dylan | The Times They Are A-Changin'
+Inception | 2010 | Hans Zimmer | Time
+Raiponce | 2010 | Mandy Moore | I See the Light
+Moi, moche et méchant 2 | 2013 | Pharrell Williams | Happy
+Tron : L'Héritage | 2010 | Daft Punk | Derezzed
+Le Discours d'un roi | 2010 | Alexandre Desplat | The King's Speech
+Scott Pilgrim | 2010 | Metric | Black Sheep
+Karaté Kid | 2010 | Justin Bieber | Never Say Never
+Drive | 2011 | Kavinsky | Nightcall
+Rio | 2011 | Taio Cruz | Telling The World
+Hunger Games | 2012 | Taylor Swift | Safe & Sound
+Hunger Games : La Révolte, partie 1 | 2014 | James Newton Howard | The Hanging Tree
+Les Misérables | 2012 | Anne Hathaway | I Dreamed a Dream
+Le Hobbit : Un voyage inattendu | 2012 | Neil Finn | Song of the Lonely Mountain
+Project X | 2012 | Kid Cudi | Pursuit of Happiness
+The Hit Girls | 2012 | Anna Kendrick | Cups
+Magic Mike | 2012 | Ginuwine | Pony
+La Reine des neiges | 2013 | Idina Menzel | Let It Go
+La Reine des neiges 2 | 2019 | Idina Menzel | Into the Unknown
+Gatsby le Magnifique | 2013 | Lana Del Rey | Young and Beautiful
+La Vie rêvée de Walter Mitty | 2013 | Junip | Far Away
+Hunger Games : L'Embrasement | 2013 | Coldplay | Atlas
+Le Hobbit : La Désolation de Smaug | 2013 | Ed Sheeran | I See Fire
+Interstellar | 2014 | Hans Zimmer | Cornfield Chase
+Les Gardiens de la Galaxie | 2014 | Blue Swede | Hooked On A Feeling
+Les Gardiens de la Galaxie Vol. 2 | 2017 | Electric Light Orchestra | Mr. Blue Sky
+La Grande Aventure Lego | 2014 | Tegan and Sara | Everything Is AWESOME!!!
+Nos étoiles contraires | 2014 | Charli XCX | Boom Clap
+Divergente | 2014 | Ellie Goulding | Beating Heart
+The Grand Budapest Hotel | 2014 | Alexandre Desplat | Mr. Moustafa
+John Wick | 2014 | Le Castle Vania | Shots Fired
+Fast and Furious 7 | 2015 | Wiz Khalifa | See You Again
+Cinquante nuances de Grey | 2015 | Ellie Goulding | Love Me Like You Do
+Vice-versa | 2015 | Michael Giacchino | Bundle of Joy
+Kingsman : Services secrets | 2014 | Take That | Get Ready For It
+La La Land | 2016 | Ryan Gosling | City of Stars
+Vaiana : La Légende du bout du monde | 2016 | Auli'i Cravalho | How Far I'll Go
+Suicide Squad | 2016 | Twenty One Pilots | Heathens
+Les Trolls | 2016 | Justin Timberlake | CAN'T STOP THE FEELING!
+Zootopie | 2016 | Shakira | Try Everything
+Moonlight | 2016 | Nicholas Britell | The Middle of the World
+Deadpool | 2016 | Juice Newton | Angel of the Morning
+Deadpool 2 | 2018 | Céline Dion | Ashes
+Tous en scène | 2016 | Stevie Wonder | Faith
+Coco | 2017 | Miguel | Remember Me
+Baby Driver | 2017 | The Jon Spencer Blues Explosion | Bellbottoms
+The Greatest Showman | 2017 | Keala Settle | This Is Me
+Call Me by Your Name | 2017 | Sufjan Stevens | Mystery of Love
+Atomic Blonde | 2017 | Nena | 99 Luftballons
+Thor : Ragnarok | 2017 | Led Zeppelin | Immigrant Song
+La Belle et la Bête | 2017 | Ariana Grande | Beauty and the Beast
+La Belle et la Bête | 1991 | Céline Dion | Beauty and the Beast
+La Petite Sirène | 1989 | Samuel E. Wright | Under the Sea
+Aladdin | 1992 | Peabo Bryson | A Whole New World
+Hercule | 1997 | Michael Bolton | Go the Distance
+Oliver et Compagnie | 1988 | Billy Joel | Why Should I Worry?
+Robin des Bois | 1973 | Roger Miller | Oo-de-lally
+Les Aristochats | 1970 | Maurice Chevalier | The Aristocats
+A Star Is Born | 2018 | Lady Gaga | Shallow
+Black Panther | 2018 | Kendrick Lamar | All The Stars
+Spider-Man: New Generation | 2018 | Post Malone | Sunflower
+Bohemian Rhapsody | 2018 | Queen | Don't Stop Me Now
+Avengers: Infinity War | 2018 | Alan Silvestri | Avengers
+Joker | 2019 | Gary Glitter | Rock & Roll, Pt. 2
+Once Upon a Time in Hollywood | 2019 | Jose Feliciano | California Dreamin'
+Parasite | 2019 | Jung Jae Il | The Belt Of Faith
+1917 | 2019 | Thomas Newman | The Night Window
+Aladdin | 2019 | Naomi Scott | Speechless
+Tenet | 2020 | Travis Scott | The Plan
+Soul | 2020 | Jon Batiste | It's All Right
+Eurovision Song Contest: The Story of Fire Saga | 2020 | Will Ferrell | Husavik
+Encanto : La Fantastique Famille Madrigal | 2021 | Carolina Gaitán | We Don't Talk About Bruno
+Dune | 2021 | Hans Zimmer | Paul's Dream
+Elvis | 2022 | Doja Cat | Vegas
+Black Panther: Wakanda Forever | 2022 | Rihanna | Lift Me Up
+Barbie | 2023 | Billie Eilish | What Was I Made For?
+Oppenheimer | 2023 | Ludwig Göransson | Can You Hear The Music
+Super Mario Bros. le film | 2023 | Jack Black | Peaches
+Saltburn | 2023 | Sophie Ellis-Bextor | Murder On The Dancefloor
+Wicked | 2024 | Cynthia Erivo | Defying Gravity
+Twisters | 2024 | Luke Combs | Ain't No Love In Oklahoma
+Challengers | 2024 | Trent Reznor and Atticus Ross | Challengers
+F1, le film | 2025 | Don Toliver | Lose My Mind
+KPop Demon Hunters | 2025 | HUNTR/X | Golden
+Sinners | 2025 | Miles Caton | I Lied to You
+Minecraft, le film | 2025 | Jack Black | Steve's Lava Chicken
+Watership Down | 1978 | Art Garfunkel | Bright Eyes
+Les Guerriers de la nuit | 1979 | Joe Walsh | In the City
+Le Dernier Empereur | 1987 | Ryuichi Sakamoto | The Last Emperor
+Sailor et Lula | 1990 | Chris Isaak | Wicked Game
+Subway | 1985 | Eric Serra | It's Only Mystery
+Le Grand Bleu | 1988 | Eric Serra | The Big Blue Overture
+Nikita | 1990 | Eric Serra | The Dark Side of Time
+Taxi 2 | 2000 | One Shot | Millénaire
+Taxi 3 | 2003 | Doc Gynéco | Taxi
+La Boum | 1980 | Richard Sanderson | Reality
+Le Grand Blond avec une chaussure noire | 1972 | Vladimir Cosma | Le grand blond avec une chaussure noire
+Les Aventures de Rabbi Jacob | 1973 | Vladimir Cosma | Les aventures de Rabbi Jacob
+Diva | 1981 | Vladimir Cosma | Promenade sentimentale
+La Gloire de mon père | 1990 | Vladimir Cosma | La gloire de mon père
+L'As des as | 1982 | Vladimir Cosma | L'as des as
+La Chèvre | 1981 | Vladimir Cosma | La chèvre
+Les Fugitifs | 1986 | Vladimir Cosma | Les fugitifs
+L'Aile ou la Cuisse | 1976 | Vladimir Cosma | L'aile ou la cuisse
+Un éléphant ça trompe énormément | 1976 | Vladimir Cosma | Hello Marylin
+Le Père Noël est une ordure | 1982 | Vladimir Cosma | Le père Noël est une ordure
+Le Dîner de cons | 1998 | Vladimir Cosma | Le dîner de cons
+Les Bronzés | 1978 | Serge Gainsbourg | Sea, Sex and Sun
+Emmanuelle | 1974 | Pierre Bachelet | Emmanuelle
+Les Valseuses | 1974 | Stéphane Grappelli | Les valseuses
+Borsalino | 1970 | Claude Bolling | Borsalino Theme
+Peur sur la ville | 1975 | Ennio Morricone | Peur sur la ville
+Sacco et Vanzetti | 1971 | Joan Baez | Here's to You
+Il était une fois la révolution | 1971 | Ennio Morricone | Giù la testa
+Mon nom est Personne | 1973 | Ennio Morricone | Mon nom est Personne
+On l'appelle Trinita | 1970 | Franco Micalizzi | Trinity
+Le Gendarme en balade | 1970 | Raymond Lefèvre | Marche des gendarmes
+La Folie des grandeurs | 1971 | Michel Polnareff | La folie des grandeurs
+Peau d'âne | 1970 | Anne Germain | Recette pour un cake d'amour
+La Grande Bouffe | 1973 | Philippe Sarde | La grande bouffe
+Dernier domicile connu | 1970 | François de Roubaix | Dernier domicile connu
+Tchao Pantin | 1983 | Charlélie Couture | Tchao Pantin
+Les Ripoux | 1984 | Francis Lai | Les Ripoux
+37°2 le matin | 1986 | Gabriel Yared | Betty et Zorg
+L'Amant | 1992 | Gabriel Yared | L'amant
+Les Uns et les Autres | 1981 | Francis Lai | Les uns et les autres
+Bilitis | 1977 | Francis Lai | Bilitis
+Le Marginal | 1983 | Ennio Morricone | Le marginal
+Jean de Florette | 1986 | Jean-Claude Petit | Jean de Florette
+Arizona Dream | 1993 | Goran Bregovic | In the Death Car
+Le Temps des Gitans | 1988 | Goran Bregovic | Ederlezi
+Underground | 1995 | Goran Bregovic | Kalasnjikov
+Les Visiteurs | 1993 | Era | Enae Volare Mezzo
+La Haine | 1995 | Cut Killer | La Haine
+Le Cinquième Élément | 1997 | Eric Serra | Little Light of Love
+Astérix et Obélix : Mission Cléopâtre | 2002 | Jamel Debbouze | Mission Cléopâtre
+Podium | 2004 | Claude François | Alexandrie Alexandra
+Les Choristes | 2004 | Bruno Coulais | Vois sur ton chemin
+L'Auberge espagnole | 2002 | Radiohead | No Surprises
+Les Poupées russes | 2005 | Beth Gibbons | Mysteries
+De battre mon cœur s'est arrêté | 2005 | The Kills | Monkey 23
+OSS 117 : Le Caire, nid d'espions | 2006 | Jean Dujardin | Bambino
+La Môme | 2007 | Édith Piaf | Non, je ne regrette rien
+Les Chansons d'amour | 2007 | Louis Garrel | As-tu déjà aimé ?
+Bienvenue chez les Ch'tis | 2008 | Philippe Rombi | Bienvenue chez les Ch'tis
+Lol | 2008 | Jean-Philippe Verdin | Little Sister
+Le Concert | 2009 | Armand Amar | Le concert
+Intouchables | 2011 | Ludovico Einaudi | Una mattina
+Un monstre à Paris | 2011 | Vanessa Paradis | La Seine
+Cloclo | 2012 | Claude François | Comme d'habitude
+La Vie d'Adèle | 2013 | Lykke Li | I Follow Rivers
+La Famille Bélier | 2014 | Louane | Je vole
+Bande de filles | 2014 | Para One | Girlhood
+120 battements par minute | 2017 | Bronski Beat | Smalltown Boy
+L'Amour ouf | 2024 | Billy Idol | Eyes Without A Face
+Emilia Pérez | 2024 | Zoe Saldaña | El Mal
+Tous les matins du monde | 1991 | Jordi Savall | Marche pour la cérémonie des Turcs
+Himalaya : L'Enfance d'un chef | 1999 | Bruno Coulais | Himalaya
+Microcosmos : Le Peuple de l'herbe | 1996 | Bruno Coulais | Microcosmos
+Le Peuple migrateur | 2001 | Nick Cave | To Be By Your Side
+La Marche de l'empereur | 2005 | Emilie Simon | The Frozen World
+Les Rivières pourpres | 2000 | Bruno Coulais | Les Rivières pourpres
+Ne le dis à personne | 2006 | Otis Redding | For Your Precious Love
+Le Petit Nicolas | 2009 | Renan Luce | On n'est pas à une bêtise près
+# Series
+Friends | 1994 | The Rembrandts | I'll Be There For You
+X-Files : Aux frontières du réel | 1993 | Mark Snow | The X-Files
+Game of Thrones | 2011 | Ramin Djawadi | Main Title
+Stranger Things | 2016 | Kyle Dixon & Michael Stein | Stranger Things
+Le Prince de Bel-Air | 1990 | DJ Jazzy Jeff & The Fresh Prince | The Fresh Prince of Bel-Air
+Beverly Hills 90210 | 1990 | John Davis | Beverly Hills, 90210
+Deux flics à Miami | 1984 | Jan Hammer | Miami Vice Theme
+K 2000 | 1982 | Stu Phillips | Knight Rider
+Starsky et Hutch | 1975 | Tom Scott | Gotcha
+Drôles de dames | 1976 | Henry Mancini | Charlie's Angels
+Shérif, fais-moi peur | 1979 | Waylon Jennings | Theme from The Dukes of Hazzard
+MASH | 1972 | Johnny Mandel | Suicide Is Painless
+Happy Days | 1974 | Pratt & McClain | Happy Days
+La Petite Maison dans la prairie | 1974 | David Rose | Little House on the Prairie
+Wonder Woman | 1975 | Charles Fox | Wonder Woman
+Capitaine Furillo | 1981 | Mike Post | Theme from Hill Street Blues
+Clair de lune | 1985 | Al Jarreau | Moonlighting
+MacGyver | 1985 | Randy Edelman | MacGyver
+Alf | 1986 | Alf Clausen | ALF
+Alerte à Malibu | 1989 | Jimi Jamison | I'm Always Here
+Twin Peaks | 1990 | Angelo Badalamenti | Twin Peaks Theme
+Ally McBeal | 1997 | Vonda Shepard | Searchin' My Soul
+South Park | 1997 | Primus | South Park Theme
+Dawson | 1998 | Paula Cole | I Don't Want to Wait
+Les Soprano | 1999 | Alabama 3 | Woke Up This Morning
+Pokémon | 1997 | Jason Paige | Pokémon Theme
+Gilmore Girls | 2000 | Carole King | Where You Lead
+Les Experts | 2000 | The Who | Who Are You
+Les Experts : Miami | 2002 | The Who | Won't Get Fooled Again
+Les Experts : Manhattan | 2004 | The Who | Baba O'Riley
+Smallville | 2001 | Remy Zero | Save Me
+Scrubs | 2001 | Lazlo Bane | Superman
+24 Heures chrono | 2001 | Sean Callery | 24 Theme
+Sur écoute | 2002 | The Blind Boys of Alabama | Way Down In the Hole
+Firefly | 2002 | Sonny Rhodes | Ballad of Serenity
+Newport Beach | 2003 | Phantom Planet | California
+Les Frères Scott | 2003 | Gavin DeGraw | I Don't Want To Be
+Desperate Housewives | 2004 | Danny Elfman | Desperate Housewives
+Dr House | 2004 | Massive Attack | Teardrop
+Lost : Les Disparus | 2004 | Michael Giacchino | Life and Death
+Veronica Mars | 2004 | The Dandy Warhols | We Used To Be Friends
+Prison Break | 2005 | Faf Larage | Pas le temps
+How I Met Your Mother | 2005 | The Solids | Hey Beautiful
+Dexter | 2006 | Rolfe Kent | Dexter Main Title
+Hannah Montana | 2006 | Hannah Montana | The Best of Both Worlds
+The Big Bang Theory | 2007 | Barenaked Ladies | Big Bang Theory Theme
+Mad Men | 2007 | RJD2 | A Beautiful Mine
+Gossip Girl | 2007 | The Ting Tings | That's Not My Name
+Breaking Bad | 2008 | Dave Porter | Breaking Bad Main Title Theme
+True Blood | 2008 | Jace Everett | Bad Things
+Sons of Anarchy | 2008 | Curtis Stigers | This Life
+Vampire Diaries | 2009 | The Fray | Never Say Never
+Glee | 2009 | Glee Cast | Don't Stop Believin'
+Sherlock | 2010 | David Arnold | The Game Is On
+Downton Abbey | 2010 | John Lunn | Downton Abbey
+Pretty Little Liars | 2010 | The Pierces | Secret
+New Girl | 2011 | Zooey Deschanel | Hey Girl
+American Horror Story | 2011 | Cesar Davila-Irizarry | American Horror Story Theme
+Suits : Avocats sur mesure | 2011 | Ima Robot | Greenback Boogie
+Black Mirror | 2011 | Irma Thomas | Anyone Who Knows What Love Is
+Peaky Blinders | 2013 | Nick Cave & The Bad Seeds | Red Right Hand
+House of Cards | 2013 | Jeff Beal | House of Cards Main Title
+Orange Is the New Black | 2013 | Regina Spektor | You've Got Time
+Vikings | 2013 | Fever Ray | If I Had a Heart
+True Detective | 2014 | The Handsome Family | Far From Any Road
+Narcos | 2015 | Rodrigo Amarante | Tuyo
+Better Call Saul | 2015 | Little Barrie | Better Call Saul Main Title Theme
+Westworld | 2016 | Ramin Djawadi | Main Title Theme Westworld
+La casa de papel | 2017 | Cecilia Krull | My Life Is Going On
+13 Reasons Why | 2017 | Lord Huron | The Night We Met
+Dark | 2017 | Apparat | Goodbye
+Big Little Lies | 2017 | Michael Kiwanuka | Cold Little Heart
+Succession | 2018 | Nicholas Britell | Succession (Main Title Theme)
+Killing Eve | 2018 | Unloved | Xpectations
+Euphoria | 2019 | Labrinth | Still Don't Know My Name
+Chernobyl | 2019 | Hildur Guðnadóttir | Bridge of Death
+The Mandalorian | 2019 | Ludwig Göransson | The Mandalorian
+La Chronique des Bridgerton | 2020 | Vitamin String Quartet | thank u, next
+Le Jeu de la dame | 2020 | Carlos Rafael Rivera | Main Title
+Ted Lasso | 2020 | Marcus Mumford | Ted Lasso Theme
+Squid Game | 2021 | Jung Jae Il | Way Back then
+Arcane | 2021 | Imagine Dragons | Enemy
+Loki | 2021 | Natalie Holt | Loki Green Theme
+The White Lotus | 2021 | Cristobal Tapia De Veer | Aloha!
+Wednesday | 2022 | The Cramps | Goo Goo Muck
+Severance | 2022 | Theodore Shapiro | Main Titles
+Heartstopper | 2022 | Baby Queen | Colours Of You
+The Last of Us | 2023 | Gustavo Santaolalla | The Last of Us
+Daisy Jones & The Six | 2023 | Daisy Jones & The Six | Look At Us Now (Honeycomb)
+Shōgun | 2024 | Atticus Ross | Shogun
+Goldorak | 1975 | Noam | Goldorak le grand
+Capitaine Flam | 1978 | Richard Simon | Capitaine Flam
+Albator, le corsaire de l'espace | 1978 | Eric Charden | Albator, le corsaire de l'espace
+Heidi | 1974 | Gitti und Erika | Heidi
+Ulysse 31 | 1981 | Lionel Leroy | Ulysse 31
+Les Mystérieuses Cités d'or | 1982 | Jacques Cardona | Les mystérieuses cités d'or
+Les Schtroumpfs | 1981 | Dorothée | Les Schtroumpfs
+Cobra | 1982 | Olivier Constantin | Cobra
+Tom Sawyer | 1980 | Elfie | Tom Sawyer c'est l'Amérique
+Les Chevaliers du Zodiaque | 1986 | Bernard Minet | Les chevaliers du zodiaque
+Dragon Ball | 1986 | Ariane | Dragon Ball
+Dragon Ball Z | 1989 | Ariane | Dragon Ball Z
+Ken le Survivant | 1984 | Bernard Minet | Ken le survivant
+Sailor Moon | 1992 | Bernard Minet | Sailor Moon
+Bioman | 1984 | Bernard Minet | Bioman
+Denver, le dernier dinosaure | 1988 | Peter Lorne | Denver le dernier dinosaure
+Naruto | 2002 | ASIAN KUNG-FU GENERATION | Haruka Kanata
+Death Note | 2006 | Nightmare | The World
+L'Attaque des Titans | 2013 | Linked Horizon | Guren no Yumiya
+Demon Slayer | 2019 | LiSA | Gurenge
+Cowboy Bebop | 1998 | Seatbelts | Tank!
+Neon Genesis Evangelion | 1995 | Yoko Takahashi | A Cruel Angel's Thesis
+Tokyo Ghoul | 2014 | TK from Ling tosite sigure | unravel
+Jujutsu Kaisen | 2020 | Eve | Kaikai Kitan
+Hélène et les Garçons | 1992 | Hélène | Pour l'amour d'un garçon
+Premiers Baisers | 1991 | Emmanuelle | Premiers baisers
+Arsène Lupin | 1971 | Jacques Dutronc | L'Arsène
+Châteauvallon | 1985 | Herbert Léonard | Puissance et gloire
+Kaamelott | 2005 | Alexandre Astier | Kaamelott
+Les Revenants | 2012 | Mogwai | Wizard Motor
+Lupin | 2021 | Mathieu Lamboley | Lupin
+Les Feux de l'amour | 1973 | Barry De Vorzon | Nadia's Theme
+Star Trek : La Nouvelle Génération | 1987 | Jerry Goldsmith | Star Trek: The Next Generation
+Bob l'éponge | 1999 | The Pirates | SpongeBob SquarePants Theme
+Miami Vice | 1984 | Jan Hammer | Crockett's Theme
+Baywatch | 1989 | Jimi Jamison | I'm Always Here
+Power Rangers | 1993 | Ron Wasserman | Go Go Power Rangers
+Columbo | 1971 | Henry Mancini | Mystery Movie Theme
+Rick Hunter | 1984 | Mike Post | Hunter
+Parker Lewis ne perd jamais | 1990 | Dennis McCarthy | Parker Lewis
+Stargate SG-1 | 1997 | Joel Goldsmith | Stargate SG-1
+Millennium | 1996 | Mark Snow | Millennium
+Monk | 2002 | Randy Newman | It's a Jungle Out There
+Battlestar Galactica | 2004 | Bear McCreary | Battlestar Galactica
+Rome | 2005 | Jeff Beal | Rome
+Misfits | 2009 | The Rapture | Echoes
+Shameless | 2011 | The High Strung | The Luck You Got
+Girls | 2012 | Robyn | Dancing On My Own
+Outlander | 2014 | Bear McCreary | The Skye Boat Song
+Penny Dreadful | 2014 | Abel Korzeniowski | Demimonde
+Sense8 | 2015 | 4 Non Blondes | What's Up?
+The Crown | 2016 | Hans Zimmer | The Crown Main Title
+Emily in Paris | 2020 | Ashley Park | Mon Soleil
+Yellowstone | 2018 | Brian Tyler | Yellowstone Theme
+Le Seigneur des anneaux : Les Anneaux de pouvoir | 2022 | Howard Shore | The Rings of Power Main Title
+Fallout | 2024 | The Ink Spots | I Don't Want To Set The World On Fire
+Adolescence | 2025 | Aurora | Through the Eyes of a Child
+# Performers under another name on Deezer, and a few faithful covers where the original is missing
+Taxi Driver | 1976 | Bernard Herrmann | Main Title (from "Taxi Driver")
+Rencontres du troisième type | 1977 | John Williams | Wild Signals
+Orange mécanique | 1971 | Soundtrack & Theme Orchestra | Theme From a Clockwork Orange | Wendy Carlos
+Platoon | 1986 | London Philharmonic Orchestra | Platoon - Adagio for Strings | Samuel Barber
+Sister Act | 1992 | Deloris & The Sisters | Hail Holy Queen
+Mission impossible | 1996 | Danny Elfman | Mission Impossible - Main Theme
+Brice de Nice | 2005 | Bruno Coulais | Le casse de Brice | Jean Dujardin
+Walk the Line | 2005 | Joaquin Phoenix | Walk The Line
+The Social Network | 2010 | Trent Reznor and Atticus Ross | In Motion
+Sucker Punch | 2011 | Emily Browning | Sweet Dreams (Are Made Of This)
+Whiplash | 2014 | John Wasson | Caravan
+Cinquante nuances plus sombres | 2017 | ZAYN | I Don’t Wanna Live Forever
+La Boum 2 | 1982 | Vladimir Cosma | Your Eyes | Cook da Books
+L'Étudiante | 1988 | Vladimir Cosma | You Call It Love | Karoline Krüger
+Les Bronzés font du ski | 1979 | Eric Filet | Just Because of You | Pierre Bachelet
+Les Choses de la vie | 1970 | Michel Piccoli | La Chanson d'Hélène | Romy Schneider
+Itinéraire d'un enfant gâté | 1988 | Francis Lai | Qui me dira | Nicole Croisille
+Gazon maudit | 1995 | Manuel Malou | Historia de un amor
+La Cité de la peur | 1994 | Philippe Chany | La carioca | Alain Chabat & Gérard Darmon
+Un long dimanche de fiançailles | 2004 | Angelo Badalamenti | Mathilde's Theme
+Populaire | 2012 | Jack Ary | Les secrétaires cha cha cha
+Le Comte de Monte-Cristo | 2024 | Jérôme Rebotier | Le trésor
+Neuilly sa mère ! | 2009 | Magic System | Neuilly sa mère
+Dallas | 1978 | Les Texans | Dallas
+L'Agence tous risques | 1983 | Shuki Levy | L'agence tous risques
+Magnum | 1980 | Mike Post | Magnum (Générique)
+Arnold et Willy | 1978 | Jean-Pierre Jaubert | Arnold et Willy
+Côte Ouest | 1979 | Claude Vallois | Côte ouest
+Amicalement vôtre | 1971 | Farid Russlan | Amicalement vôtre | John Barry
+Xena, la guerrière | 1995 | Joseph LoDuca | Main Title
+Skins | 2007 | Segal | Skins Theme (Series 1)
+The Witcher | 2019 | Sonya Belousova | Toss A Coin To Your Witcher
+Charmed | 1998 | TV Sounds Unlimited | Charmed (How Soon Is Now?) | Love Spit Love
+Inspecteur Gadget | 1983 | Jacques Cardona | Inspecteur Gadget
+Les Mystérieuses Cités d'or | 1982 | Jacques Cardona | Les cités d'or
+Nicky Larson | 1987 | Jean-Paul Césari | Nicky Larson
+Olive et Tom | 1983 | Top TV 80 | Olive Et Tom
+Princesse Sarah | 1985 | Claude Lombard | Princesse Sarah
+Jeanne et Serge | 1984 | Bernard Minet | Jeanne et Serge
+Il était une fois… la Vie | 1987 | Michel Legrand | Générique Hymne à la vie
+Les Brigades du Tigre | 1974 | Claude Bolling | La complainte des Apaches
+Validé | 2020 | Hatik | FLK (Fais les kiffer)
+L'Homme qui tombe à pic | 1981 | Lionel Leroy | L'homme qui tombe à pic
+V | 1984 | Dennis McCarthy | Main Title (From "V: The Series")
+Les Tortues Ninja | 1987 | The Ninja Turtles | Teenage Mutant Ninja Turtles Theme
+Cold Case : Affaires classées | 2003 | E.S. Posthumus | Nara
+Andor | 2022 | Nicholas Britell | Andor (Main Title Theme) - Episode 1
+House of the Dragon | 2022 | Ramin Djawadi | Rhaenyra Triumphant
+Grey's Anatomy | 2005 | The TV Theme Players | Cosy in the Rocket | Psapp
+Malcolm | 2000 | Southern Creek Players | Boss of Me | They Might Be Giants
+Supercopter | 1984 | Génération TV | Supercopter | Sylvester Levay
+Kojak | 1973 | Willie Bobo | Kojak Theme | Billy Goldenberg
+Une nounou d'enfer | 1993 | Ann Hampton Callaway | The Nanny Named Fran
+# Spotted in theme-tune and cinema playlists
+CHiPs | 1977 | Corniche | CHiPs | John Parker
+La croisière s'amuse | 1977 | Jack Jones | The Love Boat
+L'Homme qui valait trois milliards | 1974 | Compilation Générique TV | L'homme qui valait 3 milliards | Oliver Nelson
+L'amour du risque | 1979 | Les Texans | L'amour du risque
+Juliette je t'aime | 1986 | Top TV 80 | Juliette Je T'Aime | Bernard Minet
+Cat's Eye | 1983 | Isabelle Guillard | Signé Cat's Eyes
+Lady Oscar | 1979 | Marie Dauphin | Lady Oscar
+Clémentine | 1985 | Marie Dauphin | Clementine
+L'Île aux enfants | 1974 | Anne Germain | L'île aux enfants
+Les Minipouss | 1983 | Compilation Générique TV | Les Minipouss
+San Ku Kaï | 1978 | Eric Charden | San Ku Kai
+Jayce et les Conquérants de la lumière | 1985 | Nick Carr | Jayce et les conquérants de la lumière
+Barbapapa | 1973 | Ricet Barrier | Voici venir les Barbapapa
+Les Entrechats | 1984 | Noam | Les entrechats sont là
+Les Mondes engloutis | 1985 | Mini-Star | Les mondes engloutis
+Rémi sans famille | 1977 | Cyrille | Remi sans famille
+Les Popples | 1986 | Noam | Les Popples
+Les Bisounours | 1985 | Magali | Bisous bisous gentil Bisounours
+Gigi | 1982 | Valérie Barouille | Gigi
+Creamy, merveilleuse Creamy | 1983 | Valérie Barouille | Creamy
+Bouba, le petit ourson | 1977 | Chantal Goya | Bouba
+Ranma ½ | 1989 | Bernard Minet | Ranma 1/2
+Galaxy Express 999 | 1978 | Bernard Denimal | Galaxy Express
+Oggy et les Cafards | 1998 | Hugues Le Bars | Oggy and the Cockroaches
+Kim Possible | 2002 | Christina Milian | Call Me, Beep Me!
+Wakfu | 2008 | Guillaume Houzé | Wakfu opening song
+Les Zinzins de l'espace | 1997 | Iggy Pop | Monster Men
+Fraggle Rock | 1983 | Fraggles | Fraggle Rock Theme
+Le Miracle de l'amour | 1995 | Hélène Rollès | Le miracle de l'amour
+Cheers | 1982 | Gary Portnoy | Where Everybody Knows Your Name
+Quoi de neuf docteur ? | 1985 | B.J. Thomas | As Long As We Got Each Other
+Ralph Super-héros | 1981 | Joey Scarbury | Theme from The Greatest American Hero
+Arabesque | 1984 | John Addison | Murder, She Wrote
+Seinfeld | 1989 | Jonathan Wolff | Seinfeld Theme
+The Office | 2005 | The Scrantones | The Office Theme
+Sherlock | 2010 | David Arnold | Opening Titles
+The Leftovers | 2014 | Max Richter | The Departure
+Black Sails | 2014 | Bear McCreary | Theme from Black Sails
+The Punisher | 2017 | Tyler Bates | The Punisher Main Title
+Stargate, la porte des étoiles | 1994 | David Arnold | Stargate Overture
+À la Maison-Blanche | 1999 | W.G. Snuffy Walden | West Wing Main Title
+Sept à la maison | 1996 | Steve Plunkett | 7th Heaven
+NCIS : Enquêtes spéciales | 2003 | Numeriklab | Ncis Theme
+Star Trek: Voyager | 1995 | Jerry Goldsmith | Star Trek: Voyager
+Transformers 2 : La Revanche | 2009 | Linkin Park | New Divide
+Transformers | 2007 | Steve Jablonsky | Arrival to Earth
+Imitation Game | 2014 | Alexandre Desplat | The Imitation Game
+Star Wars, épisode I : La Menace fantôme | 1999 | John Williams | Duel of the Fates
+Star Wars, épisode II : L'Attaque des clones | 2002 | John Williams | Across the Stars
+Da Vinci Code | 2006 | Hans Zimmer | Chevaliers de Sangreal
+Le Dernier Samouraï | 2003 | Hans Zimmer | A Way of Life
+Sherlock Holmes | 2009 | Hans Zimmer | Discombobulate
+Alice au pays des merveilles | 2010 | Danny Elfman | Alice's Theme
+American Gangster | 2007 | Marc Streitenfeld | Hundred Percent Pure
+Le Monde de Nemo | 2003 | Thomas Newman | Nemo Egg (Main Title)
+WALL-E | 2008 | Thomas Newman | Define Dancing
+Mannequin | 1987 | Starship | Nothing's Gonna Stop Us Now
+Au fil de la vie | 1988 | Bette Midler | Wind Beneath My Wings
+L'Arme fatale 3 | 1992 | Sting | It's Probably Me
+Contre toute attente | 1984 | Phil Collins | Against All Odds
+Le Labyrinthe | 2014 | John Paesano | The Maze Runner
+Légendes d'automne | 1994 | James Horner | The Ludlows
+Lion | 2016 | Dustin O'Halloran | Lion Theme
+La Ligne rouge | 1998 | Hans Zimmer | Journey to the Line
+Le Château dans le ciel | 1986 | Joe Hisaishi | The Girl Who Fell from the Sky
+Le Château de ma mère | 1990 | Vladimir Cosma | Le château de ma mère
+Gravity | 2013 | Steven Price | Gravity
+Hannibal | 2001 | Patrick Cassidy | Vide Cor Meum
+Les Incorruptibles | 1987 | Ennio Morricone | The Strength Of The Righteous
+Tout feu, tout flamme | 1982 | Michel Berger | Tout feu tout flamme
+Un été 42 | 1971 | Michel Legrand | Summer Of '42
+Une bataille après l'autre | 2025 | Jonny Greenwood | One Battle After Another
+Comment se débarrasser de son patron | 1980 | Dolly Parton | 9 to 5
+Elle est trop bien | 1999 | Sixpence None The Richer | Kiss Me
+American Psycho | 2000 | Huey Lewis & The News | Hip To Be Square
+Seul au monde | 2000 | Alan Silvestri | Cast Away
+Buffet froid | 1979 | Philippe Sarde | Buffet froid
+La Chute du faucon noir | 2001 | Denez Prigent | Gortoz A Ran
+Les Noces funèbres | 2005 | Danny Elfman | Victor's Piano Solo
+X-Men: Days of Future Past | 2014 | John Ottman | Hope (Xavier's Theme)
+Enola Holmes | 2020 | Daniel Pemberton | Enola Holmes
+Ant-Man | 2015 | Christophe Beck | Theme from Ant-Man
+Madame est servie | 1984 | Compilation Générique TV | Madame est servie
+Code Quantum | 1989 | Compilation Générique TV | Code Quantum | Mike Post
+21 Jump Street | 1987 | Holly Robinson | 21 Jump Street
+Le Muppet Show | 1976 | The Muppets | The Muppet Show Theme
+Mimi Cracra | 1986 | Top TV 80 | Mimi Cracra
+Fort Boyard | 1990 | Compilation Générique TV | Fort Boyard | Paul Koulak
+# Music written for the film rather than an old hit from its soundtrack
+Blade Runner 2049 | 2017 | Hans Zimmer | 2049
+Big Fish | 2003 | Danny Elfman | Sandra's Theme
+Rencontre avec Joe Black | 1998 | Thomas Newman | Whisper Of A Thrill
+Madagascar | 2005 | Reel 2 Real | I Like To Move It
+L'Âge de glace | 2002 | Rusted Root | Send Me On My Way

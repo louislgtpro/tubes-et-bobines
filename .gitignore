@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+# Games played: they stay on the computer
+history.json*
+historique.json*
+# Catalogue rebuild: personal TMDB token and measurements taken from other sites
+catalogue/tmdb.txt
+catalogue/signals.json
+# Images and videos: loaded online during the game, never stored
+/images/
+*.m4v
+*.mp4

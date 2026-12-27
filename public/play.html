@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="%LANG%" dir="%DIR%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffc700">
+<!-- Colours designed to stay light: Safari, Chrome and Dark Reader are not allowed to darken them. -->
+<meta name="color-scheme" content="light only">
+<meta name="darkreader-lock">
+<title>Tubes &amp; Bobines</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="/jost.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="phone" data-phase="join">
+<div class="timer" id="bar" data-run="wait"><i></i><b></b><b>{{phase.answer}}</b></div>
+<header id="head" hidden>
+  <span class="chip"></span><strong id="team" dir="auto"></strong>
+  <span id="round"></span><span id="score"></span>
+</header>
+<p id="offline" role="status" hidden>{{offline.phone}}</p>
+
+<main>
+  <section data-on="join">
+    <h1 class="logo" id="logo"></h1>
+    <form id="join" class="panel" hidden>
+      <label for="code">{{phone.code}}</label>
+      <input id="code" dir="ltr" maxlength="4" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="ABCD" required minlength="4">
+      <p class="error" role="alert"></p>
+      <button class="key coral"><span>{{phone.join}}</span></button>
+    </form>
+    <form id="unlock" class="panel" hidden>
+      <label for="password">{{phone.password}}</label>
+      <input id="password" maxlength="24" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+      <p>{{phone.passwordText}}</p>
+      <p class="error" role="alert"></p>
+      <button class="key coral"><span>{{phone.enter}}</span></button>
+    </form>
+    <form id="enter" class="panel" hidden>
+      <label for="name">{{phone.name}}</label>
+      <input id="name" dir="auto" maxlength="24" autocomplete="given-name" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+      <p class="error" role="alert"></p>
+      <button class="key coral"><span>{{phone.play}}</span></button>
+    </form>
+  </section>
+
+  <section data-on="wait">
+    <div class="deck" aria-hidden="true"><svg class="reel"><use href="#reel"/></svg><svg class="reel"><use href="#reel"/></svg></div>
+    <h2 id="wait-title"></h2>
+    <p id="wait-text"></p>
+  </section>
+
+  <section data-on="answer">
+    <img id="still" alt="{{phone.still}}" hidden>
+    <form id="answer">
+      <div class="count"><span id="digits"></span><em id="cue"></em></div>
+      <div id="written">
+      <label for="artist"></label>
+      <input id="artist" name="artist" dir="auto" maxlength="120" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">
+      <label for="title"></label>
+      <input id="title" name="title" dir="auto" maxlength="120" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">
+      </div>
+      <div id="choices" hidden></div>
+      <div class="last">
+        <div><label for="year"></label>
+        <input id="year" name="year" inputmode="numeric" pattern="[0-9]*" autocomplete="off" enterkeyhint="done"></div>
+        <button class="key teal" id="submit"><span>{{phone.submit}}</span></button>
+      </div>
+    </form>
+  </section>
+
+  <section data-on="result">
+    <div id="result"></div>
+  </section>
+
+  <section data-on="finished">
+    <div id="final"></div>
+  </section>
+
+  <footer id="about"><select id="language" aria-label="{{settings.language}}">%LANGUAGES%</select><span>{{credits.version}}</span></footer>
+</main>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<svg width="0" height="0" aria-hidden="true"><symbol id="reel" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff4dc"/><circle cx="20" cy="20" r="9" fill="#1b1b3a"/><path d="M18 1h4v8h-4zM18 31h4v8h-4zM1 18h8v4H1zM31 18h8v4h-8z" fill="#1b1b3a"/></symbol></svg>
+<script type="application/json" id="texts">%TEXTS%</script>
+<script type="module" src="/play.js"></script>
+</body>
+</html>

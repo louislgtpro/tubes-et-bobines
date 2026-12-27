@@ -1,0 +1,9 @@
+# Tubes & Bobines, local blind test
+
+- Launch: `bun tubes.js` (offers the update, opens the main screen) or `bun src/server.js` (server only). No dependencies. Tests: `bun test`.
+- After each major change, bump `version` in `package.json`, describe the change in English in `CHANGELOG.md` (`## X.Y.Z (date)`), then commit, tag `vX.Y.Z` and push to GitHub. The tag publishes the archive that the installer and `tubes update` download (`.github/workflows/release.yml`).
+- Twelve languages: all displayed text comes from `lang/*.json`, never from the code. English (`lang/en.json`) is the reference; `tests/lang.test.js` rejects a sentence that is missing, extra, or without its `{values}`. The server sends keys (`["error.name"]`), each screen translates them. CHANGELOG, installers and code comments are in English. `README.md` is in English and translated into the eleven other languages in `docs/README.<code>.md`: change them together, `tests/lang.test.js` compares their commands, links and sections.
+- Displayed title of a film or series: the English one, except in its original language (French film in French, Spanish series in Spanish). `data/titles.json` holds these titles and, under `also`, all the other names accepted as answers. Written by `catalogue/film_titles.py`; a rejected name goes into `catalogue/lists/film_wrong.txt`.
+- Public repository: `catalogue/tmdb.txt` (TMDB token), `catalogue/signals.json` (measurements taken from other sites) and `history.json` (games played) stay out of it, as does any film image, video or music. The game loads media online during play.
+- The game runs on Mac, Windows and Linux: no command specific to a single system without a solution for the others. `install.sh` and `install.ps1` go together.
+- Tests and trial runs use a different history file: `HISTORY=/path/test.json`.

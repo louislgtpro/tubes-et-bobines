@@ -1,0 +1,202 @@
+# Classics added by hand to the thinnest genres: [genre], then artist | title | year of first release
+[jazz]
+Nina Simone | Sinnerman | 1965
+Nina Simone | Mr. Bojangles | 1971
+Nina Simone | Ain't Got No, I Got Life | 1968
+Nina Simone | To Love Somebody | 1969
+Frank Sinatra | Summer Wind | 1966
+Frank Sinatra | The Way You Look Tonight | 1964
+Frank Sinatra | It Was a Very Good Year | 1965
+Frank Sinatra | Moon River | 1964
+Dean Martin | Ain't That a Kick in the Head | 1960
+Andy Williams | Moon River | 1962
+Andy Williams | Can't Take My Eyes Off You | 1967
+Andy Williams | Music to Watch Girls By | 1967
+Louis Armstrong | We Have All the Time in the World | 1969
+Quincy Jones | Soul Bossa Nova | 1962
+The Dave Brubeck Quartet | Unsquare Dance | 1961
+Weather Report | Birdland | 1977
+Chuck Mangione | Feels So Good | 1977
+Herbie Hancock | Chameleon | 1973
+Diana Krall | The Look of Love | 2001
+Diana Krall | Cry Me a River | 2001
+Diana Krall | Temptation | 2004
+Jamie Cullum | What a Difference a Day Made | 2003
+Jamie Cullum | Everlasting Love | 2004
+Jamie Cullum | Don't Stop the Music | 2009
+Gregory Porter | Liquid Spirit | 2013
+Gregory Porter | Hey Laura | 2013
+Gregory Porter | Holding On | 2016
+Norah Jones | What Am I to You? | 2004
+Norah Jones | Thinking About You | 2007
+Norah Jones | Chasing Pirates | 2009
+Melody Gardot | Your Heart Is As Black As Night | 2009
+Melody Gardot | Who Will Comfort Me | 2009
+Melody Gardot | Mira | 2012
+Madeleine Peyroux | Dance Me to the End of Love | 2004
+Madeleine Peyroux | Don't Wait Too Long | 2004
+Madeleine Peyroux | La Javanaise | 2006
+Michael Bublé | Sway | 2003
+Michael Bublé | Fever | 2003
+Michael Bublé | Quando, Quando, Quando | 2005
+Michael Bublé | Cry Me a River | 2009
+Harry Connick Jr. | It Had to Be You | 1989
+Peggy Lee | Is That All There Is? | 1969
+Tony Bennett | I Left My Heart in San Francisco | 1962
+Tony Bennett | Anything Goes | 2014
+Ramsey Lewis | The "In" Crowd | 1965
+Ramsey Lewis | Wade in the Water | 1966
+Jimmy Smith | The Cat | 1964
+Wes Montgomery | Bumpin' on Sunset | 1966
+Cannonball Adderley | Mercy, Mercy, Mercy | 1966
+Duke Ellington | In a Sentimental Mood | 1963
+Freddie Hubbard | Red Clay | 1970
+Vince Guaraldi Trio | Christmas Time Is Here | 1965
+Vince Guaraldi | Cast Your Fate to the Wind | 1962
+Miles Davis | Time After Time | 1985
+Miles Davis | Human Nature | 1985
+Pat Metheny | Last Train Home | 1987
+Bobby McFerrin | Don't Worry Be Happy | 1988
+The Manhattan Transfer | Chanson d'Amour | 1976
+The Manhattan Transfer | Birdland | 1979
+The Manhattan Transfer | The Boy from New York City | 1981
+Kamasi Washington | Truth | 2017
+Robert Glasper Experiment | Afro Blue | 2012
+Ibrahim Maalouf | Beirut | 2011
+Ibrahim Maalouf | True Sorry | 2013
+Michel Petrucciani | Looking Up | 1989
+Snarky Puppy | Lingus | 2014
+Laufey | From the Start | 2023
+Laufey | Valentine | 2022
+Laufey | Promise | 2023
+Stacey Kent | Jardin d'hiver | 2010
+Mel Tormé | Comin' Home Baby | 1962
+Oscar Peterson | Hymn to Freedom | 1963
+Billy Cobham | Stratus | 1973
+Bob James | Nautilus | 1974
+Caro Emerald | A Night Like This | 2009
+Caro Emerald | Back It Up | 2009
+Caro Emerald | That Man | 2010
+Caro Emerald | Liquid Lunch | 2013
+[blues]
+Howlin' Wolf | The Red Rooster | 1971
+Howlin' Wolf | Killing Floor | 1964
+B.B. King | Rock Me Baby | 1997
+B.B. King | Better Not Look Down | 1979
+Eric Clapton & B.B. King | Riding with the King | 2000
+Eric Clapton | Before You Accuse Me | 1989
+Eric Clapton | Old Love | 1989
+Robert Cray | Smoking Gun | 1986
+Robert Cray | Right Next Door (Because Of Me) | 1986
+Stevie Ray Vaughan & Double Trouble | Crossfire | 1989
+Stevie Ray Vaughan & Double Trouble | The Sky Is Crying | 1991
+Stevie Ray Vaughan & Double Trouble | Cold Shot | 1984
+Stevie Ray Vaughan & Double Trouble | Couldn't Stand the Weather | 1984
+Stevie Ray Vaughan & Double Trouble | The House Is Rockin' | 1989
+Gary Moore | Parisienne Walkways | 1978
+Gary Moore | Walking By Myself | 1990
+Gary Moore | Midnight Blues | 1990
+Gary Moore | Separate Ways | 1992
+Albert King | I'll Play the Blues for You | 1972
+Freddie King | I'm Tore Down | 1961
+Freddie King | Going Down | 1971
+Bonnie Raitt | Something to Talk About | 1991
+Taj Mahal | Statesboro Blues | 1968
+The Allman Brothers Band | Whipping Post | 1969
+ZZ Top | Blue Jean Blues | 1975
+ZZ Top | Tush | 1975
+The Rolling Stones | Little Red Rooster | 1964
+The Rolling Stones | Love in Vain | 1969
+Led Zeppelin | You Shook Me | 1969
+Joe Bonamassa | Sloe Gin | 2007
+Joe Bonamassa | The Ballad of John Henry | 2009
+Gary Clark Jr. | Bright Lights | 2011
+Gary Clark Jr. | This Land | 2019
+Beth Hart | Leave the Light On | 2003
+Beth Hart | Caught Out in the Rain | 2012
+Rory Gallagher | A Million Miles Away | 1973
+Rory Gallagher | Tattoo'd Lady | 1973
+Rory Gallagher | Shadow Play | 1978
+Hugh Laurie | Police Dog Blues | 2011
+Hugh Laurie | You Don't Know My Mind | 2011
+Seasick Steve | Dog House Boogie | 2006
+Jonny Lang | Lie to Me | 1997
+Keb' Mo' | Am I Wrong | 1994
+Calvin Russell | Crossroads | 1990
+Big Mama Thornton | Ball and Chain | 1968
+Canned Heat | Let's Work Together | 1970
+George Thorogood & The Destroyers | I Drink Alone | 1985
+George Thorogood & The Destroyers | Who Do You Love? | 1978
+J.J. Cale | Cocaine | 1976
+J.J. Cale | Cajun Moon | 1974
+Big Brother & The Holding Company | Summertime | 1968
+Fleetwood Mac | Need Your Love So Bad | 1968
+Fleetwood Mac | Man of the World | 1969
+Tracy Chapman | Give Me One Reason | 1995
+Junior Wells | Messin' with the Kid | 1960
+Slim Harpo | Shake Your Hips | 1966
+Magic Sam | Sweet Home Chicago | 1967
+The Blues Brothers | Sweet Home Chicago | 1980
+The Blues Brothers | She Caught the Katy | 1980
+R.L. Burnside | It's Bad You Know | 1998
+[metal]
+KoЯn | Freak On a Leash | 1998
+KoЯn | Blind | 1994
+KoЯn | Got the Life | 1998
+KoЯn | Falling Away from Me | 1999
+KoЯn | Coming Undone | 2005
+Whitesnake | Here I Go Again | 1987
+Metallica | For Whom The Bell Tolls | 1984
+Metallica | Seek & Destroy | 1983
+Metallica | Battery | 1986
+Ted Nugent | Stranglehold | 1975
+Sepultura | Refuse / Resist | 1993
+Ozzy Osbourne | Mr. Crowley | 1980
+Avenged Sevenfold | Unholy Confessions | 2003
+[reggae]
+Bob Marley & The Wailers | Sun Is Shining | 1978
+Steel Pulse | Your House | 1982
+Danakil | Marley | 2008
+Tiken Jah Fakoly | Plus rien ne m'étonne | 2004
+Tarrus Riley | She's Royal | 2006
+Pierpoljak | Je sais pas jouer | 1998
+Dub Inc | Rude Boy | 2003
+Dub Inc | Tout ce qu'ils veulent | 2010
+Tryo | Serre-moi | 2003
+Tryo | Ce que l'on s'aime | 2008
+Chronixx | Here Comes Trouble | 2014
+The Congos | Fisherman | 1977
+Sublime | Badfish | 1992
+Barrington Levy | Murderer | 1984
+Cham | Ghetto Story | 2006
+Johnny Osbourne | Truth and Rights | 1980
+[latino]
+Santana | Corazón Espinado | 1999
+Joe Arroyo | La Rebelión | 1988
+Héctor Lavoe | El Cantante | 1978
+Héctor Lavoe | Periódico De Ayer | 1976
+Willie Colón | Pedro Navaja | 1978
+Lalo Rodriguez | Ven, Devórame Otra Vez | 1988
+Juan Luis Guerra | La Bilirrubina | 1990
+Maná | Rayando el Sol | 1990
+Ivy Queen | Quiero Bailar | 2003
+Prince Royce | Corazón Sin Cara | 2010
+Don Omar | Pobre Diabla | 2003
+Chichi Peralta | Procura | 1997
+Marc Anthony | Flor Pálida | 2013
+Marc Anthony | Ahora Quien | 2004
+Soda Stereo | Trátame Suavemente | 1984
+Sergio Mendes | Magalenha | 1992
+[folk]
+Simon & Garfunkel | The Sound of Silence | 1965
+The Highwaymen | Highwayman | 1985
+Kris Kristofferson | Me and Bobby McGee | 1970
+Joni Mitchell | River | 1971
+Alabama | Dixieland Delight | 1983
+Peter, Paul And Mary | Puff, the Magic Dragon | 1963
+The Moldy Peaches | Anyone Else But You | 2001
+Eddie Rabbitt | I Love a Rainy Night | 1980
+John Prine | Angel from Montgomery | 1971
+Eddie Vedder | Society | 2007
+[rock]
+Men at Work | Down Under | 1981

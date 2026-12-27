@@ -1,0 +1,116 @@
+# Names found on Wikidata or TMDB that are not correct answers: characters, jokes, episodes, other films.
+# Checked one by one on 26 December 2026. One line per work: catalogue title = name = name…
+2012 = Adeus Atlântida
+Alien = L'étranger = L'étranger : le huitième passager
+Aliens, le retour = United States Colonial Marines
+Avengers: Endgame = Avengers: Infinity War (deuxième partie)
+Banlieue 13 : Ultimatum = Banlieue 14
+Battle Royale = Shogo Kawada = Hiroshi Kuronaga = Shuya Nanahara = Kazuo Kiriyama
+Bob l'éponge = Un Bob à la mer
+Cars = Piston Cup
+Dallas = Lista de participações especiais em Dallas
+Dangereusement vôtre = Max Zorin
+Dark = Dark hosen
+Des hommes d'honneur = Cuestion de Mathias rata
+Desperate Housewives = Eagle State
+Dikkenek = Sauce dallas
+Dragon Ball Z = Konkichi
+Elementary = Élémentaire
+FBI : Portés disparus = FBI
+Futurama = Nova Nova Iorque
+Gangs of New York = Bill el Carnicero = Bill "The Butcher" Cutting
+Gilmore Girls = Emily au Pays des Merveilles = Emily Gilmore
+Good Bye, Lenin! = Adiós = Adeus
+Good Morning, Vietnam = Buenos días = Bom dia
+Gossip Girl = The Last Days of Disco Stick
+Gremlins 2 : La Nouvelle Génération = Musiques de Gremlins
+Hannah Montana, le film = Disney's Karaoke Series: Hannah Montana The Movie
+Harry Potter et l'Ordre du Phénix = Charles Hughes
+Harry Potter à l'école des sorciers = Visgo do Diabo
+Homeland = Prisionero de guerra
+I, Robot = Eu
+Indiana Jones et le Royaume du crâne de cristal = Henry Jones Trois
+Into the Wild = Everett Ruess
+Jayce et les Conquérants de la lumière = Saw Boss
+Jeanne du Barry = La Favorite
+Jeu d'enfant = Good guys
+Kiki la petite sorcière = Personnages de Kiki la petite sorcière
+Kinds of Kindness = And
+King Kong = Bruce Baxter
+Kong: Skull Island = Kong: Este mono es un peligro!!
+Kuzco, l'empereur mégalo = Yzma
+L'Échange = Christine Collins
+La Folie des grandeurs = Les Sombres Héros = Les Grands d'Espagne = Ruy Blaze
+La French = French Connection
+La Légende de Korra = Avatar
+La Ligne rouge = Jisas Yu Holem Hand Blong Mi
+La Momie = Beni Gabor
+La Môme = La pelicula de 2007 acerca de Édith Piaf
+La Mémoire dans la peau = Jason bourne
+La Petite Sirène = Ariel
+Last Action Hero = Jack Slater IV
+Le Cercle = Ilha Moesko
+Le Château ambulant = Calcifer
+Le Cinquième Élément = Plavalaguna
+Le Fabuleux Destin d'Amélie Poulain = Flora Guiet
+Le Professionnel = Malagawi
+Le Projet Blair Witch = Elly Kedward
+Le Secret de Brokeback Mountain = Jack twist
+Le Terminal = Krakozhia
+Les Feux de l'amour = Sabrina Costelana
+Les Guerriers de la nuit = Baseball Furies
+L'Homme qui valait trois milliards = Steve Austin = Steve Austin (superhéroe)
+Léon = Le Professionnel
+Marvel : Les Agents du SHIELD = Marvel
+Mission impossible = Mission
+Mission impossible 2 = Mission = M-I:2 Mission = Tom Cruise M I-2
+Mission impossible 3 = Mission
+Mission impossible : Protocole Fantôme = Mission
+Mission: Impossible – Dead Reckoning Partie 1 = Mission
+Mon voisin Totoro = Chat-bus
+Mulholland Drive = Betty Elms
+New York, unité spéciale = New York
+O'Brother = ¿Dónde estás
+Ocean's Eleven = Danny Ocean
+Only Murders in the Building = Only Murders in London
+Patton = Discurso de Patton
+Percy Jackson : Le Voleur de foudre = Percy Jackson y el Lago de los Monstruos
+Phénomènes = L'Évènement
+Ponyo sur la falaise = I Lost My Little Boy
+Princesse Mononoké = Caminante nocturno
+Prison Break = Prison = Capitão Brad Bellick = Charles 'Haywire' Patoshik = Lincoln Burrows
+Prometheus = Alien Prequel
+Qui veut la peau de Roger Rabbit = Baby Herman = Jessica Rabbit
+Ran = Hidetora Ichimonji
+Rebelle = Mérida
+Robots = Rodney
+Saw = Meu ovo
+Scott Pilgrim = ''Scott Pilgrim contra el mundo'' y ''Scott Pilgrim vs. los ex de la chica de sus sueños''
+Scream 3 = Roman Bridger = Sarah Darling
+Scream 4 = Mad
+Seul au monde = Chuck Noland = Wilson
+Shérif, fais-moi peur = Hazzard County
+Sinbad : La Légende des sept mers = Cyclops Island
+Skins = Chris Miles = Abigail stock = Anwar kharral = Jal Fazer = Michelle richardson = Sid Jenkins = Sketch = Cassie Ainsworth = Maxxie Oliver = Franky Fitzgerald
+Slumdog Millionaire = Salim Malik = Jamal malik
+Snatch : Tu braques ou tu raques = Mickey "One Punch" O'neil
+Sons of Anarchy = Sam Crow
+South Park = South America
+Star Trek Into Darkness = Star Trek Sequel = Suite non-nommée de Star Trek
+Star Wars, épisode I : La Menace fantôme = Star Wars Episode I: The Phantom Menace9999
+Star Wars, épisode VIII : Les Derniers Jedi = La guerra de las galaxias: Episodio VII - Los últimos Jedi
+Stargate SG-1 = P-3X
+The Dark Knight : Le Chevalier noir = Secuela de Batman Begins
+The Dark Knight Rises = John Blake
+The Gentlemen = Bush
+Top Gun = MiG28
+Transformers 2: La Revanche = The Fallen
+True Blood = Reina Sophie-Anne
+Twilight, chapitre IV : Révélation, partie 1 = Twilight, chapitre IV partie 2 : Révélation = Twilight, chapitre 5 : Révélation 2e partie = Twilight chapitre V = Twilight chapitre V : Révélation 2ème partie = Twilight, chapitre 4 partie 2 : Révélation = Twilight chapitre 5
+Ulysse 31 = No-No
+Vampire Diaries = las crónicas de los chupasangre
+Vicky Cristina Barcelona = Película de Woody Allen = Proyecto español de Woody Allen = Xantarella
+Wasabi = Dorothée Brière
+Wild Wild West = James West
+8 Mile = yo yo
+À la croisée des mondes : La Boussole d'or = À la croisée des mondes : La Tour des anges

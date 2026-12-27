@@ -1,0 +1,383 @@
+# "artist | genre" (all their tracks, except French pop) or "artist | title | genre"
+Alanis Morissette | rock
+Bryan Adams | rock
+The Cure | rock
+The Police | rock
+Bruce Springsteen | rock
+Coldplay | rock
+Eagles | rock
+Twenty One Pilots | rock
+Billy Idol | rock
+The Smiths | rock
+Morrissey | rock
+Joy Division | rock
+Midnight Oil | rock
+Pretenders | rock
+Toto | rock
+Survivor | rock
+REO Speedwagon | rock
+Men at Work | rock
+Tame Impala | rock
+Spin Doctors | rock
+Måneskin | rock
+Portugal. The Man | rock
+Elvis Presley | rock
+Procol Harum | rock
+The Monkees | rock
+The Box Tops | rock
+Fleetwood Mac | rock
+Talking Heads | rock
+David Bowie | rock
+George Harrison | rock
+John Lennon | rock
+Santana | rock
+Dire Straits | rock
+Queen | rock
+Rod Stewart | rock
+Joe Cocker | rock
+Chuck Berry | rock
+Jimi Hendrix | rock
+Cream | rock
+The Doors | rock
+Free | rock
+Derek & The Dominos | rock
+Ten Years After | rock
+Chris Isaak | rock
+Chris Rea | rock
+KALEO | rock
+The Heavy | rock
+ZZ Top | rock
+Green Day | rock
+3 Doors Down | rock
+Staind | rock
+Incubus | rock
+Collective Soul | rock
+Crazy Town | rock
+Heart | rock
+Foreigner | rock
+Guano Apes | rock
+Steppenwolf | rock
+Finger Eleven | rock
+Pearl Jam | rock
+Mazzy Star | rock
+X Ambassadors | rock
+Orleans | rock
+The Doobie Brothers | rock
+Van Morrison | rock
+The Beach Boys | rock
+Electric Light Orchestra | rock
+Imagine Dragons | rock
+Sparks | rock
+Gerry Rafferty | rock
+Three Dog Night | rock
+Player | rock
+Huey Lewis & The News | rock
+Silver | rock
+Robert Plant | rock
+Elvin Bishop | rock
+Yeah Yeah Yeahs | rock
+The xx | rock
+Foster the People | rock
+Roy Orbison | rock
+Tom Petty | rock
+Simple Minds | rock
+The Rolling Stones | rock
+Stone Temple Pilots | rock
+Eagle-Eye Cherry | rock
+New Radicals | rock
+Thin Lizzy | rock
+Bloodhound Gang | rock
+MGMT | rock
+Janis Joplin | rock
+AC/DC | metal
+Aerosmith | metal
+Bon Jovi | metal
+Guns N' Roses | metal
+Scorpions | metal
+Led Zeppelin | metal
+Deep Purple | metal
+KISS | metal
+Evanescence | metal
+Linkin Park | metal
+Halestorm | metal
+Blue Öyster Cult | metal
+The Pretty Reckless | metal
+Rage Against the Machine | metal
+Van Halen | metal
+Def Leppard | metal
+Europe | metal
+Extreme | metal
+Alice Cooper | metal
+Michael Jackson | pop
+Madonna | pop
+Adele | pop
+Bruno Mars | pop
+The Weeknd | pop
+Whitney Houston | pop
+Elton John | pop
+Lana Del Rey | pop
+Robbie Williams | pop
+Sting | pop
+Phil Collins | pop
+Philip Bailey & Phil Collins | pop
+Chicago | pop
+Billy Ocean | pop
+ABBA | pop
+Billy Joel | pop
+Wham! | pop
+Laura Branigan | pop
+Rockwell | pop
+Limahl | pop
+Depeche Mode | pop
+Christopher Cross | pop
+Rupert Holmes | pop
+Ambrosia | pop
+Christina Perri | pop
+Lily Allen | pop
+Lizzo | pop
+Lesley Gore | pop
+Brenda Lee | pop
+Bobby Vinton | pop
+Shirley Bassey | pop
+Nancy Sinatra | pop
+Barbra Streisand | pop
+Bishop Briggs | pop
+CKay | pop
+Rema & Selena Gomez | pop
+Tyla | pop
+Black Eyed Peas | pop
+Charli xcx | pop
+BLACKPINK | pop
+MIKA | pop
+10cc | pop
+Sonny & Cher | pop
+Labrinth | pop
+Woodkid | pop
+England Dan & John Ford Coley | pop
+Swing Out Sister | pop
+Paul Young | pop
+Steve Winwood | pop
+Taylor Dayne | pop
+Bill Medley & Jennifer Warnes | pop
+Mory Kanté | pop
+Ray Parker Jr. | pop
+Ayra Starr | pop
+Neil Diamond | pop
+Céline Dion | pop
+U.S.A. for Africa | pop
+Sofia Carson | pop
+Duran Duran | pop
+Jackson 5 | soul
+Stevie Wonder | soul
+Lionel Richie | soul
+Amy Winehouse | soul
+Dusty Springfield | soul
+Etta James | soul
+Ray Charles | soul
+Aretha Franklin | soul
+The Commitments | soul
+The Righteous Brothers | soul
+Barry White | soul
+Marvin Gaye | soul
+Bill Withers | soul
+The Blues Brothers | soul
+John Legend | soul
+Toni Braxton | soul
+Macy Gray | soul
+Simply Red | soul
+Gabrielle | soul
+Otis Redding | soul
+Sam Cooke | soul
+Beyoncé | rap
+SZA | rap
+The Sugarhill Gang | rap
+Grandmaster Flash & The Furious Five | rap
+Kurtis Blow | rap
+M.I.A. | rap
+Kalash | rap
+Bob Dylan | folk
+Neil Young | folk
+America | folk
+Juice Newton | folk
+The Bellamy Brothers | folk
+Simon & Garfunkel | folk
+Paul Simon | folk
+Dolly Parton | folk
+John Denver | folk
+Kenny Rogers | folk
+Johnny Cash | folk
+Don McLean | folk
+Joan Baez | folk
+Leonard Cohen | folk
+Cat Stevens | folk
+Shaggy | reggae
+Sean Paul | reggae
+Inner Circle | reggae
+UB40 | reggae
+Bob Marley & The Wailers | reggae
+Jimmy Cliff | reggae
+Shakira | latino
+Camila | latino
+Natalia Lafourcade | latino
+La Oreja de Van Gogh | latino
+Los Lobos | latino
+Las Ketchup | latino
+Kaoma | latino
+Anitta | latino
+Dennis DJ | latino
+PEDRO SAMPAIO | latino
+Ricky Martin | latino
+Peso Pluma | latino
+Nina Simone | jazz
+Louis Armstrong | jazz
+Frank Sinatra | jazz
+Paolo Conte | jazz
+Norah Jones | jazz
+Ella Fitzgerald | jazz
+Modern Talking | disco
+Boney M. | disco
+Bee Gees | disco
+Pitbull | dance
+Flo Rida | dance
+DJ Snake | dance
+David Guetta | dance
+Crazy Frog | dance
+Daft Punk | electro
+M83 | electro
+Goldfrapp | electro
+The Prodigy | electro
+Trinix | house
+Fedde Le Grand | house
+Master KG | house
+Blondie | Heart Of Glass | disco
+Blondie | One Way Or Another | rock
+Michael Jackson | Off the Wall | disco
+Michael Jackson | Rock with You | disco
+Michael Jackson | Don't Stop 'Til You Get Enough | disco
+ABBA | Dancing Queen | disco
+ABBA | Gimme! Gimme! Gimme! (A Man After Midnight) | disco
+ABBA | Voulez-Vous | disco
+ABBA | Lay All Your Love On Me | disco
+Laura Branigan | Gloria | disco
+Billy Ocean | Nights (Feel Like Gettin' Down) | funk
+Jimi Hendrix | Red House | blues
+Eric Clapton | I Shot The Sheriff | rock
+Eric Clapton | Wonderful Tonight | rock
+Eric Clapton | Tears In Heaven | rock
+Beyoncé | TEXAS HOLD 'EM | folk
+Neil Young | Rockin' in the Free World | rock
+Dorothée | Hou la menteuse | french
+SDM & Tiakola & Skread | J'Y PENSE | rap
+Post Malone | Take What You Want | rap
+Stevie Wonder | Superstition | funk
+The Beatles | rock
+Creedence Clearwater Revival | rock
+Blind Faith | rock
+The Spencer Davis Group | rock
+Jeff Beck | rock
+Mark Knopfler | rock
+Barns Courtney | rock
+Amy Macdonald | rock
+Journey | rock
+Pink Floyd | rock
+Muse | rock
+Nickelback | rock
+Meat Loaf | rock
+Bad Company | rock
+Hoobastank | rock
+Thirty Seconds to Mars | rock
+Seether | rock
+Foghat | rock
+Arctic Monkeys | rock
+No Doubt | rock
+Eddie Vedder | rock
+Lou Reed | rock
+Stevie Nicks | rock
+Mott the Hoople | rock
+Georgia Satellites | rock
+Kid Rock | rock
+Eddie Cochran | rock
+Peter Frampton Band | rock
+Red Hot Chili Peppers | rock
+Nirvana | rock
+Tom Walker | pop
+John Mayer | pop
+George Ezra | pop
+Dido | pop
+Tanita Tikaram | pop
+Lady Gaga | pop
+Jennifer Lopez | pop
+Carole King | pop
+Bread | pop
+Alex Warren | pop
+Justin Wellington | pop
+Joé Dwet Filé | pop
+Sophie Ellis-Bextor | pop
+Leon Bridges | soul
+Duffy | soul
+Raye | soul
+Darlene Love | soul
+The Ronettes | soul
+Selah Sue | soul
+Donny Hathaway | soul
+Alicia Keys | soul
+Postmodern Jukebox | jazz
+Wynton Marsalis Septet | jazz
+Dean Martin | jazz
+Antonio Carlos Jobim | jazz
+Sophie Milman | jazz
+Lizz Wright | jazz
+Melody Gardot | jazz
+Caravan Palace | electro
+Parov Stelar | electro
+Chinese Man | electro
+Swing Republic | electro
+Galt MacDermot | funk
+Buena Vista Social Club | latino
+Toquinho | latino
+Chico Buarque | latino
+Enrique Iglesias | latino
+Damso | rap
+Kassav' | french
+Thierry Cham | french
+Jocelyne Labylle | french
+Slaï | french
+Fanny J | french
+Eric Virgal | french
+Ronisia | french
+Kendji Girac | french
+Marshmello | dance
+Deorro | dance
+10cc | Dreadlock Holiday | reggae
+Santana | Corazón Espinado | latino
+Santana | Maria Maria | latino
+System of a Down | metal
+Limp Bizkit | metal
+Five Finger Death Punch | metal
+Mauvais djo | pop
+Les déesses | french
+Fleetwood Mac | Albatross | blues
+Fleetwood Mac | Black Magic Woman | blues
+Fleetwood Mac | Oh Well | blues
+Fleetwood Mac | Without You | blues
+Fleetwood Mac | First Train Home | blues
+Led Zeppelin | Since I've Been Loving You | blues
+Derek & The Dominos | Bell Bottom Blues | blues
+Janis Joplin | Kozmic Blues | blues
+Jimi Hendrix | Hey Joe | blues
+ZZ Top | La Grange | blues
+Etta James | I'd Rather Go Blind | blues
+Etta James | I Just Want To Make Love To You | blues
+Santana | Oye Como Va | latino
+Van Morrison | Moondance | jazz
+Yoko Takahashi | pop
+MC L da Vinte | latino
+MC WM | latino
+Jerry Smith | latino
+LUDMILLA | latino
+Mc Livinho | latino
+Mc Kevinho | latino
+DENNIS | latino
+Gloria Groove | latino
+Luísa Sonza | latino
+Pabllo Vittar | latino

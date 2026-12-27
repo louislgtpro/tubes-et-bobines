@@ -1,0 +1,348 @@
+# Hits spotted in blind test and party playlists but missing from the catalogue. [genre], then artist | title | year of first release
+[pop]
+Shakira | Waka Waka (This Time for Africa) | 2010 | replace
+Céline Dion & Garou | Sous le vent | 2001
+Meghan Trainor | All About That Bass | 2014
+Maroon 5 | Sugar | 2015
+Maroon 5 | Girls Like You | 2018
+Sia | Unstoppable | 2016
+Loïc Nottet | Million Eyes | 2016
+Empire Of The Sun | Walking On A Dream | 2008
+P!nk | Get the Party Started | 2001
+P!nk | What About Us | 2017
+P!nk | Raise Your Glass | 2010
+Passenger | Let Her Go | 2012
+Jessie J | Price Tag | 2011
+MIKA | Grace Kelly | 2007
+Doja Cat | Woman | 2021
+Marina Kaye | Homeless | 2014
+Mohombi | Bumpy Ride | 2010
+Jamelia | Superstar | 2003
+Scissor Sisters | I Don't Feel Like Dancin' | 2006
+Kim Wilde | Kids In America | 1981
+LP | Lost on You | 2015
+Rihanna | Stay | 2012
+Rihanna | Man Down | 2010
+Lana Del Rey | Summertime Sadness | 2012
+Charlie Winston | Like a Hobo | 2009
+Ariana Grande | One Last Time | 2014
+Texas | Summer Son | 1999
+Lukas Graham | 7 Years | 2015
+Birdy | Skinny Love | 2011
+Mike Posner | Cooler Than Me | 2010
+Lily Allen | Fuck You | 2009
+One Direction | Drag Me Down | 2015
+Izzy Bizu | White Tiger | 2015
+fun. | We Are Young | 2011
+The Bangles | Eternal Flame | 1989
+Lady Gaga | Always Remember Us This Way | 2018
+Mark Ronson & Miley Cyrus | Nothing Breaks Like a Heart | 2018
+Shakira & Rihanna | Can't Remember to Forget You | 2014
+White Town | Your Woman | 1997
+Bruno Mars | Marry You | 2010
+Avril Lavigne | What the Hell | 2011
+Owl City & Carly Rae Jepsen | Good Time | 2012
+George Michael | Freedom! '90 | 1990
+Dua Lipa | Physical | 2020
+Cher | The Shoop Shoop Song (It's In His Kiss) | 1990
+Milow | Ayo Technology | 2008
+Cock Robin | The Promise You Made | 1985
+Whitney Houston | My Love Is Your Love | 1998
+London Grammar | Wasting My Young Years | 2013
+Tarkan | Şımarık | 1997
+Lady | Easy Love | 1999
+[rock]
+Queen | Bohemian Rhapsody | 1975
+Queen | Don't Stop Me Now | 1978
+Queen | I Want To Break Free | 1984
+Queen | We Will Rock You | 1977
+Queen | The Show Must Go On | 1991
+Queen | We Are The Champions | 1977
+Queen | Radio Ga Ga | 1984
+Joan Jett & the Blackhearts | I Love Rock 'N Roll | 1981
+The Ting Tings | Shut Up And Let Me Go | 2008
+The Strokes | Last Nite | 2001
+Fool's Garden | Lemon Tree | 1995
+The Kinks | You Really Got Me | 1964
+Shaka Ponk | My Name Is Stain | 2011
+The Offspring | Come Out and Play | 1994
+Placebo | The Bitter End | 2003
+Milky Chance | Stolen Dance | 2013
+Sex Pistols | God Save The Queen | 1977
+Hoobastank | The Reason | 2003
+Liquido | Narcotic | 1998
+David Bowie | Life On Mars? | 1971
+David Bowie | Modern Love | 1983
+Genesis | I Can't Dance | 1991
+Skip The Use | Ghost | 2012
+The Police | Walking On The Moon | 1979
+Jet | Are You Gonna Be My Girl | 2003
+Supergrass | Alright | 1995
+Chubby Checker | Let's Twist Again | 1961
+Phoenix | If I Ever Feel Better | 2000
+The Rembrandts | I'll Be There for You | 1995
+[french]
+Desireless | Voyage voyage | 1986
+Gims | Bella | 2013
+Gims & Maluma | Hola Señorita | 2019
+Gims & Vianney | La même | 2018
+Trois Cafés Gourmands | À nos souvenirs | 2017
+Indochine | Trois nuits par semaine | 1985
+Patrick Sébastien | Les sardines | 2006
+Philippe Katerine | Louxor j'adore | 2005
+Dave | Du côté de chez Swann | 1975
+Dave | Vanina | 1974
+Coeur De Pirate | Comme des enfants | 2008
+Coeur De Pirate | Pour un infidèle | 2009
+Philippe D'Avilla & Damien Sargue & Grégori Baquet | Les rois du monde | 2000
+Yannick Noah | Saga Africa | 1991
+Francky Vincent | Fruit de la passion | 1994
+Keen'V | J'aimerais trop | 2011
+Keen'V | La vie du bon côté | 2012
+Julio Iglesias | Vous les femmes | 1979
+CharlElie Couture | Je suis ton ami | 1995
+Anaïs | Mon coeur, mon amour | 2005
+Pascal Obispo | Tombé pour elle | 1994
+Pascal Obispo | Lucie | 1996
+Laroche Valmont | T'as le look coco | 1984
+Daniel Lavoie & Garou & Patrick Fiori | Belle | 1998
+Didier Barbelivien & Félix Gray | À toutes les filles | 1990
+Vanessa Paradis & -M- | La Seine | 2011
+Soldat Louis | Du rhum des femmes | 1988
+Louane | Je vole | 2014
+Louane | maman | 2014
+Camélia Jordana | Non non non (Écouter Barbara) | 2010
+Claude Barzotti | Le rital | 1983
+Jean-Louis Aubert | Juste une illusion | 1987
+Corynne Charby | Boule de flipper | 1986
+Lorie | Sur un air latino | 2003
+Michel Jonasz | La boîte de jazz | 1985
+Annie Cordy | Tata Yoyo | 1980
+Annie Cordy | La bonne du curé | 1974
+William Baldé | Rayon de soleil | 2008
+Vitaa | Ma sœur | 2007
+Elli Medeiros | Toi mon toit | 1986
+Yves Duteil | Prendre un enfant | 1977
+Jena Lee | J'aimerais tellement | 2009
+Johnny Hallyday | Retiens la nuit | 1961
+Johnny Hallyday | La musique que j'aime | 1973
+Johnny Hallyday | Noir c'est noir | 1966
+Michel Fugain | Fais comme l'oiseau | 1972
+Michel Fugain | Je n'aurai pas le temps | 1967
+Enrico Macias | Le mendiant de l'amour | 1980
+Kendji Girac & Soprano | No Me Mires Más | 2016
+Kendji Girac | Conmigo | 2015
+Philippe Cataldo | Les divas du dancing | 1986
+Lââm | Petite sœur | 2004
+Sabine Paturel | Les bêtises | 1985
+Teri Moïse | Les poèmes de Michelle | 1996
+C. Jérôme | Et tu danses avec lui | 1985
+Barbara | Dis, quand reviendras-tu ? | 1962
+Patrick Coutin | J'aime regarder les filles | 1981
+Dany Brillant | Suzette | 1991
+Sylvie Vartan | Comme un garçon | 1967
+Le Grand Orchestre Du Splendid | La salsa du démon | 1980
+Ilona Mitrecey | Un monde parfait | 2005
+Serge Gainsbourg & Brigitte Bardot | Bonnie And Clyde | 1968
+Bernard Lavilliers | Melody Tempo Harmony | 1994
+La Bande à Basile | La chenille | 1977
+Claude François | Si j'avais un marteau | 1963
+Corneille | Avec classe | 2002
+Les Avions | Nuit sauvage | 1986
+Elmer Food Beat | Daniela | 1990
+Jean-Jacques Lafon | Le géant de papier | 1985
+Gold | Laissez-nous chanter | 1986
+Patrick Sébastien | Tourner les serviettes | 2000
+M. Pokora | À nos actes manqués | 2011
+J.J. Lionel | La danse des canards | 1981
+[rap]
+Matt Houston & P-Square | Positif | 2012
+Matt | R&B 2 Rue | 2001
+Soprano | Le coach | 2018
+Kamini | Marly-Gomont | 2006
+Naps & Gims | Best life | 2021
+Lil Nas X | Old Town Road | 2018
+Doc Gynéco | Viens voir le docteur | 1996
+Heuss L'enfoiré & Jul | Moulaga | 2019
+Soso Maness & PLK | Petrouchka | 2021
+Jul | Tchikita | 2016
+Yannick | Ces soirées-là | 2000
+Ménélik | Bye bye | 1997
+Fatal Bazooka & Vitoo | Parle à ma main | 2006
+Fatal Bazooka | Ce matin va être une pure soirée | 2010
+Wejdene | Anissa | 2020
+Tragédie | Sexy pour moi ! | 2004
+Snoop Dogg & Charlie Wilson & Justin Timberlake | Signs | 2004
+Afroman | Because I Got High | 2000
+PZK | Chuis Bo ! | 2010
+Booba | Validée | 2015
+Willy Denzey | Le mur du son | 2003
+Tribal King | Façon Sex | 2006
+Chris Brown & Tyga | Ayo | 2015
+Alonzo & Ninho & Naps | Tout va bien | 2022
+Orelsan & Gims | Christophe | 2017
+MHD | A Kele Nta | 2015
+Sexion d'Assaut | Wati House | 2012
+Dadju | Mon soleil | 2021
+Tayc | Le temps | 2020
+Leslie & Amine | Sobri (Notre destin) | 2004
+Justin Bieber & Sean Kingston | Eenie Meenie | 2010
+Jawsh 685 & Jason Derulo | Savage Love (Laxed - Siren Beat) | 2020
+Kelis | Trick Me | 2003
+Fugees | No Woman, No Cry | 1996
+[disco]
+Ottawan | T'es OK, t'es bath, t'es in | 1980
+[dance]
+Los Del Río | Macarena | 1993
+Dr. Alban | Sing Hallelujah | 1993
+DJ BoBo | Chihuahua | 2002
+Geri Halliwell | It's Raining Men | 2001
+Loona | Vamos a la playa | 2010
+The Communards | Don't Leave Me This Way | 1986
+Hermes House Band | I Will Survive (La La La) | 1998
+Enur & Natasja | Calabria 2007 | 2007
+Major Lazer | Watch Out for This (Bumaye) | 2013
+David Guetta & Rihanna | Who's That Chick? | 2010
+David Guetta & Ne-Yo & Akon | Play Hard | 2012
+Kungs | Clap Your Hands | 2022
+Daddy DJ | Daddy DJ | 1999
+Martin Solveig & Dragonette | Hello | 2010
+Danzel | Pump It Up | 2004
+Alice DJ | Better Off Alone | 1999
+Nomads | Yakalelo | 1998
+Regg'Lyss | Mets de l'huile | 1993
+[electro]
+Breakbot & Irfane | Baby I'm Yours | 2010
+Broken Back | Halcyon Birds | 2015
+Fatboy Slim | Right Here, Right Now | 1998
+[house]
+Martin Solveig & Good Times Ahead | Intoxicated | 2015
+YALL & Gabriela Richardson | Hundred Miles | 2015
+Shouse | Love Tonight | 2017
+[latino]
+Don Omar & Lucenzo | Danza Kuduro | 2010
+King Africa | La Bomba | 2000
+Michel Teló | Ai Se Eu Te Pego | 2011
+Eros Ramazzotti | Più bella cosa | 1996
+Papi Sanchez | Enamorame | 2003
+Carrapicho | Tic Tic Tac | 1996
+Gusttavo Lima | Balada | 2011
+Gipsy Kings | Volare (Nel Blu di Pinto di Blu) | 1989
+Las Ketchup | Aserejé (The Ketchup Song) | 2002
+Ricky Martin | La Copa de la Vida | 1998
+Lorna | Papi Chulo... Te Traigo El Mmmm | 2003
+[reggae]
+Kassav' | Syé Bwa | 1987
+Magic System | 1er Gaou | 1999
+Magic System | Chérie Coco | 2011
+Magic System | Bouger bouger | 2005
+Magic System | Ambiance à l'africaine | 2011
+Colonel Reyel | Toutes les nuits | 2010
+Brick & Lace | Love Is Wicked | 2007
+Willy William | Trompeta | 2022
+[folk]
+Israel Kamakawiwo'ole | Over the Rainbow | 1993
+Cat Stevens | Wild World | 1970
+# All-time best sellers in France, also missing
+[french]
+Johnny Hallyday | Viens danser le twist | 1961
+Charles Aznavour | Il faut savoir | 1961
+Adamo | Vous permettez, Monsieur ? | 1964
+Enrico Macias | Enfants de tous pays | 1964
+Alain Barrière | Ma vie | 1964
+Henri Salvador | Zorro est arrivé | 1964
+Claude François | J'y pense et puis j'oublie | 1964
+Mireille Mathieu | Mon credo | 1966
+Mireille Mathieu | La dernière valse | 1967
+Mireille Mathieu | Mille colombes | 1977
+Petula Clark | C'est ma chanson | 1967
+Joe Dassin | Ma bonne étoile | 1968
+David-Alexandre Winter | Oh Lady Mary | 1969
+Jean-François Michael | Adieu jolie Candy | 1969
+Les Poppys | Non, non, rien n'a changé | 1971
+Marc Hamilton | Comme j'ai toujours envie d'aimer | 1970
+Stone & Charden | L'avventura | 1971
+Michel Sardou | Le rire du sergent | 1971
+Michel Sardou | Les vieux mariés | 1973
+Michel Sardou | Une fille aux yeux clairs | 1974
+Mike Brant | Rien qu'une larme | 1973
+C. Jérôme | Kiss Me | 1972
+Marie Laforêt | Viens, viens | 1973
+Sheila & Ringo | Les gondoles à Venise | 1973
+Johnny Hallyday & Sylvie Vartan | J'ai un problème | 1973
+Pierre Perret | Le zizi | 1974
+Alain Barrière & Noëlle Cordier | Tu t'en vas | 1975
+Martin Circus | Marylène | 1975
+Jean-Claude Borelly | Dolannes Melody | 1975
+Gérard Lenorman | Gentil dauphin triste | 1976
+Laurent Voulzy | Le cœur grenadine | 1979
+Hervé Vilard | Nous | 1979
+Hervé Vilard | Reviens | 1981
+Hervé Vilard | Méditerranéenne | 1983
+Chantal Goya | Voulez-vous danser grand-mère | 1978
+Chantal Goya | Un lapin | 1977
+Chagrin D'Amour | Chacun fait (c'qui lui plaît) | 1981
+Jean-Luc Lahaye | Femme que j'aime | 1982
+Jean-Luc Lahaye | Papa chanteur | 1985
+Gérard Blanchard | Rock Amadour | 1981
+Karen Cheryl | Si | 1981
+Nana Mouskouri | Je chante avec toi liberté | 1981
+Jackie Quartz | Mise au point | 1983
+Bibie | Tout doucement | 1985
+Gold | Ville de lumière | 1986
+Elsa | T'en va pas | 1986
+Licence IV | Viens boire un p'tit coup à la maison | 1986
+Simon et les Modanais | Étoile des neiges | 1988
+Les Musclés | La fête au village | 1988
+Melody | Y'a pas que les grands qui rêvent | 1989
+Emmanuelle | Premier baiser | 1991
+Roméo | Maman | 1991
+Jordy | Dur dur d'être bébé ! | 1992
+Lââm | Chanter pour ceux qui sont loin de chez eux | 1998
+Nathalie Cardone | Hasta siempre | 1997
+Andrea Bocelli & Hélène Ségara | Vivo per lei (Je vis pour elle) | 1997
+David Hallyday | Tu ne m'as pas laissé le temps | 1999
+Daniel Lévi | L'envie d'aimer | 2000
+Cécilia Cara & Damien Sargue | Aimer | 2000
+Star Academy 1 | La musique | 2001
+L5 | Toutes les femmes de ta vie | 2001
+Alphonse Brown | Le Frunkp | 2003
+Kareen Antonn & Bonnie Tyler | Si demain... (Turn Around) | 2003
+Dezil' | San ou (La rivière) | 2005
+Faf Larage | Pas le temps | 2006
+Pigloo | Le papa pingouin | 2006
+Mikelangelo Loconte | Tatoue-moi | 2009
+Enrique Iglesias & Nâdiya | Tired of Being Sorry | 2008
+[pop]
+Aphrodite's Child | Rain and Tears | 1968
+Bonnie Tyler | It's a Heartache | 1977
+Nikka Costa | On My Own | 1981
+Jermaine Jackson & Pia Zadora | When the Rain Begins to Fall | 1984
+Barbra Streisand | Memory | 1981
+The Korgis | Everybody's Got to Learn Sometime | 1980
+Trio | Da Da Da | 1982
+Art Company | Susanna | 1983
+Break Machine | Street Dance | 1983
+Jimmy Somerville & June Miles-Kingston | Comment te dire adieu | 1989
+Elton John | Candle in the Wind 1997 | 1997
+Lykke Li | I Follow Rivers | 2011
+OMI | Cheerleader | 2012
+Imany | Don't Be So Shy | 2015
+Rag'n'Bone Man | Human | 2016
+Century | Lover Why | 1985
+[rock]
+Barry Ryan | Eloise | 1968
+Rare Bird | Sympathy | 1969
+[rap]
+Benny B | Qu'est-ce qu'on fait maintenant ? | 1990
+Tragédie | Hey oh | 2003
+Vald | Désaccordé | 2018
+Hatik | Angela | 2020
+[dance]
+Reel 2 Real | I Like to Move It | 1993
+Magic System & Khaled | Même pas fatigué !!! | 2009
+Crazy Frog | Popcorn | 2005
+Jive Bunny & the Mastermixers | Swing the Mood | 1989
+David Tavaré & 2 Eivissa | Hot Summer Night (Oh La La La) | 2007
+[latino]
+Rodolfo y su Típica | La Colegiala | 1980

@@ -1,0 +1,140 @@
+# Years settled by hand when the automatic sources disagree: artist | title | year of first release
+Electric Light Orchestra | Mr. Blue Sky | 1977
+The Doors | Light My Fire | 1967
+Fugees | Killing Me Softly With His Song | 1996
+Pink Floyd | Another Brick in the Wall, Pt. 2 | 1979
+Jimi Hendrix | All Along the Watchtower | 1968
+The Smiths | There Is a Light That Never Goes Out | 1986
+Iggy Pop | The Passenger | 1977
+Florence + The Machine | Dog Days Are Over | 2008
+Mobb Deep | Shook Ones, Pt. II | 1995
+Miguel | Sure Thing | 2010
+Kofs | Bande organisée | 2020
+Mario Winans | I Don't Wanna Know | 2004
+Daft Punk | Get Lucky | 2013
+Chaka Khan | Ain't Nobody | 1983
+Los Lobos | La Bamba | 1987
+Parliament | Give Up The Funk (Tear The Roof Off The Sucker) | 1976
+Sly & The Family Stone | Thank You (Falettinme Be Mice Elf Agin) | 1969
+Zapp | More Bounce to the Ounce | 1980
+JAY Z | Ni**as in Paris | 2011
+2Pac | Hit 'Em Up | 1996
+Suprême NTM | Laisse pas traîner ton fils | 1998
+Mos Def | Ms. Fat Booty | 1999
+Nas | The Message | 1996
+Mafia K'1 Fry | Pour ceux | 2003
+Calogero | En apesanteur | 2002
+Black M | Sur ma route | 2014
+Elsa Lunghini | T'en va pas | 1986
+Michel Delpech | Le Loir-et-Cher | 1977
+Patrick Fiori | 4 mots sur un piano | 2007
+Pep's | Liberta | 2008
+Louise Attaque | Léa | 1997
+Carole Fredericks | A nos actes manqués | 1990
+Olivia Ruiz | J'traine des pieds | 2005
+Daniel Balavoine | Tous les cris les S.O.S. | 1985
+Ricchi e Poveri | Sarà perché ti amo | 1981
+Kavinsky | Nightcall | 2010
+Alice DJ | Better Off Alone | 1999
+Alex Gaudino | Destination Calabria | 2006
+Joachim Garraud | The World Is Mine | 2004
+The Bucketheads | The Bomb (These Sounds Fall Into My Mind) | 1995
+Jaydee | Plastic Dreams | 1992
+iiO | Rapture | 2001
+Wilson Pickett | Land of 1000 Dances | 1966
+Otis Redding | My Girl | 1965
+Al Green | How Can You Mend a Broken Heart | 1972
+Bruno Mars | Leave The Door Open | 2021
+John Lee Hooker | Boom Boom | 1962
+Etta James | I Just Want To Make Love To You | 1960
+Marlena Shaw | California Soul | 1969
+Baby Huey | Hard Times | 1971
+Bootsy Collins | I'd Rather Be with You | 1976
+Randy Crawford | Street Life | 1979
+Irene Cara | What A Feeling | 1983
+Joe Cocker | You Can Leave Your Hat On | 1986
+Michael Jackson | Don't Stop 'Til You Get Enough | 1979
+Diddy | I'll Be Missing You | 1997
+Diddy | Bad Boy for Life | 2001
+Telephone | Ça c'est vraiment toi | 1982
+Indochine | 3 nuits par semaine | 1985
+2Pac | California Love | 1995
+James Brown | Sex Machine | 1970
+Roy Ayers | Everybody Loves The Sunshine | 1976
+Lady Gaga | Poker Face | 2008
+Deep Purple | Smoke On The Water | 1972
+Foster the People | Pumped Up Kicks | 2010
+Hozier | Take Me To Church | 2013
+Alannah Myles | Black Velvet | 1989
+Frankie Goes to Hollywood | Relax | 1983
+Carly Rae Jepsen | Call Me Maybe | 2011
+Buffalo Springfield | For What It's Worth | 1966
+Indeep | Last Night a D.J. Saved My Life | 1982
+Sylvester | You Make Me Feel (Mighty Real) | 1978
+Boney M. | Sunny | 1976
+Michael Jackson | Off the Wall | 1979
+Kool & The Gang | Fresh | 1984
+Stromae | Alors on danse | 2009
+Edith Piaf | Non, je ne regrette rien | 1960
+Céline Dion | My Heart Will Go On | 1997
+Joe Dassin | Siffler sur la colline | 1968
+Barbara Pravi | Voilà | 2020
+Robert Miles | Children | 1995
+Ace of Base | All That She Wants | 1992
+Faithless | Insomnia | 1995
+Alan Walker | Faded | 2015
+Daft Punk | Da Funk | 1995
+La Bouche | Sweet Dreams | 1994
+Master KG | Jerusalema | 2019
+Dr. Dre | Nuthin' But A "G" Thang | 1992
+Kavinsky | Nightcall | 2024
+The Crusaders | Soul Shadows | 1980
+Cannonball Adderley | Never Will I Marry | 1962
+Nancy Wilson | Save Your Love For Me | 1962
+Stan Getz | The Girl From Ipanema | 1964
+Stan Getz | Corcovado (Quiet Nights Of Quiet Stars) | 1964
+Muddy Waters | I'm Ready | 1978
+The Ravens | Rock Me All Night Long | 1952
+Frank Sinatra | Jingle Bells | 1957
+Nat King Cole | Nature Boy | 1948
+Thelonious Monk | 'Round Midnight | 1947
+Louis Armstrong | Mack the Knife | 1956
+Louis Prima | Just A Gigolo | 1956
+Ray Charles | Hallelujah, I Love Her So | 1956
+Hank Mobley | Remember | 1960
+Horace Silver | Song For My Father | 1965
+Antonio Carlos Jobim | Água de Beber | 1965
+Stan Getz | Samba De Uma Nota So | 1962
+Lee Morgan | The Sidewinder | 1964
+Doris Day | Perhaps, Perhaps, Perhaps | 1965
+Harry Belafonte | Try to Remember | 1966
+Norah Jones | Turn Me On | 2002
+Desmond Dekker | Israelites | 1968
+The Ethiopians | Train To Skaville | 1967
+The Ethiopians | Everything Crash | 1968
+Pierpoljak | Pierpoljak | 1998
+Magic! | Rude | 2013
+Bob Dylan | Girl from the North Country | 1969
+Don Miguelo | Y Que Fue? | 2014
+B.B. King | Hummingbird | 2005
+B.B. King | All Over Again | 2005
+Jimi Hendrix | Hey Joe | 1966
+John Lee Hooker | I'm In The Mood | 1989
+Stevie Ray Vaughan | Tin Pan Alley (AKA Roughest Place In Town) | 1984
+Fleetwood Mac | Albatross | 1968
+John Mayall | Room To Move | 1969
+Georgie Fame | Yeh, Yeh | 1964
+Peter Green | A Fool No More | 1979
+Amy Macdonald | This Is The Life | 2007
+The Beatles | Michelle | 1965
+ZZ Top | Cheap Sunglasses | 1979
+Van Morrison | Tupelo Honey | 1971
+Drowning Pool | Bodies | 2001
+Van Halen | Eruption | 1978
+Frank Sinatra | Somethin' Stupid | 1967
+Screamin' Jay Hawkins | I Put a Spell On You | 1956
+Stevie Ray Vaughan | Little Wing | 1991
+Fred Astaire | Cheek to Cheek | 1935
+Elmore James | Dust My Broom | 1951
+Chet Baker | My Funny Valentine | 1954
+The Moody Blues | Nights In White Satin | 1967

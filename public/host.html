@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="%LANG%" dir="%DIR%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="darkreader-lock">
+<title>{{title.host}}</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="host" data-phase="setup">
+<p id="offline" role="status" hidden>{{offline.host}}</p>
+
+<section data-on="setup">
+  <form id="setup">
+    <header><h1 class="logo" id="logo"></h1></header>
+    <div>
+    <fieldset class="panel teams">
+      <legend>{{setup.who}}</legend>
+      <div id="mode" class="tabs"><label><input type="radio" name="mode" value="teams" checked><span>{{setup.teams}}</span></label><label><input type="radio" name="mode" value="solo"><span>{{setup.solo}}</span></label></div>
+      <div data-mode="teams">
+        <div class="cols"><span>{{setup.name}}</span><span>{{setup.players}}</span></div>
+        <ol id="teams"></ol>
+        <button type="button" class="key small sky" id="add"><span>{{setup.add}}</span></button>
+      </div>
+      <p data-mode="solo" hidden>{{setup.soloText}}</p>
+    </fieldset>
+    <fieldset class="panel length">
+      <legend>{{setup.format}}</legend>
+      <label for="count"><output id="count-digits"></output> <span id="rounds"></span><small id="length"></small></label>
+      <input type="range" id="count" min="10" max="100" step="1" value="20">
+      <div class="times">
+        <div><label for="clip">{{phase.clip}} <output id="clip-digits"></output></label><input type="range" id="clip" min="10" max="30" step="5" value="30"></div>
+        <div><label for="answer-time">{{phase.answer}} <output id="answer-digits"></output></label><input type="range" id="answer-time" min="10" max="60" step="5" value="30"></div>
+      </div>
+      <div id="answers" class="tabs" role="group" aria-label="{{setup.how}}"><label><input type="radio" name="multiple" value="" checked><span>{{setup.typed}}</span></label><label><input type="radio" name="multiple" value="1"><span>{{setup.choice}}</span></label></div>
+    </fieldset>
+    </div>
+    <div>
+    <fieldset class="panel">
+      <legend>{{setup.genres}}</legend>
+      <div id="presets" role="group" aria-label="{{setup.quick}}"><button type="button" data-preset="songs">{{setup.songs}}</button><button type="button" data-preset="screen">{{setup.screen}}</button><button type="button" data-preset="all">{{setup.all}}</button><button type="button" data-preset="none">{{setup.none}}</button></div>
+      <div id="styles"></div>
+    </fieldset>
+    <fieldset class="panel period">
+      <legend>{{setup.period}} <output id="period"></output></legend>
+      <small id="stock" role="status"></small>
+      <div class="double"><input type="range" id="from" aria-label="{{setup.from}}"><input type="range" id="to" aria-label="{{setup.to}}"></div>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>{{setup.difficulty}}</legend>
+      <div id="levels"></div>
+    </fieldset>
+    <footer><p id="error" class="error" role="alert"></p><button type="button" class="key small cream" id="past"><span>{{history}}</span></button><button class="key coral big"><span>{{setup.create}}</span></button></footer>
+    </div>
+  </form>
+</section>
+
+<section data-on="lobby">
+  <div class="lobby">
+    <div class="how">
+      <h2 id="how-title"></h2>
+      <ol>
+        <li id="how-net"></li>
+        <li id="how-scan"></li>
+        <li id="how-password"></li>
+        <li><span id="how-type"></span> <small id="ip"></small></li>
+      </ol>
+    </div>
+    <div id="access">
+      <div id="via" class="tabs" role="group" aria-label="{{lobby.shown}}"><label><input type="radio" name="via" value="wifi" checked><span>{{lobby.codesWifi}}</span></label><label><input type="radio" name="via" value="4g"><span>{{lobby.codesMobile}}</span></label></div>
+      <p class="sound"><span></span><button type="button" data-sound>{{sound.here}}</button></p>
+    </div>
+    <ul id="codes"></ul>
+    <footer><button type="button" class="key small cream" data-send="reset"><span>{{lobby.back}}</span></button>
+    <button type="button" class="key coral big" data-send="next" id="start"><span>{{lobby.start}}</span></button></footer>
+  </div>
+</section>
+
+<section data-on="game">
+  <div class="game">
+    <div class="walkman">
+      <div class="timer" id="bar" data-run="wait"><i></i><b></b><b>{{phase.answer}}</b></div>
+      <div class="lcd"><div><small id="lcd-label"></small><span id="lcd-round"></span></div><canvas id="eq" width="320" height="80" aria-hidden="true"></canvas><div><small>{{game.seconds}}</small><span id="digits"></span></div></div>
+      <div class="window">
+        <div class="tape">
+          <div class="label"><i></i><span id="tape-label"></span></div>
+          <div class="deck" aria-hidden="true"><svg class="reel"><use href="#reel"/></svg><svg class="reel"><use href="#reel"/></svg></div>
+        </div>
+        <video id="video" playsinline preload="auto" hidden></video>
+        <div id="answer" aria-live="polite"></div>
+      </div>
+      <p id="fail" class="error" role="alert"></p>
+      <p class="sound"><span></span><button type="button" data-sound>{{sound.here}}</button></p>
+      <div class="keys">
+        <button type="button" class="key small cream" id="quit"><span>{{game.end}}</span></button>
+        <button type="button" class="key small sky" id="skip" data-send="skip" hidden><span>{{game.skip}}</span></button>
+        <button type="button" class="key small sky" id="drop" data-send="drop" hidden><span></span></button>
+        <button type="button" class="key coral big" id="main"><span></span></button>
+      </div>
+    </div>
+    <ol id="scores"></ol>
+  </div>
+</section>
+
+<section data-on="finished">
+  <div class="final"><h2 id="winner"></h2><ol id="podium"></ol>
+  <button type="button" class="key coral big" data-send="reset"><span>{{final.again}}</span></button></div>
+</section>
+
+<button type="button" id="gear" class="key small cream" aria-label="{{settings}}" title="{{settings}}"><span><svg viewBox="0 0 11 11" aria-hidden="true"><path d="M4 0h3v2h1V1h2v2H9v1h2v3H9v1h1v2H8V9H7v2H4V9H3v1H1V8h1V7H0V4h2V3H1V1h2v1h1zM4 4v3h3V4z"/></svg></span></button>
+
+<footer id="about"><button type="button">{{credits.version}} · {{credits}}</button></footer>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog"><h2 id="settings-title">{{settings}}</h2><button class="key small coral"><span>{{close}}</span></button></form>
+  <div>
+    <section class="panel wide">
+      <h3><label for="language">{{settings.language}}</label></h3>
+      <select id="language">%LANGUAGES%</select>
+      <small>{{settings.languageText}}</small>
+    </section>
+    <section class="panel">
+      <h3>{{settings.mobile}}</h3>
+      <p>{{settings.mobileText}}</p>
+      <label class="switch"><input type="checkbox" role="switch" id="internet"><span>{{settings.internet}}</span></label>
+      <p id="internet-text" role="status"></p>
+      <label for="password">{{settings.password}}</label><input id="password" maxlength="24" placeholder="{{settings.passwordNone}}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <small>{{settings.passwordText}}</small>
+    </section>
+    <section class="panel">
+      <h3>{{settings.wifi}}</h3>
+      <p>{{settings.wifiText}}</p>
+      <label for="ssid">{{settings.wifiName}}</label><input id="ssid" maxlength="32" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <label for="wifi-key">{{settings.wifiPassword}}</label><input id="wifi-key" class="secret" maxlength="63" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <small>{{settings.wifiSmall}}</small>
+      <div id="wifi-qr"></div>
+    </section>
+    <section class="panel">
+      <h3>{{settings.remote}}</h3>
+      <p>{{settings.remoteText}}</p>
+      <details id="remote"><summary>{{settings.remoteShow}}</summary><div id="remote-qr"></div></details>
+    </section>
+  </div>
+</dialog>
+
+<dialog id="credits" aria-labelledby="credits-title">
+  <form method="dialog"><h2 id="credits-title">{{credits}}</h2><button class="key small coral"><span>{{close}}</span></button></form>
+  <section class="panel">
+    <h3>Tubes &amp; Bobines <small>{{credits.version}}</small></h3>
+    <p><strong>{{credits.total}}</strong><br>{{credits.detail}}</p>
+  </section>
+  <section class="panel">
+    <h3>{{credits.sources}}</h3>
+    <dl>
+      <dt><a href="https://www.deezer.com" target="_blank" rel="noopener">Deezer</a></dt><dd>{{credits.deezer}}</dd>
+      <dt><a href="https://tv.apple.com" target="_blank" rel="noopener">Apple</a></dt><dd>{{credits.apple}}<br><span lang="en" dir="ltr">Provided courtesy of iTunes.</span></dd>
+      <dt><a href="https://www.themoviedb.org" target="_blank" rel="noopener"><img src="/tmdb.svg" alt="TMDB" width="108" height="14"></a></dt><dd>{{credits.tmdb}}<br><span lang="en" dir="ltr">This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</span></dd>
+      <dt><a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a></dt><dd>{{credits.wikidata}}</dd>
+      <dt><a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a></dt><dd>{{credits.wikipedia}}</dd>
+      <dt><a href="https://musicbrainz.org" target="_blank" rel="noopener">MusicBrainz</a></dt><dd>{{credits.musicbrainz}}</dd>
+      <dt><a href="https://indestructibletype.com/Jost.html" target="_blank" rel="noopener" dir="ltr">Jost*</a></dt><dd>{{credits.font}}, © 2020 The Jost Project Authors</dd>
+    </dl>
+    <p>{{credits.charts}}</p><p>{{credits.software}}</p>
+  </section>
+  <section class="panel legal">
+    <h3>{{legal.publisher}}</h3><p>{{legal.publisherText}}</p>
+    <h3>{{legal.rights}}</h3><p>{{legal.rightsText}}</p>
+    <h3>{{legal.use}}</h3><p>{{legal.useText}}</p>
+    <h3>{{legal.deezer}}</h3><p>{{legal.deezerText}}</p>
+    <h3>{{legal.marks}}</h3><p>{{legal.marksText}}</p>
+    <h3>{{legal.licence}}</h3><p>{{legal.licenceText}}</p>
+    <h3>{{legal.data}}</h3><p>{{legal.dataText}}</p><p>{{legal.network}}</p>
+    <h3>{{legal.contact}}</h3><p>{{legal.contactText}}</p>
+    <p><small>{{legal.prevails}}</small></p>
+  </section>
+</dialog>
+
+<dialog id="history" aria-labelledby="history-title">
+  <form method="dialog"><h2 id="history-title">{{history}}</h2><button class="key small coral"><span>{{close}}</span></button></form>
+  <div id="games"></div>
+</dialog>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<audio id="audio" preload="auto"></audio>
+<svg width="0" height="0" aria-hidden="true"><symbol id="reel" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff4dc"/><circle cx="20" cy="20" r="9" fill="#1b1b3a"/><path d="M18 1h4v8h-4zM18 31h4v8h-4zM1 18h8v4H1zM31 18h8v4h-8z" fill="#1b1b3a"/></symbol></svg>
+<script type="application/json" id="texts">%TEXTS%</script>
+<script type="module" src="/host.js"></script>
+</body>
+</html>

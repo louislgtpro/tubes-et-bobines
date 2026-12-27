@@ -1,0 +1,45 @@
+# Installs the game as a new user would, on a machine without Bun, starts it, then runs the tests.
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+      - name: Installation
+        env:
+          TUBES_SOURCE: ${{ github.workspace }}/tubes-et-bobines.tar.gz
+        run: |
+          git archive --format=tar.gz -o tubes-et-bobines.tar.gz HEAD
+          case $RUNNER_OS in
+            Windows) powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 && cmd //c "$LOCALAPPDATA\\tubes-et-bobines\\bin\\tubes.cmd" & ;;
+            *) sh install.sh && "$HOME/.local/bin/tubes" & ;;
+          esac
+          for i in $(seq 90); do
+            for port in 80 8080; do curl -s "http://localhost:$port/version" | grep "tubes-et-bobines" && exit; done
+            sleep 1
+          done
+          exit 1
+      - name: ffmpeg, for the video clips
+        if: runner.os != 'macOS'
+        run: |
+          case $RUNNER_OS in
+            Windows) choco install ffmpeg -y --no-progress ;;
+            *) sudo apt-get update -q && sudo apt-get install -yq ffmpeg ;;
+          esac
+      - name: Tests
+        run: PATH="$HOME/.bun/bin:$PATH" bun test
