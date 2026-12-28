@@ -242,6 +242,7 @@ bun tubes.js
 - **سنة خاطئة، أو عنوان في نوع غير صحيح، أو إجابة صحيحة رُفضت؟** [افتحوا بلاغًا (issue)](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **ترجمة ركيكة؟** عدّلوا الملف في `lang/`&lrm;، أو ملف README بلغتكم في `docs/`&lrm;. لم يراجع متحدثون أصليون الترجمات بعد، لذا فالتصحيحات مرحب بها جدًا.
 - **لغة جديدة؟** انسخوا `lang/en.json`، وترجموه، وأضيفوا اللغة إلى `public/i18n.js`، وترجموا ملف README هذا وضعوه في `docs/`&lrm;، ثم شغّلوا `bun test tests/lang.test.js`.
+- **ملاحظات أخرى؟** اكتبوا إلى llegoutpro@gmail.com&lrm;.
 
 التغييرات في كل إصدار مدرجة في [CHANGELOG.md](../CHANGELOG.md).
 

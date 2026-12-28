@@ -7,6 +7,7 @@ export function lanAddress(interfaces) {
 }
 
 export const REPOSITORY = "https://github.com/louislgtpro/tubes-et-bobines";
+export const CONTACT = "llegoutpro@gmail.com";
 
 // Port 80 gives the shortest address to type; the others are used if it is taken.
 export const PORTS = process.env.PORT ? [Number(process.env.PORT)] : [80, 8080, 8081, 8082];

@@ -2,6 +2,10 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.5.5 (2026-12-28)
+
+- **Feedback by email**: the contact section of the legal notices and the READMEs now give an address to write to.
+
 ## 2.5.3 (2026-12-28)
 
 - On phones, a long label above the year, such as “Ano de lançamento” in Portuguese or “Tahun tayang perdana” in Indonesian, now stays on one line and no longer pushes the answer button down. French and Hindi had the same fault on narrow phones.

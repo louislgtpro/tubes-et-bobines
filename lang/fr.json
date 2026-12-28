@@ -286,7 +286,7 @@
   "legal.dataText": "Les prénoms, les réponses et les scores restent sur l'ordinateur qui fait tourner le jeu. Il n'y a ni compte, ni publicité, ni suivi. Ton navigateur ne garde que ce dont le jeu a besoin pour fonctionner : langue, code d'équipe, réglages du Wi-Fi et de l'accès. Pour effacer les parties précédentes, supprime ce fichier : {file}",
   "legal.network": "Pendant une partie, l'ordinateur et l'écran maître contactent Deezer, Apple et TMDB. Au démarrage, le jeu demande à GitHub s'il existe une nouvelle version. Ces services voient donc ton adresse IP. Si l'accès 4G / 5G est ouvert, les échanges des joueurs qui l'utilisent passent par Cloudflare.",
   "legal.contact": "Contact",
-  "legal.contactText": "Si tu es titulaire de droits et que tu t'opposes à un contenu, ou si tu as une question sur ces mentions, ouvre un ticket ici : {url}",
+  "legal.contactText": "Envoie tes retours à {email}. Si tu es titulaire de droits et que tu t'opposes à un contenu, ou si tu as une question sur ces mentions, ouvre un ticket ici : {url}",
   "legal.prevails": "Si une traduction diffère de la version anglaise, la version anglaise fait foi.",
   "cli.tagline": "Le quiz musique, films et séries pour ton salon",
   "cli.running": "Le jeu tourne déjà. Je rouvre l'écran maître.",

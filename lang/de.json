@@ -286,7 +286,7 @@
   "legal.dataText": "Namen, Antworten und Punktestände bleiben auf dem Computer, auf dem das Spiel läuft. Es gibt kein Konto, keine Werbung und kein Tracking. Im Browser wird nur gespeichert, was das Spiel zum Funktionieren braucht: Sprache, Teamcode sowie WLAN- und Zugriffseinstellungen. Die früheren Spiele lassen sich löschen, indem diese Datei entfernt wird: {file}",
   "legal.network": "Während einer Partie stellen der Computer und der Hauptbildschirm Verbindungen zu Deezer, Apple und TMDB her. Beim Start fragt das Spiel bei GitHub nach, ob es eine neue Version gibt. Diese Dienste sehen daher die IP-Adresse des Internetanschlusses. Ist der Zugriff über 4G / 5G eingeschaltet, läuft der Datenverkehr aller, die ihn nutzen, über Cloudflare.",
   "legal.contact": "Kontakt",
-  "legal.contactText": "Wer Rechte innehat und etwas beanstanden möchte oder eine Frage zu diesen Hinweisen hat, kann hier ein Issue eröffnen: {url}",
+  "legal.contactText": "Feedback bitte an {email}. Wer Rechte innehat und etwas beanstanden möchte oder eine Frage zu diesen Hinweisen hat, kann hier ein Issue eröffnen: {url}",
   "legal.prevails": "Weicht eine Übersetzung von der englischen Fassung ab, ist die englische Fassung maßgeblich.",
   "cli.tagline": "Das Musik-, Film- und Serienquiz fürs Wohnzimmer",
   "cli.running": "Das Spiel läuft bereits. Der Hauptbildschirm wird wieder geöffnet.",

@@ -218,6 +218,7 @@ bun tubes.js
 - **年份错了、题目分错类型，或正确答案被判错**？[提交议题（issue）](https://github.com/louislgtpro/tubes-et-bobines/issues)。
 - **翻译得不自然**？请修改 `lang/` 中的文件，或 `docs/` 中你所用语言的 README。这些译文尚未经母语者校对，非常欢迎指正。
 - **想添加新语言**？复制 `lang/en.json` 并翻译，把该语言添加到 `public/i18n.js`，将本 README 翻译后放入 `docs/`，然后运行 `bun test tests/lang.test.js`。
+- **还有其他反馈**？请发邮件至 llegoutpro@gmail.com。
 
 各版本的变更记录见 [CHANGELOG.md](../CHANGELOG.md)。
 

@@ -218,6 +218,7 @@ Sin dependencias y sin nada que compilar. `bun test` juega partidas reales en un
 - **¿Un año equivocado, un título en el género que no es, una respuesta correcta rechazada?** [Abre una incidencia](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **¿Una traducción torpe?** Edita el archivo de `lang/`, o el README en tu idioma en `docs/`. Las traducciones todavía no las han revisado hablantes nativos, así que las correcciones son muy bienvenidas.
 - **¿Un idioma nuevo?** Copia `lang/en.json`, tradúcelo, añade el idioma a `public/i18n.js`, traduce este README en `docs/` y ejecuta `bun test tests/lang.test.js`.
+- **¿Algún otro comentario?** Escribe a llegoutpro@gmail.com.
 
 Los cambios de cada versión figuran en [CHANGELOG.md](../CHANGELOG.md).
 

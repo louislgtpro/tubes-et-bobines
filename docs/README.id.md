@@ -218,6 +218,7 @@ Tanpa dependensi, tidak ada yang perlu di-build. `bun test` memainkan game sungg
 - **Tahunnya salah, judul masuk genre yang keliru, jawaban benar ditolak?** [Buat issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **Terjemahannya kaku?** Edit file di `lang/`, atau README dalam bahasamu di `docs/`. Semua terjemahan belum diperiksa oleh penutur asli, jadi koreksi sangat diharapkan.
 - **Bahasa baru?** Salin `lang/en.json`, terjemahkan, tambahkan bahasa tersebut ke `public/i18n.js`, taruh terjemahan README ini di `docs/`, lalu jalankan `bun test tests/lang.test.js`.
+- **Ada masukan lain?** Kirim email ke llegoutpro@gmail.com.
 
 Perubahan di setiap versi tercantum di [CHANGELOG.md](../CHANGELOG.md).
 

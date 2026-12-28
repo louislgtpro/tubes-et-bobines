@@ -277,7 +277,7 @@
   "legal.dataText": "Nama, jawaban, dan skor tetap berada di komputer yang menjalankan game. Tidak ada akun, iklan, maupun pelacakan. Browser Anda hanya menyimpan hal yang dibutuhkan game agar berfungsi: bahasa, kode tim, serta pengaturan Wi-Fi dan akses. Untuk menghapus riwayat game, hapus file ini: {file}",
   "legal.network": "Selama permainan, komputer dan layar utama menghubungi Deezer, Apple, dan TMDB. Saat dimulai, game menanyakan kepada GitHub apakah ada versi baru. Karena itu, alamat IP Anda terlihat oleh layanan-layanan tersebut. Jika akses 4G / 5G aktif, lalu lintas data pemain yang menggunakannya melewati Cloudflare.",
   "legal.contact": "Kontak",
-  "legal.contactText": "Jika Anda pemegang hak dan berkeberatan atas sesuatu, atau memiliki pertanyaan tentang informasi ini, buat issue di sini: {url}",
+  "legal.contactText": "Kirim masukan Anda ke {email}. Jika Anda pemegang hak dan berkeberatan atas sesuatu, atau memiliki pertanyaan tentang informasi ini, buat issue di sini: {url}",
   "legal.prevails": "Jika ada perbedaan antara terjemahan dan versi bahasa Inggris, versi bahasa Inggris yang berlaku.",
   "cli.tagline": "Kuis musik, film, dan TV untuk ruang keluargamu",
   "cli.running": "Game sudah berjalan. Membuka kembali layar utama.",

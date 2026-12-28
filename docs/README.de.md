@@ -218,6 +218,7 @@ Keine Abhängigkeiten, kein Build-Schritt. `bun test` spielt in etwa einer Minut
 - **Ein falsches Jahr, ein Titel im falschen Genre, eine richtige Antwort abgelehnt?** [Eröffne ein Issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **Eine holprige Übersetzung?** Bearbeite die Datei in `lang/` oder das README in deiner Sprache in `docs/`. Die Übersetzungen wurden noch nicht von Muttersprachlern gegengelesen, Korrekturen sind also sehr willkommen.
 - **Eine neue Sprache?** Kopiere `lang/en.json`, übersetze die Datei, trage die Sprache in `public/i18n.js` ein, lege eine Übersetzung dieses README in `docs/` ab und führe dann `bun test tests/lang.test.js` aus.
+- **Sonstiges Feedback?** Schreib an llegoutpro@gmail.com.
 
 Die Änderungen jeder Version stehen in [CHANGELOG.md](../CHANGELOG.md).
 

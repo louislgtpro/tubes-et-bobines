@@ -286,7 +286,7 @@
   "legal.dataText": "Os nomes, as respostas e as pontuações ficam no computador que executa o jogo. Não há conta, publicidade nem rastreamento. Seu navegador armazena apenas o que o jogo precisa para funcionar: idioma, código da equipe e configurações de Wi-Fi e de acesso. Para apagar as partidas anteriores, exclua este arquivo: {file}",
   "legal.network": "Durante uma partida, o computador e a tela principal se conectam a Deezer, Apple e TMDB. Ao ser iniciado, o jogo consulta o GitHub para saber se existe uma nova versão. Portanto, esses serviços veem seu endereço IP. Se o acesso pelo 4G / 5G estiver ativado, o tráfego de quem o utiliza passa pela Cloudflare.",
   "legal.contact": "Contato",
-  "legal.contactText": "Se você é titular de direitos e se opõe a algo, ou se tem alguma dúvida sobre estes avisos, abra uma issue aqui: {url}",
+  "legal.contactText": "Envie seus comentários para {email}. Se você é titular de direitos e se opõe a algo, ou se tem alguma dúvida sobre estes avisos, abra uma issue aqui: {url}",
   "legal.prevails": "Em caso de divergência entre uma tradução e a versão em inglês, prevalece a versão em inglês.",
   "cli.tagline": "O quiz de música, filmes e TV para a sua sala",
   "cli.running": "O jogo já está em execução. Reabrindo a tela principal.",

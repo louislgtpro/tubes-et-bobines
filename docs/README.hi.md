@@ -218,6 +218,7 @@ bun tubes.js
 - **गलत साल, गलत जॉनर में कोई टाइटल या सही जवाब नामंज़ूर?** [issue बनाएं](https://github.com/louislgtpro/tubes-et-bobines/issues)।
 - **अनुवाद अटपटा है?** `lang/` की फ़ाइल या `docs/` में अपनी भाषा की README सुधारें। अभी तक मूल भाषियों ने अनुवादों की जांच नहीं की है, इसलिए सुधारों का बहुत स्वागत है।
 - **नई भाषा?** `lang/en.json` कॉपी करें, उसका अनुवाद करें, भाषा को `public/i18n.js` में जोड़ें, इस README का `docs/` में अनुवाद करें, फिर `bun test tests/lang.test.js` चलाएं।
+- **कोई और सुझाव?** llegoutpro@gmail.com पर लिखें।
 
 हर वर्शन के बदलाव [CHANGELOG.md](../CHANGELOG.md) में दिए गए हैं।
 

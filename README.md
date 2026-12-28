@@ -198,6 +198,7 @@ No dependency, nothing to build. `bun test` plays real games in about a minute a
 - **A wrong year, a title in the wrong genre, a correct answer refused?** [Open an issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **A clumsy translation?** Edit the file in `lang/`, or the README in your language in `docs/`. The translations have not been proofread by native speakers yet, so corrections are very welcome.
 - **A new language?** Copy `lang/en.json`, translate it, add the language to `public/i18n.js`, translate this README into `docs/`, then run `bun test tests/lang.test.js`.
+- **Any other feedback?** Write to llegoutpro@gmail.com.
 
 Changes in each version are listed in [CHANGELOG.md](CHANGELOG.md).
 

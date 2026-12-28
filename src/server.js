@@ -4,7 +4,7 @@ import { hostname, networkInterfaces, tmpdir } from "node:os";
 import { delimiter } from "node:path";
 import { fileURLToPath } from "node:url";
 import { choices, correct, drawSession, drawTrack, judgeChoice, LEVELS, mainArtist, medium, STYLES, vocabulary } from "./game.js";
-import { lanAddress, localUrl, PORTS, REPOSITORY } from "./network.js";
+import { CONTACT, lanAddress, localUrl, PORTS, REPOSITORY } from "./network.js";
 import { esc } from "../public/common.js";
 import { chooseLanguage, digitsOnly, LANGUAGES, systemLanguage, translator } from "../public/i18n.js";
 
@@ -458,7 +458,7 @@ function languageOf(request) {
 }
 
 const count = (sort) => catalogue.filter((t) => (t.kind ? medium(t) : "song") === sort).length;
-const FACTS = { version, author, file: HISTORY, url: `${REPOSITORY}/issues`, n: MAX_PLAYERS, total: catalogue.length, songs: count("song"), music: count("music"), images: count("image"), videos: count("video") };
+const FACTS = { version, author, file: HISTORY, url: `${REPOSITORY}/issues`, email: CONTACT, n: MAX_PLAYERS, total: catalogue.length, songs: count("song"), music: count("music"), images: count("image"), videos: count("video") };
 
 // The main screen shows CHANGELOG.md as it is written (in English), without the note above the newest version.
 const CHANGELOG = esc(await Bun.file(new URL("CHANGELOG.md", ROOT)).text())
@@ -473,7 +473,7 @@ const CHANGELOG = esc(await Bun.file(new URL("CHANGELOG.md", ROOT)).text())
 // Pages are written in the device's language: each key in {{…}} becomes its sentence, and the scripts receive all the others.
 async function page(name, lang) {
   const html = (await Bun.file(new URL(`public/${name}`, ROOT)).text())
-    .replace(/\{\{([\w.]+)\}\}/g, (_, key) => esc(say[lang](key, FACTS)).replace(FACTS.url, (url) => `<a href="${url}" target="_blank" rel="noopener">${url}</a>`))
+    .replace(/\{\{([\w.]+)\}\}/g, (_, key) => esc(say[lang](key, FACTS)).replace(FACTS.url, (url) => `<a href="${url}" target="_blank" rel="noopener">${url}</a>`).replace(FACTS.email, (email) => `<a href="mailto:${email}">${email}</a>`))
     .replace("%LANG%", lang).replace("%DIR%", lang === "ar" ? "rtl" : "ltr")
     .replace("%LANGUAGES%", Object.entries(LANGUAGES).map(([code, own]) => `<option value="${code}" lang="${code}"${code === lang ? " selected" : ""}>${own}</option>`).join(""))
     .replace("%TEXTS%", () => JSON.stringify(texts[lang]).replaceAll("<", "\\u003c"))

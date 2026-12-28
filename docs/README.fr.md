@@ -218,6 +218,7 @@ Aucune dépendance, rien à compiler. `bun test` joue de vraies parties en une m
 - **Une année fausse, un titre dans le mauvais style, une bonne réponse refusée ?** [Ouvre un ticket](https://github.com/louislgtpro/tubes-et-bobines/issues).
 - **Une traduction maladroite ?** Modifie le fichier dans `lang/`, ou le README de ta langue dans `docs/`. Les traductions n'ont pas encore été relues par des locuteurs natifs, les corrections sont donc les bienvenues.
 - **Une nouvelle langue ?** Copie `lang/en.json`, traduis-le, ajoute la langue à `public/i18n.js`, traduis ce README dans `docs/`, puis lance `bun test tests/lang.test.js`.
+- **Un autre retour ?** Écris à llegoutpro@gmail.com.
 
 Les changements de chaque version sont listés dans [CHANGELOG.md](../CHANGELOG.md).
 

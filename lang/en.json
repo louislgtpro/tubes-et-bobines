@@ -286,7 +286,7 @@
   "legal.dataText": "Names, answers and scores stay on the computer that runs the game. There is no account, no advertising and no tracking. Your browser only stores what the game needs to work: language, team code, Wi-Fi and access settings. To erase the past games, delete this file: {file}",
   "legal.network": "During a game, the computer and the main screen contact Deezer, Apple and TMDB. When the game starts, it asks GitHub whether a new version exists. These services therefore see your IP address. If 4G / 5G access is on, traffic from the players who use it passes through Cloudflare.",
   "legal.contact": "Contact",
-  "legal.contactText": "If you hold rights and object to something, or have a question about these notices, open an issue here: {url}",
+  "legal.contactText": "Send your feedback to {email}. If you hold rights and object to something, or have a question about these notices, open an issue here: {url}",
   "legal.prevails": "If a translation differs from the English version, the English version prevails.",
   "cli.tagline": "The music, film and TV quiz for your living room",
   "cli.running": "The game is already running. Reopening the main screen.",

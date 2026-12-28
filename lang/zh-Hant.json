@@ -259,7 +259,7 @@
   "legal.dataText": "名字、答案與分數只儲存在執行遊戲的電腦上。遊戲不設帳號，沒有廣告，也不進行任何追蹤。您的瀏覽器只儲存遊戲運作所需的內容：語言、隊伍代碼、Wi-Fi 與連線設定。如要清除遊戲紀錄，請刪除此檔案：{file}",
   "legal.network": "遊戲進行時，電腦與主控螢幕會連線至 Deezer、Apple 與 TMDB。遊戲啟動時會向 GitHub 查詢是否有新版本。因此，這些服務會得知您的 IP 位址。若已開啟 4G / 5G 連線，以該方式加入的玩家，其流量會經由 Cloudflare 傳輸。",
   "legal.contact": "聯絡方式",
-  "legal.contactText": "若您是權利人並對某些內容有異議，或對本聲明有疑問，請在此提出 issue：{url}",
+  "legal.contactText": "如有意見回饋，請寄至 {email}。若您是權利人並對某些內容有異議，或對本聲明有疑問，請在此提出 issue：{url}",
   "legal.prevails": "若譯文與英文版有出入，以英文版為準。",
   "cli.tagline": "客廳裡的音樂、電影與影集問答遊戲",
   "cli.running": "遊戲已在執行，正在重新開啟主控螢幕。",
