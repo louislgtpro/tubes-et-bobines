@@ -95,9 +95,9 @@ tubes
 ```
 
 1. Lo schermo principale si apre nel browser. Se può, lo metta sulla TV: l'audio esce da lì.
-2. Scelga squadre, generi e difficoltà, poi prema **Crea partita**.
+2. Scelga squadre, generi e difficoltà, poi prema **Creare partita**.
 3. Ogni squadra inquadra il proprio codice QR. Se il computer chiede se accettare le connessioni in entrata, risponda di sì: è ciò che fa entrare i telefoni.
-4. Prema **Inizia**, ascolti, risponda. Artista, titolo e anno valgono un punto ciascuno. Parità al primo posto? Faccia clic su **Spareggio** sul podio: rispondono solo i partecipanti o le squadre a pari merito, con un solo tentativo per manche, e vince chi invia per primo il titolo giusto.
+4. Prema **Iniziare**, ascolti, risponda. Artista, titolo e anno valgono un punto ciascuno. Parità al primo posto? Faccia clic su **Spareggio** sul podio: rispondono solo i partecipanti o le squadre a pari merito, con un solo tentativo per manche, e vince chi invia per primo il titolo giusto.
 
 Tenga aperta la finestra del terminale mentre gioca: se la chiude, il gioco si ferma.
 
@@ -171,9 +171,9 @@ La porta abituale è occupata o riservata. Tutto funziona allo stesso modo e i c
 <details>
 <summary><b>Una clip non si carica</b></summary>
 
-Faccia clic su **Riprova**. Le clip arrivano da Internet durante la partita, quindi controlli la connessione. **Salta questa manche** permette di andare avanti.
+Faccia clic su **Riprovare**. Le clip arrivano da Internet durante la partita, quindi controlli la connessione. **Saltare questa manche** permette di andare avanti.
 
-Se è Deezer a non funzionare, **Gioca senza Deezer** sostituisce le canzoni e le musiche da film con immagini di film e clip video, a condizione che **Film e TV** faccia parte della partita. Veda anche [la nota su Deezer](#legal).
+Se è Deezer a non funzionare, **Giocare senza Deezer** sostituisce le canzoni e le musiche da film con immagini di film e clip video, a condizione che **Film e TV** faccia parte della partita. Veda anche [la nota su Deezer](#legal).
 </details>
 
 <details>

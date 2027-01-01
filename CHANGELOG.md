@@ -2,6 +2,10 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.6.2 (2027-01-01)
+
+- **Italian buttons**: they now read *Giocare*, *Inviare*, *Iniziare* and so on, instead of the familiar *Gioca*, *Invia*, *Inizia*.
+
 ## 2.6.1 (2027-01-01)
 
 - **Polite address in every language**: the game and the READMEs now speak to you politely, with *vous* in French, *Sie* in German, *usted* in Spanish, *Lei* in Italian, *Anda* in Indonesian and *您* in Chinese. Russian, Hindi, Brazilian Portuguese (*você*) and Arabic already did. Short button labels keep the usual form of each language.
