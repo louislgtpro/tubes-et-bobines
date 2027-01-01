@@ -133,7 +133,7 @@
   "game.withoutDeezer": "Play without Deezer",
   "game.drop": "Skip this round",
   "game.tiebreak": "Tie-break",
-  "game.tiebreakRule": "First to send the right title wins. One try per clip.",
+  "game.tiebreakRule": "First to send the right title wins. One try per round.",
   "game.submitted": "Answer submitted",
   "game.thinking": "Thinking…",
   "game.correct": "{field}: click to correct",

@@ -97,7 +97,7 @@ tubes
 1. Lo schermo principale si apre nel tuo browser. Se puoi, mettilo sulla TV: l'audio esce da lì.
 2. Scegli squadre, generi e difficoltà, poi **Crea partita**.
 3. Ogni squadra inquadra il proprio codice QR. Se il computer chiede se accettare le connessioni in entrata, rispondi di sì: è ciò che fa entrare i telefoni.
-4. **Inizia**, ascolta, rispondi. Artista, titolo e anno valgono un punto ciascuno. Parità al primo posto? Premi **Spareggio** sul podio: rispondono solo i giocatori o le squadre a pari merito, con un solo tentativo per manche, e vince chi invia per primo il titolo giusto.
+4. **Inizia**, ascolta, rispondi. Artista, titolo e anno valgono un punto ciascuno. Parità al primo posto? Fai clic su **Spareggio** sul podio: rispondono solo i partecipanti o le squadre a pari merito, con un solo tentativo per manche, e vince chi invia per primo il titolo giusto.
 
 Tieni aperta la finestra del terminale mentre giochi: se la chiudi, il gioco si ferma.
 

@@ -375,6 +375,8 @@ test("tie-break between teams, a team of one included: the tied only, the first 
   expect(host.last.teams.map((t) => t.duel)).toEqual([true, true, true, true]);
   // Four options, one try each: exactly one of the four is the right title, and it ends the clip as soon as it is sent.
   const options = await duelClip(host, phones[0]);
+  await phones[3].send("submit", {}); // an empty tap does not use up the try
+  expect(host.last.teams[3].submitted).toBe(false);
   let sent = 0;
   for (; sent < 4 && host.last.phase !== "revealed"; sent++) await phones[sent].send("submit", { title: options[sent] });
   const winner = sent - 1;
@@ -637,6 +639,20 @@ globalThis.fetch = Object.assign((input, init) => {
       expect((await host.until((m) => m.clip === "ok" || m.clip === "error", 45_000)).count).toBe(9);
       break;
     }
+
+    // A clip of a songs-only tie-break that fails: the tie stays, and can be played once Deezer is back.
+    await host.send("reset");
+    await Bun.write(mode, "tmdb"); // Deezer answers
+    await host.send("create", { teams: [{ name: "A", players: 1 }, { name: "B", players: 1 }], styles: ["pop"], count: 10, level: "easy", from: 1980, to: 2010, clip: 10, answer: 10 });
+    await oneRound(host);
+    await Bun.write(mode, "gone");
+    await host.send("tiebreak");
+    expect(await settled()).toMatchObject({ clip: "error", duel: 1 });
+    await host.send("drop");
+    expect(host.last.phase).toBe("finished");
+    await Bun.write(mode, "tmdb");
+    await host.send("tiebreak");
+    expect(await settled()).toMatchObject({ phase: "ready", clip: "ok", duel: 1 });
     host.ws.close();
   } finally {
     cut.kill();

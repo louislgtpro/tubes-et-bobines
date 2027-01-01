@@ -97,7 +97,7 @@ tubes
 1. A tela principal abre no seu navegador. Se puder, coloque-a na TV: é de lá que sai o som.
 2. Escolha as equipes, os gêneros e a dificuldade e clique em **Criar partida**.
 3. Cada equipe escaneia o seu QR Code. Se o computador perguntar se deve aceitar conexões de entrada, responda que sim: é isso que permite a entrada dos celulares.
-4. **Começar**, ouvir, responder. Artista, título e ano valem um ponto cada um. Empate no primeiro lugar? Clique em **Desempate** no pódio: só os jogadores ou equipes empatados respondem, com uma tentativa por rodada, e ganha quem enviar primeiro o título certo.
+4. **Começar**, ouvir, responder. Artista, título e ano valem um ponto cada um. Empate no primeiro lugar? Clique em **Desempate** no pódio: só os participantes ou equipes empatados respondem, com uma tentativa por rodada, e ganha quem enviar primeiro o título certo.
 
 Deixe a janela do terminal aberta enquanto joga: se você a fechar, o jogo para.
 

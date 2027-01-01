@@ -338,7 +338,11 @@ const hostActions = {
     if (game?.phase !== "ready" || current().clip !== "error") return;
     const { duel, failed: why } = current();
     if (duel) {
-      if (why !== "other") game.pool = game.pool.filter((t) => !fromDeezer(t));
+      if (why !== "other") {
+        const others = game.pool.filter((t) => !fromDeezer(t));
+        if (!others.length) return end(); // songs only: the tie stays, to be played once Deezer answers
+        game.pool = others;
+      }
       return addDuel(duel.teams); // another clip; the one that failed stays out of the draw
     }
     const [failed, ...rest] = game.rounds.splice(game.index);
@@ -448,7 +452,7 @@ const teamActions = {
     const duel = current()?.duel;
     if (duel && team.submitted) return; // one try per clip
     teamActions.draft(team, message);
-    if (!running()) return;
+    if (!running() || (duel && !team.answer.title.trim())) return; // in a tie-break, an empty tap does not use up the try
     team.submitted = true;
     if (!duel) return;
     duel.order.push(game.teams.indexOf(team));
@@ -480,7 +484,7 @@ function view(ws) {
     times: game.times,
     round: game.index + 1,
     count: game.rounds.filter((r) => !r.duel).length,
-    ...(duel && { duel: game.rounds.filter((r) => r.duel).length, ...(revealed && { winner: duelWinner(duel) }) }),
+    ...(duel && { duel: game.rounds.filter((r) => r.duel && (r.clip !== "error" || r === round)).length, ...(revealed && { winner: duelWinner(duel) }) }),
     level: game.level,
     kind: round?.track.kind, // "film" or "series": changes the field names, without giving anything away
     image: Boolean(round?.track.image),

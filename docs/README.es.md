@@ -97,7 +97,7 @@ tubes
 1. La pantalla principal se abre en tu navegador. Si puedes, ponla en la tele: el sonido sale de ahí.
 2. Elige los equipos, los géneros y la dificultad, y pulsa **Crear partida**.
 3. Cada equipo escanea su código QR. Si tu ordenador pregunta si debe aceptar conexiones entrantes, di que sí: es lo que permite que entren los teléfonos.
-4. Pulsa **Empezar**, escucha y responde. El artista, el título y el año valen un punto cada uno. ¿Empate en el primer puesto? Pulsa **Desempate** en el podio: solo responden los jugadores o equipos empatados, con un intento por ronda, y gana quien envíe primero el título correcto.
+4. Pulsa **Empezar**, escucha y responde. El artista, el título y el año valen un punto cada uno. ¿Empate en el primer puesto? Pulsa **Desempate** en el podio: solo responden los participantes o equipos empatados, con un intento por ronda, y gana quien envíe primero el título correcto.
 
 Deja abierta la ventana del terminal durante la partida: si la cierras, el juego se detiene.
 

@@ -97,7 +97,7 @@ tubes
 1. L'écran maître s'ouvre dans ton navigateur. Mets-le sur la télé si tu peux : c'est de là que vient le son.
 2. Choisis les équipes, les styles et la difficulté, puis **Créer la partie**.
 3. Chaque équipe scanne son QR code. Si ton ordinateur demande s'il faut accepter les connexions entrantes, réponds oui : c'est ce qui laisse entrer les téléphones.
-4. **Commencer**, écouter, répondre. L'artiste, le titre et l'année valent un point chacun. Égalité pour la première place ? Appuie sur **Départage** au podium : seuls les joueurs ou équipes à égalité répondent, avec un seul essai par manche, et le premier bon titre envoyé gagne.
+4. **Commencer**, écouter, répondre. L'artiste, le titre et l'année valent un point chacun. Égalité pour la première place ? Sur le podium, clique sur **Départage** : seuls les joueurs ou équipes à égalité répondent, avec un seul essai par manche, et le premier bon titre envoyé gagne.
 
 Garde la fenêtre du terminal ouverte pendant la partie : la fermer arrête le jeu.
 
