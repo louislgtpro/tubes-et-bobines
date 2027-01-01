@@ -164,7 +164,7 @@ export const note = ({ with: names, song }) => (names?.length ? t("track.with", 
 
 export const ranking = (teams) =>
   teams
-    .map((t, i) => ({ ...t, i, rank: 1 + teams.filter((o) => o.score > t.score).length }))
+    .map((t, i) => ({ ...t, i, rank: 1 + teams.filter((o) => o.score > t.score || (o.score === t.score && o.won && !t.won)).length })) // `won`: came first in a tie-break
     .sort((a, b) => a.rank - b.rank || a.i - b.i);
 
 export const points = (n) => t("points", { n });

@@ -119,6 +119,7 @@ main:has([data-on="answer"]:not([hidden])) { padding-bottom: 1.5rem; }
 #answer .last { display: grid; grid-template-columns: 1fr 1.25fr; gap: .9rem; align-items: end; }
 #answer .last label { white-space: nowrap; } /* a long year label widens its column instead of pushing the button down */
 #answer .last .key { margin-bottom: 0; }
+#answer.duel :is(label[for="artist"], #artist, .last > div, fieldset.artist, fieldset.year) { display: none; } #answer.duel .last { grid-template-columns: 1fr; margin-top: .9rem; }
 #answer input:disabled { background: #ffffff90; opacity: 1; -webkit-text-fill-color: var(--ink); }
 .gain { font-size: 4.6rem; line-height: 1; text-align: center; padding: .9rem 0; }
 .gain .px { animation: pop .5s var(--bounce) both; }

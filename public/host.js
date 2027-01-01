@@ -293,9 +293,9 @@ function drawGame(before) {
   tick(state, fresh);
   $("#bar b").textContent = t(`phase.${sort(state)}`);
   if (phase !== "playing" && phase !== "answering") put($("#digits"), pixels(phase === "ready" ? state.times[0] : "00"));
-  $("#lcd-label").textContent = t("game.round", { n: count });
-  put($("#lcd-round"), pixels(String(round).padStart(2, "0")));
-  $("#tape-label").textContent = phase === "revealed" ? "" : trouble || t({ ready: "game.ready", playing: state.image ? "game.lookPhones" : state.video ? "game.videoElsewhere" : "game.listen", answering: "game.answering", locked: "game.locked" }[phase]);
+  $("#lcd-label").textContent = state.duel ? t("game.tiebreak") : t("game.round", { n: count });
+  put($("#lcd-round"), pixels(String(state.duel || round).padStart(2, "0")));
+  $("#tape-label").textContent = phase === "revealed" ? "" : trouble || t({ ready: state.duel ? "game.tiebreakRule" : "game.ready", playing: state.image ? "game.lookPhones" : state.video ? "game.videoElsewhere" : "game.listen", answering: "game.answering", locked: "game.locked" }[phase]);
 
   if (phase === "ready" && clip === "ok" && !state.image && state.sound && loaded !== round) {
     loaded = round;
@@ -313,11 +313,12 @@ function drawGame(before) {
   }
 
   const running = phase === "playing" || phase === "answering";
-  const answered = state.teams.filter((team) => team.submitted).length;
+  const playing = state.teams.filter((team) => !state.duel || team.duel);
+  const answered = playing.filter((team) => team.submitted).length;
   const [label, off] =
     phase === "ready" ? { ok: [t({ image: "game.showImage", video: "game.playVideo", clip: "game.playClip" }[sort(state)]), false], error: [t("game.retry"), false] }[clip] ?? [t("game.loading"), true]
-    : phase === "revealed" ? [t(round === count ? "game.podium" : "game.next"), false]
-    : running && !state.done ? [t("game.answered", { n: answered, total: state.teams.filter((team) => team.online || team.submitted).length }), true]
+    : phase === "revealed" ? [t((state.duel ? state.winner !== undefined : round === count) ? "game.podium" : "game.next"), false]
+    : running && !state.done ? [t("game.answered", { n: answered, total: playing.filter((team) => team.online || team.submitted).length }), true]
     : [t("game.reveal"), false];
   put($("#main"), `<span>${esc(label)}</span>`);
   $("#main").disabled = off;
@@ -336,8 +337,9 @@ function drawGame(before) {
     put($("#answer"), `${track.cover ? `<img src="${esc(track.cover)}" alt=""${state.image ? ' class="still"' : ""}>` : ""}<div><h2 dir="auto">${esc(track.title)}</h2><p dir="auto">${esc(track.artist)}</p>${note(track) && `<p class="note">${esc(note(track))}</p>`}${pixels(track.year)}<small>${esc(t(`genre.${track.style}`))}</small></div>`);
 
   put($("#scores"), state.teams.map((team, i) => {
-    const status = !team.online && !team.submitted ? t("offline.player") : team.submitted ? t("game.submitted") : running ? t("game.thinking") : "";
-    const marks = team.marks && Object.entries(fieldNames(state)).map(([f, field]) => `<button type="button" data-team="${i}" data-mark="${f}" aria-pressed="${team.marks[f]}" title="${esc(t("game.correct", { field }))}"><b><bdi dir="ltr">${team.marks[f] ? "+1" : "0"}</bdi></b><bdi>${esc(team.answer[f]?.trim() || t("game.noAnswer"))}</bdi></button>`).join("");
+    if (state.duel && !team.duel) return ""; // a tie-break only shows the tied
+    const status = state.winner === i ? t("final.winner", { name: team.name }) : !team.online && !team.submitted ? t("offline.player") : team.submitted ? t("game.submitted") : running ? t("game.thinking") : "";
+    const marks = team.marks && Object.entries(fieldNames(state)).filter(([f]) => f in team.marks).map(([f, field]) => `<button type="button" data-team="${i}" data-mark="${f}" aria-pressed="${team.marks[f]}" title="${esc(t("game.correct", { field }))}"><b><bdi dir="ltr">${state.duel ? (team.marks[f] ? "✓" : "✗") : team.marks[f] ? "+1" : "0"}</bdi></b><bdi>${esc(team.answer[f]?.trim() || t("game.noAnswer"))}</bdi></button>`).join("");
     return `<li style="--team:${TEAM_COLORS[i]}" class="${team.submitted ? "done" : ""}"><div><strong dir="auto">${esc(team.name)}</strong><small>${esc(status)}</small></div>${pixels(team.score)}${marks ? `<div class="marks">${marks}</div>` : ""}</li>`;
   }).join(""));
 }
@@ -347,6 +349,7 @@ function drawFinal(before) {
   const first = teams.filter((team) => team.rank === 1);
   const top = Math.max(1, first[0].score);
   $("#winner").textContent = first.length > 1 ? t("final.tie") : t("final.winner", { name: first[0].name });
+  $("#tiebreak").hidden = first.length < 2;
   put($("#podium"), teams.map(({ i, name, rank, score }) => `<li style="--team:${TEAM_COLORS[i]};--h:${0.25 + (0.75 * Math.max(0, score)) / top}"><p><strong dir="auto">${esc(name)}</strong><small>${esc(points(score))}</small></p><div>${pixels(rank)}</div></li>`).join(""));
   if (before !== "finished") fireworks($("#sky"), { bursts: 22, sparks: 30, size: 9 });
 }
@@ -364,15 +367,15 @@ const genre = (id) => t(`genre.${id}`, { or: id });
 function pastGame(g) {
   const teams = ranking(g.teams);
   const winners = teams.filter((team) => team.rank === 1);
-  const n = g.rounds.length;
+  const n = g.rounds.filter((r) => !r.duel).length;
   const facts = [t("history.level", { level: t(`level.${g.level}`, { or: g.level }) }), t(g.multiple ? "setup.choice" : "setup.typed"), g.finished && n === g.count ? t("history.rounds", { n }) : t("history.roundsOf", { n, total: g.count }), g.period.join(" – ")];
-  const marks = (r) => teams.map(({ i, name }) => {
+  const marks = (r) => teams.filter(({ i }) => !r.duel || r.duel.includes(i)).map(({ i, name }) => {
     const { answer = {}, marks = {} } = r.results[i] ?? {};
     const won = Object.values(marks).filter(Boolean).length;
     const given = ["artist", "title", "year"].map((f) => answer[f]?.trim()).filter(Boolean).map((text) => `<bdi>${esc(text)}</bdi>`).join(" · ");
-    return `<li style="--team:${TEAM_COLORS[i]}"><span class="chip"></span><b dir="auto">${esc(name)}</b><span>${given || esc(t("game.noAnswer"))}</span><em><bdi dir="ltr">${won ? `+${won}` : "0"}</bdi></em></li>`;
+    return `<li style="--team:${TEAM_COLORS[i]}"><span class="chip"></span><b dir="auto">${esc(name)}</b><span>${given || esc(t("game.noAnswer"))}</span><em><bdi dir="ltr">${r.duel ? (won ? "✓" : "✗") : won ? `+${won}` : "0"}</bdi></em></li>`;
   }).join("");
-  const about = (r) => [r.kind ? t(r.kind === "series" ? "field.series" : "field.film") : genre(r.style), ["image", "video"].includes(r.sort) && t(`phase.${r.sort}`), r.song && t("track.music", { song: r.song })].filter(Boolean).join(" · ");
+  const about = (r) => [r.duel && t("game.tiebreak"), r.kind ? t(r.kind === "series" ? "field.series" : "field.film") : genre(r.style), ["image", "video"].includes(r.sort) && t(`phase.${r.sort}`), r.song && t("track.music", { song: r.song })].filter(Boolean).join(" · ");
   return `<details class="panel"><summary><strong>${esc(day(g.id))}</strong><span>${esc(winners.length > 1 ? t("history.tie") : t("history.winner", { name: winners[0].name }))}</span><small>${esc(facts.join(" · "))}</small></summary>
     <ol class="standing">${teams.map(({ i, name, rank, score }) => `<li style="--team:${TEAM_COLORS[i]}"><span class="chip"></span>${rank}. <b dir="auto">${esc(name)}</b> ${esc(points(score))}</li>`).join("")}</ol>
     <p>${esc(g.styles.map(genre).join(" · "))}</p>

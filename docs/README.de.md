@@ -97,7 +97,7 @@ tubes
 1. Der Hauptbildschirm öffnet sich im Browser. Zeig ihn möglichst auf dem Fernseher: Von dort kommt der Ton.
 2. Wähle Teams, Genres und Schwierigkeit und klicke dann auf **Spiel erstellen**.
 3. Jedes Team scannt seinen QR-Code. Falls der Computer fragt, ob eingehende Verbindungen angenommen werden sollen, sag Ja: Nur so kommen die Handys ins Spiel.
-4. **Start**, zuhören, antworten. Interpret, Titel und Jahr bringen je einen Punkt.
+4. **Start**, zuhören, antworten. Interpret, Titel und Jahr bringen je einen Punkt. Gleichstand an der Spitze? Klicke bei der Siegerehrung auf **Stechen**: Nur die gleichauf liegenden Spieler oder Teams antworten, mit einem Versuch pro Runde, und wer zuerst den richtigen Titel sendet, gewinnt.
 
 Lass das Terminalfenster beim Spielen offen: Wenn du es schließt, endet das Spiel.
 

@@ -97,7 +97,7 @@ tubes
 1. Layar utama terbuka di browser. Kalau bisa, tampilkan di TV: suaranya keluar dari sana.
 2. Pilih tim, genre, dan tingkat kesulitan, lalu klik **Buat game**.
 3. Setiap tim memindai kode QR-nya. Jika komputer bertanya apakah akan menerima koneksi masuk, jawab ya: itulah yang membuat ponsel bisa masuk.
-4. **Mulai**, dengarkan, jawab. Artis, judul, dan tahun masing-masing bernilai satu poin.
+4. **Mulai**, dengarkan, jawab. Artis, judul, dan tahun masing-masing bernilai satu poin. Seri di posisi pertama? Klik **Babak penentuan** di podium: hanya pemain atau tim yang seri yang menjawab, satu kesempatan per ronde, dan yang paling cepat mengirim judul yang benar menang.
 
 Biarkan jendela terminal terbuka selama bermain: jika ditutup, game akan berhenti.
 

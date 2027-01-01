@@ -3,9 +3,9 @@ import { existsSync, readFileSync, renameSync, rmSync, writeFileSync } from "nod
 import { hostname, networkInterfaces, tmpdir } from "node:os";
 import { delimiter } from "node:path";
 import { fileURLToPath } from "node:url";
-import { choices, correct, drawSession, drawTrack, judgeChoice, LEVELS, mainArtist, medium, STYLES, vocabulary } from "./game.js";
+import { choices, correct, drawSession, drawTrack, judge, judgeChoice, LEVELS, mainArtist, medium, STYLES, vocabulary } from "./game.js";
 import { CONTACT, lanAddress, localUrl, PORTS, REPOSITORY } from "./network.js";
-import { esc } from "../public/common.js";
+import { esc, ranking } from "../public/common.js";
 import { chooseLanguage, digitsOnly, LANGUAGES, systemLanguage, translator } from "../public/i18n.js";
 
 const FIRST_YEAR = 1960;
@@ -66,9 +66,9 @@ const played = new Set(history.flatMap((g) => g.rounds.map((r) => r.id))); // av
 function remember() {
   const { id, teams, rounds, level, styles, multiple, solo, period, phase } = game;
   const entry = {
-    id, version, level, styles, multiple, solo, period, count: rounds.length, finished: phase === "finished",
-    teams: teams.map(({ name, players, score }) => ({ name, players, score })),
-    rounds: rounds.filter((r) => r.results).map(({ track: t, results }) => ({ id: t.id, sort: medium(t), kind: t.kind, artist: t.artist, title: t.title, year: t.year, song: t.song, style: t.style, results })),
+    id, version, level, styles, multiple, solo, period, count: rounds.filter((r) => !r.duel).length, finished: phase === "finished" || Boolean(current()?.duel),
+    teams: teams.map(({ name, players, score, won }) => ({ name, players, score, won })),
+    rounds: rounds.filter((r) => r.results).map(({ track: t, results, duel }) => ({ id: t.id, sort: medium(t), kind: t.kind, artist: t.artist, title: t.title, year: t.year, song: t.song, style: t.style, results, duel: duel?.teams })),
   };
   if (!entry.rounds.length) return;
   const at = history.findIndex((g) => g.id === id);
@@ -231,6 +231,7 @@ function enter(ws, message) {
   let player = game.teams.find((t) => t.name.toLowerCase() === name.toLowerCase());
   if (player && onlineCodes().has(player.code)) return ["error.taken"];
   if (!player) {
+    if (current()?.duel) return ["error.wait"]; // nobody new during a tie-break
     // When full, a newcomer takes the seat of someone who left without scoring. Same number: results are stored by seat.
     const online = onlineCodes();
     const seat = game.teams.length < MAX_PLAYERS ? game.teams.length : game.teams.findIndex((t) => !t.score && !online.has(t.code));
@@ -255,19 +256,52 @@ function setPhase(phase, delay, then) {
 }
 
 const current = () => game.rounds[game.index];
-const mark = ({ answer }) => (game.multiple ? { answer, marks: judgeChoice(current().track, answer) } : correct(current().track, answer, known));
+// A tie-break only asks for the title.
+function mark({ answer }) {
+  const { track, duel } = current();
+  if (!game.multiple && !duel) return correct(track, answer, known);
+  const marks = (game.multiple ? judgeChoice : judge)(track, answer, known);
+  return { answer, marks: duel ? { title: marks.title } : marks };
+}
 const running = () => ["playing", "answering"].includes(game?.phase);
 // A phone that is off or gone does not hold up the others.
-const present = () => game.teams.filter((t) => onlineCodes().has(t.code));
+const inRound = (team) => !current()?.duel || current().duel.teams.includes(game.teams.indexOf(team)); // a tie-break is for the tied only
+const present = () => game.teams.filter((t) => inRound(t) && onlineCodes().has(t.code));
 const everyoneDone = () => present().length > 0 && present().every((t) => t.submitted);
 
 function end() {
+  if (game.phase === "revealed" && current().duel) {
+    const winner = game.teams[duelWinner(current().duel)];
+    if (winner) winner.won = true; // same score as the others, but first
+  }
   setPhase("finished");
   remember();
 }
 
-// Time is up: what is written counts as submitted.
+function startRound() {
+  for (const team of game.teams) Object.assign(team, { answer: {}, submitted: false, marks: null });
+  setPhase("ready");
+  prepare(game, game.index).then(() => prepare(game, game.index + 1));
+}
+
+// Tie-break: one more clip for those tied for first place, won by whoever sends the right title first.
+// The order of sending decides; the host's corrections count, even for someone who sent nothing.
+const duelWinner = ({ teams, order }) => [...order, ...teams].find((i) => game.teams[i].marks?.title);
+
+// Once the tracks of the game are used up, they come back.
+function addDuel(teams) {
+  const used = new Set(game.rounds.map((r) => r.track.id));
+  const fresh = game.pool.filter((t) => !used.has(t.id));
+  const [track] = drawSession(fresh.length ? fresh : game.pool, { styles: game.styles, count: 1, level: game.level, played });
+  if (!track) return end();
+  game.rounds.push({ track, clip: "idle", duel: { teams, order: [] } });
+  game.index = game.rounds.length - 1;
+  startRound();
+}
+
+// Time is up: what is written counts as submitted. Not in a tie-break, where only what was sent counts.
 function validateAll() {
+  if (current().duel) return;
   for (const team of game.teams) team.submitted ||= FIELDS.some((f) => team.answer[f]?.trim());
 }
 function lock() {
@@ -284,11 +318,16 @@ const hostActions = {
   create: (message, ws) => createGame(message, ws),
   next() {
     if (!["lobby", "revealed"].includes(game?.phase) || !game.teams.length) return;
-    if (game.index + 1 >= game.rounds.length) return end();
+    const duel = current()?.duel;
+    if (duel && duelWinner(duel) === undefined) return addDuel(duel.teams); // nobody found it: another clip
+    if (duel || game.index + 1 >= game.rounds.length) return end();
     game.index++;
-    for (const team of game.teams) Object.assign(team, { answer: {}, submitted: false, marks: null });
-    setPhase("ready");
-    prepare(game, game.index).then(() => prepare(game, game.index + 1));
+    startRound();
+  },
+  tiebreak() {
+    if (game?.phase !== "finished") return;
+    const tied = ranking(game.teams).filter((t) => t.rank === 1).map((t) => t.i);
+    if (tied.length > 1) return addDuel(tied);
   },
   retry() {
     if (game?.phase === "ready") prepare(game, game.index);
@@ -297,6 +336,11 @@ const hostActions = {
   // become images and videos when the game includes films and series, and disappear otherwise.
   drop() {
     if (game?.phase !== "ready" || current().clip !== "error") return;
+    const { duel, failed: why } = current();
+    if (duel) {
+      if (why !== "other") game.pool = game.pool.filter((t) => !fromDeezer(t));
+      return addDuel(duel.teams); // another clip; the one that failed stays out of the draw
+    }
     const [failed, ...rest] = game.rounds.splice(game.index);
     if (failed.failed === "other") game.rounds.push(...rest);
     else {
@@ -337,11 +381,14 @@ const hostActions = {
   reveal() {
     if (game?.phase !== "locked" && !(running() && everyoneDone())) return;
     validateAll();
+    const { duel } = current();
     for (const team of game.teams) {
+      if (!inRound(team)) continue;
+      if (duel && !team.submitted) team.answer = {}; // a draft that was never sent does not count
       Object.assign(team, mark(team));
-      team.score += FIELDS.filter((f) => team.marks[f]).length;
+      if (!duel) team.score += FIELDS.filter((f) => team.marks[f]).length;
     }
-    current().results = game.teams.map(({ answer, marks }) => ({ answer, marks })); // the same objects: a correction by the host carries over to them
+    current().results = game.teams.map(({ answer, marks }) => ({ answer, marks: marks ?? {} })); // the same objects: a correction by the host carries over to them
     remember();
     setPhase("revealed");
   },
@@ -361,9 +408,9 @@ const hostActions = {
   // Refereeing: the host fixes a point wrongly given or refused.
   toggle({ team: i, field }) {
     const team = game?.teams[i];
-    if (game?.phase !== "revealed" || !team || !FIELDS.includes(field)) return;
+    if (game?.phase !== "revealed" || !Object.hasOwn(team?.marks ?? {}, field)) return;
     team.marks[field] = !team.marks[field];
-    team.score += team.marks[field] ? 1 : -1;
+    if (!current().duel) team.score += team.marks[field] ? 1 : -1;
     remember();
   },
   finish() {
@@ -398,11 +445,19 @@ const teamActions = {
     if (game.multiple) for (const f of FIELDS) if (!current().choices[f].includes(team.answer[f])) team.answer[f] = ""; // only one of the four options
   },
   submit(team, message) {
+    const duel = current()?.duel;
+    if (duel && team.submitted) return; // one try per clip
     teamActions.draft(team, message);
-    if (running()) team.submitted = true;
+    if (!running()) return;
+    team.submitted = true;
+    if (!duel) return;
+    duel.order.push(game.teams.indexOf(team));
+    if (!mark(team).marks.title) return;
+    lock(); // the right title: the clip is over for everyone
+    hostActions.reveal();
   },
   edit(team) {
-    if (running()) team.submitted = false;
+    if (running() && !current().duel) team.submitted = false;
   },
 };
 
@@ -417,13 +472,15 @@ function view(ws) {
   const revealed = game.phase === "revealed";
   const online = onlineCodes();
   const round = current();
+  const duel = round?.duel;
   return {
     type: "state",
     phase: game.phase,
     solo: game.solo,
     times: game.times,
     round: game.index + 1,
-    count: game.rounds.length,
+    count: game.rounds.filter((r) => !r.duel).length,
+    ...(duel && { duel: game.rounds.filter((r) => r.duel).length, ...(revealed && { winner: duelWinner(duel) }) }),
     level: game.level,
     kind: round?.track.kind, // "film" or "series": changes the field names, without giving anything away
     image: Boolean(round?.track.image),
@@ -432,8 +489,9 @@ function view(ws) {
     ...(running() && game.multiple && { choices: round.choices, labels: labels(round, lang) }), // not before the clip starts
     elapsed: running() ? Date.now() - game.startedAt : 0,
     track: revealed ? { artist: round.track.artist, title: titleIn(round.track, lang), year: round.track.year, style: round.track.style, ...(medium(round.track) !== "music" ? { with: round.track.by.slice(0, 4) } : { song: round.track.song }), ...(host && { cover: round.track.image ? `/image?n=${game.index + 1}` : round.cover }) } : null,
-    teams: game.teams.map((t) => ({
-      name: t.name, players: t.players, score: t.score, submitted: t.submitted, online: online.has(t.code),
+    teams: game.teams.map((t, i) => ({
+      name: t.name, players: t.players, score: t.score, won: t.won, submitted: t.submitted, online: online.has(t.code),
+      ...(duel && { duel: duel.teams.includes(i) }),
       ...(host && { code: t.code }),
       ...(revealed && { marks: t.marks, answer: { ...t.answer, title: labels(round, lang)?.[t.answer.title] ?? t.answer.title } }),
     })),
@@ -534,7 +592,7 @@ function receive(ws, message) {
     return error ? ws.send(JSON.stringify({ type: "refused", error })) : broadcast();
   }
   const team = game?.teams.find((t) => t.code === ws.data.code);
-  if (!team || !Object.hasOwn(teamActions, message.type)) return;
+  if (!team || !inRound(team) || !Object.hasOwn(teamActions, message.type)) return;
   teamActions[message.type](team, message);
   if (message.type !== "draft") broadcast();
 }

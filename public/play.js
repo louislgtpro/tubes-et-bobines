@@ -1,4 +1,4 @@
-import { $, clearSky, clock, connect, esc, fieldNames, fireworks, note, pixels, points, put, ranking, sort, t, TEAM_COLORS } from "/common.js";
+import { $, clearSky, clock, connect, esc, fieldNames, fireworks, list, note, pixels, points, put, ranking, sort, t, TEAM_COLORS } from "/common.js";
 import { digitsOnly } from "/i18n.js";
 
 const fields = ["artist", "title", "year"].map((id) => $(`#${id}`));
@@ -88,18 +88,24 @@ function receive(message) {
   $("#head").hidden = false;
   $("#head").style.setProperty("--team", TEAM_COLORS[state.me]);
   $("#team").textContent = team.name;
-  $("#round").textContent = state.round && phase !== "finished" ? `${state.round}/${state.count}` : "";
+  const duel = Boolean(state.duel); // tie-break
+  $("#round").textContent = !state.round || phase === "finished" ? "" : duel ? t("game.tiebreak") : `${state.round}/${state.count}`;
   $("#score").textContent = points(team.score);
   tick(state, fresh);
   $("#bar b").textContent = t(`phase.${sort(state)}`);
 
-  if (phase === "lobby") {
+  if (duel && !team.duel && phase !== "finished") {
+    // Not tied for first place: nothing to answer, just watch.
+    $("#wait-title").textContent = t("game.tiebreak");
+    $("#wait-text").textContent = t("phone.tiebreakWatch", { names: list(state.teams.filter((other) => other.duel).map((other) => other.name)) });
+    show("wait", phase);
+  } else if (phase === "lobby") {
     $("#wait-title").textContent = state.solo ? t("phone.welcome", { name: team.name }) : t("phone.welcomeTeam");
     $("#wait-text").textContent = t(state.multiple ? "phone.factsChoice" : "phone.facts", { n: state.count, level: t(`level.${state.level}`) });
     show("wait", phase);
   } else if (phase === "ready") {
-    $("#wait-title").textContent = t({ image: "phone.image", video: "phone.video", clip: "phone.track" }[sort(state)], { n: state.round });
-    $("#wait-text").textContent = t({ image: "phone.imageText", video: "phone.videoText", clip: "phone.trackText" }[sort(state)]);
+    $("#wait-title").textContent = duel ? t("game.tiebreak") : t({ image: "phone.image", video: "phone.video", clip: "phone.track" }[sort(state)], { n: state.round });
+    $("#wait-text").textContent = t(duel ? "game.tiebreakRule" : { image: "phone.imageText", video: "phone.videoText", clip: "phone.trackText" }[sort(state)]);
     show("wait", phase);
   } else if (phase === "playing" || phase === "answering") {
     if (round !== state.round) {
@@ -113,6 +119,9 @@ function receive(message) {
     $("#still").hidden = !still;
     const names = fieldNames(state);
     for (const f of fields) $(`label[for="${f.id}"]`).textContent = names[f.name];
+    $("#answer").classList.toggle("duel", duel); // the title only
+    $("#title").enterKeyHint = duel ? "send" : "next";
+    $("#submit").hidden = duel && team.submitted; // one try: no editing
     for (const f of [...fields, ...document.querySelectorAll("#choices input")]) f.disabled = team.submitted;
     $("#submit").className = `key ${team.submitted ? "sun" : "teal"}`;
     put($("#submit"), `<span>${esc(t(team.submitted ? "phone.edit" : "phone.submit"))}</span>`);
@@ -121,23 +130,26 @@ function receive(message) {
   } else if (phase === "locked") {
     document.activeElement?.blur();
     $("#wait-title").textContent = t("phone.timeUp");
-    $("#wait-text").textContent = t(team.submitted ? "phone.lockedDone" : state.multiple ? "phone.lockedUnticked" : "phone.lockedEmpty");
+    $("#wait-text").textContent = t(team.submitted ? "phone.lockedDone" : duel ? "phone.notSent" : state.multiple ? "phone.lockedUnticked" : "phone.lockedEmpty");
     show("wait", phase);
   } else if (phase === "revealed") {
     const { track } = state;
-    const won = Object.values(team.marks).filter(Boolean).length;
+    const won = duel ? state.winner === state.me : Object.values(team.marks).filter(Boolean).length;
     const names = fieldNames(state);
     const line = (field) => {
       const good = team.marks[field];
       const given = team.answer[field]?.trim();
-      return `<li class="${good ? "good" : "bad"}"><small>${esc(names[field])}</small><b><bdi>${esc(track[field])}</bdi></b>${good ? "" : `<span>${esc(given ? t("phone.you", { answer: given }) : t("game.noAnswer"))}</span>`}<i dir="ltr" aria-label="${esc(t(good ? "phone.right" : "phone.wrong"))}">${good ? "+1" : "0"}</i></li>`;
+      return `<li class="${good ? "good" : "bad"}"><small>${esc(names[field])}</small><b><bdi>${esc(track[field])}</bdi></b>${good ? "" : `<span>${esc(given ? t("phone.you", { answer: given }) : t("game.noAnswer"))}</span>`}<i dir="ltr" aria-label="${esc(t(good ? "phone.right" : "phone.wrong"))}">${duel ? (good ? "✓" : "✗") : good ? "+1" : "0"}</i></li>`;
     };
-    put($("#result"), `<div class="gain">${pixels(`+${won}`)}</div><ul class="marks">${line("artist")}${line("title")}${line("year")}</ul>${note(track) && `<p class="note">${esc(note(track))}</p>`}${rows(state.teams, state.me)}`);
+    const gain = duel ? (won ? `<h2 class="gain">${esc(t("phone.victory"))}</h2>` : "") : `<div class="gain">${pixels(`+${won}`)}</div>`;
+    put($("#result"), `${gain}<ul class="marks">${Object.keys(team.marks).map(line).join("")}</ul>${note(track) && `<p class="note">${esc(note(track))}</p>`}${rows(state.teams, state.me)}`);
     show("result", phase);
     if (before !== "revealed" && !fresh && won) fireworks($("#sky"), { bursts: 1 + won, sparks: 14, size: 6 });
   } else if (phase === "finished") {
-    const { rank } = ranking(state.teams).find(({ i }) => i === state.me);
-    put($("#final"), `<div class="gain">${pixels(`${rank}/${state.teams.length}`)}</div><h2>${esc(t(rank === 1 ? "phone.victory" : "phone.over"))}</h2>${rows(state.teams, state.me)}`);
+    const places = ranking(state.teams);
+    const { rank } = places.find(({ i }) => i === state.me);
+    const tied = places.filter((place) => place.rank === 1).length > 1;
+    put($("#final"), `<div class="gain">${pixels(`${rank}/${state.teams.length}`)}</div><h2>${esc(t(rank > 1 ? "phone.over" : tied ? "final.tie" : "phone.victory"))}</h2>${rows(state.teams, state.me)}`);
     show("finished", phase);
     if (before !== "finished" && rank === 1) fireworks($("#sky"), { bursts: 5, sparks: 14, size: 6 });
   }
@@ -176,7 +188,7 @@ $("#answer").addEventListener("submit", (event) => {
   clearTimeout(pending);
   // The keyboard's “Next” key moves to the following field; it only submits from the year.
   const next = fields[fields.indexOf(document.activeElement) + 1];
-  if (!state.choices && next && document.activeElement !== $("#submit")) return next.focus();
+  if (!state.choices && !state.duel && next && document.activeElement !== $("#submit")) return next.focus();
   if (state.teams[state.me].submitted) return link.send("edit");
   document.activeElement?.blur();
   link.send("submit", values());

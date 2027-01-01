@@ -2,6 +2,12 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.6.0 (2027-01-01)
+
+- **Tie-break**: when a game ends with a tie for first place, the podium offers a **Tie-break** button next to **New game**. Only the tied players or teams answer, and the first to send the right title wins. Everyone gets one try per round, and another clip is played if nobody finds it. Scores do not change: the winner simply ranks first. You can also keep the tie.
+- During a tie-break, the other phones just watch and show who is playing. A title can still be corrected from the main screen after the reveal.
+- On phones, a shared first place now reads “It's a tie at the top!” instead of “You win!”.
+
 ## 2.5.5 (2026-12-28)
 
 - **Feedback by email**: the contact section of the legal notices and the READMEs now give an address to write to.

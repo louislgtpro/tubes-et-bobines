@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import { delimiter, join } from "node:path";
 import { LANGUAGES } from "../public/i18n.js";
 import { qrMatrix } from "../public/qr.js";
+import { ranking } from "../public/common.js";
 
 const ROOT = new URL("../", import.meta.url); // the game folder
 
@@ -333,6 +334,125 @@ test("individual players: joining by first name, removal, return, next game", as
   await host.send("create", { ...settings, solo: false, teams: [{ name: "A", players: 1 }] });
   expect(back.last).toEqual({ type: "unknown", solo: false });
 }, 30_000);
+
+const TIE = { multiple: true, styles: ["pop"], count: 10, level: "easy", from: 1980, to: 2010, clip: 10, answer: 10 };
+
+// The first round of a game, revealed at once; `toggle` then gives points by hand before the game is ended.
+async function oneRound(host, points = []) {
+  await host.send("next");
+  await host.until((m) => m.clip === "ok", 45_000);
+  await host.send("started");
+  await host.send("skip");
+  await host.until((m) => m.phase === "revealed", 1000);
+  for (const team of points) await host.send("toggle", { team, field: "year" });
+  await host.send("finish");
+}
+
+// Starts the clip of a tie-break and gives the four titles offered.
+async function duelClip(host, phone) {
+  await host.until((m) => m.phase === "ready" && m.clip === "ok", 45_000);
+  await host.send("started");
+  return (await phone.until((m) => m.phase === "playing")).choices.title;
+}
+
+test("tie-break between teams, a team of one included: the tied only, the first right title wins at once", async () => {
+  const host = client("host");
+  await host.until((m) => m.phase);
+  // Teams of one player (a player on their own) against bigger ones.
+  const teams = [{ name: "Solo", players: 1 }, { name: "Trio", players: 3 }, { name: "Duo", players: 2 }, { name: "One", players: 1 }];
+  await host.send("reset");
+  await host.send("create", { ...TIE, teams });
+  const phones = host.last.teams.map((t) => client(`code=${t.code}`));
+  await host.until((m) => m.teams.every((t) => t.online));
+  await host.send("tiebreak"); // not before the end of the game
+  expect(host.last.phase).toBe("lobby");
+  await oneRound(host);
+  expect(host.last).toMatchObject({ phase: "finished", count: 10 });
+  expect(ranking(host.last.teams).map((t) => t.rank)).toEqual([1, 1, 1, 1]);
+
+  await host.send("tiebreak");
+  expect(host.last).toMatchObject({ phase: "ready", duel: 1, count: 10 });
+  expect(host.last.teams.map((t) => t.duel)).toEqual([true, true, true, true]);
+  // Four options, one try each: exactly one of the four is the right title, and it ends the clip as soon as it is sent.
+  const options = await duelClip(host, phones[0]);
+  let sent = 0;
+  for (; sent < 4 && host.last.phase !== "revealed"; sent++) await phones[sent].send("submit", { title: options[sent] });
+  const winner = sent - 1;
+  expect(host.last).toMatchObject({ phase: "revealed", winner });
+  expect(host.last.teams.map((t) => t.marks.title)).toEqual([0, 1, 2, 3].map((i) => i === winner));
+  expect(host.last.teams.map((t) => t.score)).toEqual([0, 0, 0, 0]); // a tie-break gives no point
+  // Refereeing: the point is refused, so nobody has found it, and another clip is played.
+  await host.send("toggle", { team: winner, field: "artist" }); // only the title counts
+  await host.send("toggle", { team: winner, field: "title" });
+  expect(host.last.winner).toBeUndefined();
+  await host.send("next");
+  expect(host.last).toMatchObject({ phase: "ready", duel: 2 });
+
+  // One try: neither a second answer nor an edit. A draft that was never sent does not count.
+  const again = await duelClip(host, phones[0]);
+  await phones[1].send("draft", { title: again[0] });
+  await host.send("skip");
+  await host.until((m) => m.phase === "revealed", 1000);
+  expect(host.last.teams[1]).toMatchObject({ submitted: false, marks: { title: false } });
+  expect(host.last.teams[1].answer.title ?? "").toBe("");
+  await host.send("toggle", { team: 1, field: "title" }); // refereeing: given by the host
+  await host.send("next");
+  expect(host.last.phase).toBe("finished");
+  expect(ranking(host.last.teams).map((t) => [t.name, t.rank, t.score])).toEqual([["Trio", 1, 0], ["Solo", 2, 0], ["Duo", 2, 0], ["One", 2, 0]]);
+  await host.send("tiebreak"); // decided: no other one
+  expect(host.last.phase).toBe("finished");
+
+  const saved = (await (await fetch(`${HTTP}/history`)).json()).at(-1);
+  expect(saved).toMatchObject({ count: 10, finished: true });
+  expect(saved.teams.map((t) => Boolean(t.won))).toEqual([false, true, false, false]);
+  expect(saved.rounds.map((r) => r.duel)).toEqual([undefined, [0, 1, 2, 3], [0, 1, 2, 3]]);
+  for (const c of [host, ...phones]) c.ws.close();
+}, 150_000);
+
+test("tie-break between individual players: the others watch, an absent one holds up nobody", async () => {
+  const host = client("host");
+  await host.until((m) => m.phase);
+  await host.send("reset");
+  await host.send("create", { ...TIE, solo: true });
+  const phones = [];
+  for (const name of ["Ana", "Bob", "Cleo"]) {
+    const phone = client("code=");
+    await phone.until((m) => m.solo);
+    await phone.send("enter", { name });
+    phones.push(phone);
+  }
+  await oneRound(host, [0, 1]); // Ana and Bob are tied for first place, Cleo is behind
+  expect(ranking(host.last.teams).map((t) => [t.name, t.rank])).toEqual([["Ana", 1], ["Bob", 1], ["Cleo", 3]]);
+
+  await host.send("tiebreak");
+  expect(host.last.teams.map((t) => t.duel)).toEqual([true, true, false]);
+  await phones[2].until((m) => m.duel === 1);
+  expect(phones[2].last.teams[2].duel).toBe(false);
+  const stranger = client("code=");
+  await stranger.until((m) => m.solo);
+  await stranger.send("enter", { name: "Dan" });
+  expect(stranger.last).toEqual({ type: "refused", error: ["error.wait"] });
+
+  phones[1].ws.close(); // Bob leaves
+  await host.until((m) => !m.teams[1].online);
+  const options = await duelClip(host, phones[0]);
+  await phones[2].send("submit", { title: options[0] }); // not in the tie-break
+  expect(host.last.teams[2].submitted).toBe(false);
+  await phones[0].send("submit", { title: options[0] });
+  // Right: over at once. Wrong: Bob being away, everyone has answered and the host can reveal.
+  if (host.last.phase !== "revealed") {
+    expect(host.last.done).toBe(true);
+    await phones[0].send("edit");
+    await phones[0].send("submit", { title: options[1] });
+    await host.send("reveal");
+  }
+  expect(host.last.phase).toBe("revealed");
+  expect(host.last.teams[0].answer.title).toBe(options[0]); // the first answer stands
+  await host.send("finish"); // "End the game" keeps whatever the clip decided
+  const first = ranking(host.last.teams).filter((t) => t.rank === 1).map((t) => t.name);
+  expect(first).toEqual(host.log.findLast((m) => m.phase === "revealed").winner === 0 ? ["Ana"] : ["Ana", "Bob"]);
+  for (const c of [host, stranger, phones[0], phones[2]]) c.ws.close();
+}, 150_000);
 
 test("image round: served during the round only, without giving anything away", async () => {
   const host = client("host");

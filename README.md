@@ -89,7 +89,7 @@ tubes
 1. The main screen opens in your browser. Put it on the TV if you can: the sound comes from there.
 2. Choose teams, genres and difficulty, then **Create the game**.
 3. Each team scans its QR code. If your computer asks whether to accept incoming connections, say yes: that is what lets the phones in.
-4. **Start**, listen, answer. Artist, title and year are worth one point each.
+4. **Start**, listen, answer. Artist, title and year are worth one point each. A tie for first place? Press **Tie-break** on the podium: only the tied players or teams answer, with one try per round, and the first to send the right title wins.
 
 Keep the terminal window open while you play: closing it stops the game.
 
