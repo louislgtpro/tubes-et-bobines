@@ -30,7 +30,7 @@
 ## 功能
 
 - **9,867 道題目**：1960 年至今、橫跨 16 種類型的 6,221 首歌曲、1,360 段影視音樂、1,543 張電影圖片和 743 段影片片段。約四分之一的歌曲是法語歌。
-- **手機不必安裝任何東西**，也不用註冊帳號：玩家掃描 QR Code 就行。
+- **手機不必安裝任何東西**，也不用註冊帳號：玩家掃描 QR Code 即可。
 - **團體賽或個人賽**，最多 6 隊或 12 位玩家。
 - **填充題**（容許拼字錯誤）或**選擇題**。
 - **五種難度**，從「簡單」到「從出生就被關在 24 小時放歌的房間裡」。
@@ -49,7 +49,7 @@
 
 ## 安裝
 
-你需要一台電腦、網際網路連線，以及一個與手機共用的 Wi-Fi 網路。
+您需要一台電腦、網際網路連線，以及一個與手機共用的 Wi-Fi 網路。
 
 **macOS 和 Linux**
 
@@ -63,7 +63,7 @@ curl -fsSL https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/i
 irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.ps1 | iex
 ```
 
-指令碼會先說明要執行哪些動作，等你同意後才繼續。它會安裝：
+指令碼會先說明要執行哪些動作，等您同意後才繼續。它會安裝：
 
 | | macOS、Linux | Windows |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.
 | `tubes` 指令 | `~/.local/bin` | `%LOCALAPPDATA%\tubes-et-bobines\bin` |
 | [Bun](https://bun.sh)（若尚未安裝）：執行遊戲的程式 | `~/.bun` | `%USERPROFILE%\.bun` |
 
-你可以先檢視指令碼：[install.sh](../install.sh)、[install.ps1](../install.ps1)。
+您可以先檢視指令碼：[install.sh](../install.sh)、[install.ps1](../install.ps1)。
 
 <a id="optional-programs"></a>
 
@@ -94,7 +94,7 @@ irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.
 tubes
 ```
 
-1. 主控螢幕會在瀏覽器中開啟。可以的話，把它放到電視上：聲音會從那裡播出。
+1. 主控螢幕會在瀏覽器中開啟。可以的話，請把它放到電視上：聲音會從那裡播出。
 2. 選擇隊伍、類型和難度，然後按**建立遊戲**。
 3. 每隊掃描自己的 QR Code。如果電腦詢問是否接受傳入連線，請選擇允許：這樣手機才能連進來。
 4. 按**開始**，仔細聽，然後作答。歌手、歌名和年份各得 1 分。第一名並列時，在最終排名畫面按**加賽**：只有並列的玩家或隊伍作答，每題只能作答一次，最先答對歌名或片名者獲勝。
@@ -118,7 +118,7 @@ tubes
 
 ## 解除安裝
 
-刪除遊戲資料夾和 `tubes` 指令即可。該資料夾裡也存有你的遊戲紀錄（`history.json`）。
+刪除遊戲資料夾和 `tubes` 指令即可。該資料夾裡也存有您的遊戲紀錄（`history.json`）。
 
 ```bash
 rm -r ~/.tubes-et-bobines ~/.local/bin/tubes
@@ -216,8 +216,8 @@ bun tubes.js
 ### 參與貢獻
 
 - **年份錯了、題目分錯類型，或正確答案被判錯**？[提出 issue](https://github.com/louislgtpro/tubes-et-bobines/issues)。
-- **翻譯讀起來不順**？請修改 `lang/` 裡的檔案，或 `docs/` 裡你所用語言的 README。這些譯文尚未經母語人士校對，非常歡迎指正。
-- **想新增語言**？複製 `lang/en.json` 並翻譯，把該語言加到 `public/i18n.js`，將本 README 翻譯後放進 `docs/`，然後執行 `bun test tests/lang.test.js`。
+- **翻譯讀起來不順**？請修改 `lang/` 裡的檔案，或 `docs/` 裡您所用語言的 README。這些譯文尚未經母語人士校對，非常歡迎指正。
+- **想新增語言**？請複製 `lang/en.json` 並翻譯，把該語言加到 `public/i18n.js`，將本 README 翻譯後放進 `docs/`，然後執行 `bun test tests/lang.test.js`。
 - **還有其他意見回饋**？請寄信至 llegoutpro@gmail.com。
 
 各版本的變更內容列於 [CHANGELOG.md](../CHANGELOG.md)。

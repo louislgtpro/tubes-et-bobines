@@ -29,6 +29,22 @@ for (const lang of Object.keys(LANGUAGES))
     }
   });
 
+// Every language addresses the reader politely. Only pronouns and endings can be spotted: familiar verb forms need a reader.
+const FAMILIAR = {
+  fr: /(?<!\p{L})(tu|toi|ton|ta|tes|te)(?!\p{L})|(?<!\p{L})t['’](?=\p{L})/giu,
+  de: /(?<!\p{L})(du|dich|dir|dein(e[mnrs]?)?|euch|euer|eure[mnrs]?)(?![\p{L}=])/giu,
+  es: /(?<!\p{L})(tú|tu|tus|te|ti|contigo|vosotros|vuestr[oa]s?)(?!\p{L})/giu,
+  it: /(?<!\p{L})(tu|tuo|tua|tuoi|tue|ti)(?!\p{L})/giu,
+  id: /(?<!\p{L})(kamu|kalian|\p{L}+mu)(?<!tamu|temu)(?!\p{L})/giu,
+  "zh-Hans": /[你妳]/g,
+  "zh-Hant": /[你妳]/g,
+};
+
+test("the reader is never addressed in the familiar form, in the game or in the READMEs", () => {
+  for (const [code, familiar] of Object.entries(FAMILIAR))
+    for (const path of [`lang/${code}.json`, `docs/README.${code}.md`]) expect([path, read(path).match(familiar)]).toEqual([path, null]);
+});
+
 test("every sentence the game asks for exists, and none is left unused", () => {
   const sources = ["public/host.html", "public/play.html", "public/host.js", "public/play.js", "public/common.js", "src/server.js", "tubes.js"].map(read).join("\n");
   const asked = [...sources.matchAll(/\{\{([\w.]+)\}\}|\b(?:t|rich|local)\("([\w.]+)"|\["(error\.\w+)"/g)].map((m) => m[1] ?? m[2] ?? m[3]);

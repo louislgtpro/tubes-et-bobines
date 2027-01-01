@@ -6,7 +6,7 @@
 
 # Tubes & Bobines
 
-**Kuis musik, film, dan TV untuk ruang keluargamu.**<br>
+**Kuis musik, film, dan TV untuk ruang keluarga Anda.**<br>
 Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 
 [![Rilis](https://img.shields.io/github/v/release/louislgtpro/tubes-et-bobines?color=ff6f59)](https://github.com/louislgtpro/tubes-et-bobines/releases/latest)
@@ -34,7 +34,7 @@ Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 - **Tim atau perorangan**, hingga 6 tim atau 12 pemain.
 - **Jawaban tertulis**, dengan toleransi terhadap salah eja, atau **pilihan ganda**.
 - **Lima tingkat kesulitan**, dari “Mudah” hingga “Sejak lahir dikurung di kamar, musik nonstop 24 jam”.
-- **Aturanmu sendiri**: tahun, genre, jumlah ronde, serta durasi cuplikan dan waktu menjawab.
+- **Aturan Anda sendiri**: tahun, genre, jumlah ronde, serta durasi cuplikan dan waktu menjawab.
 - **Dua belas bahasa**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Setiap perangkat mengikuti bahasanya sendiri. Film dan serial memakai judul bahasa Inggrisnya, atau judul aslinya dalam bahasa pembuatannya: film Prancis tetap memakai judul Prancisnya di perangkat yang disetel ke bahasa Prancis.
 - **Pemain dengan 4G / 5G** bisa bergabung lewat alamat sementara yang bisa dilindungi kata sandi.
 - **Kendali dari tablet**, riwayat game, tawaran pembaruan saat game dimulai.
@@ -49,7 +49,7 @@ Satu komputer memutar cuplikannya, semua orang menjawab di ponsel masing-masing.
 
 ## Instalasi
 
-Kamu memerlukan komputer, koneksi internet, dan jaringan Wi-Fi yang juga dipakai ponsel.
+Anda memerlukan komputer, koneksi internet, dan jaringan Wi-Fi yang juga dipakai ponsel.
 
 **macOS dan Linux**
 
@@ -63,7 +63,7 @@ curl -fsSL https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/i
 irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.ps1 | iex
 ```
 
-Skrip memberi tahu apa yang akan dilakukannya dan menunggu persetujuanmu. Skrip ini memasang:
+Skrip memberi tahu apa yang akan dilakukannya dan menunggu persetujuan Anda. Skrip ini memasang:
 
 | | macOS, Linux | Windows |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Skrip memberi tahu apa yang akan dilakukannya dan menunggu persetujuanmu. Skrip 
 | Perintah `tubes` | `~/.local/bin` | `%LOCALAPPDATA%\tubes-et-bobines\bin` |
 | [Bun](https://bun.sh), jika belum ada: program yang menjalankan game | `~/.bun` | `%USERPROFILE%\.bun` |
 
-Kamu bisa membaca skripnya lebih dulu: [install.sh](../install.sh), [install.ps1](../install.ps1).
+Anda bisa membaca skripnya lebih dulu: [install.sh](../install.sh), [install.ps1](../install.ps1).
 
 <a id="optional-programs"></a>
 
@@ -94,7 +94,7 @@ Game tetap berjalan tanpa program ini. Pasang, lalu mulai ulang game.
 tubes
 ```
 
-1. Layar utama terbuka di browser. Kalau bisa, tampilkan di TV: suaranya keluar dari sana.
+1. Layar utama terbuka di browser. Jika bisa, tampilkan di TV: suaranya keluar dari sana.
 2. Pilih tim, genre, dan tingkat kesulitan, lalu klik **Buat game**.
 3. Setiap tim memindai kode QR-nya. Jika komputer bertanya apakah akan menerima koneksi masuk, jawab ya: itulah yang membuat ponsel bisa masuk.
 4. **Mulai**, dengarkan, jawab. Artis, judul, dan tahun masing-masing bernilai satu poin. Seri di posisi pertama? Klik **Babak penentuan** di podium: hanya pemain atau tim yang seri yang menjawab, satu kesempatan per ronde, dan yang paling cepat mengirim judul yang benar menang.
@@ -112,7 +112,7 @@ Biarkan jendela terminal terbuka selama bermain: jika ditutup, game akan berhent
 
 ## Pembaruan
 
-Jika ada versi baru, game memberi tahu saat dimulai: ketik <kbd>U</kbd> lalu tekan <kbd>Enter</kbd> untuk memasangnya, atau cukup tekan <kbd>Enter</kbd> untuk main. Riwayat game tetap tersimpan. Jika unduhan gagal, versi yang terpasang tidak berubah.
+Jika ada versi baru, game memberi tahu saat dimulai: ketik <kbd>U</kbd> lalu tekan <kbd>Enter</kbd> untuk memasangnya, atau cukup tekan <kbd>Enter</kbd> untuk bermain. Riwayat game tetap tersimpan. Jika unduhan gagal, versi yang terpasang tidak berubah.
 
 <a id="uninstall"></a>
 
@@ -216,7 +216,7 @@ Tanpa dependensi, tidak ada yang perlu di-build. `bun test` memainkan game sungg
 ### Berkontribusi
 
 - **Tahunnya salah, judul masuk genre yang keliru, jawaban benar ditolak?** [Buat issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
-- **Terjemahannya kaku?** Edit file di `lang/`, atau README dalam bahasamu di `docs/`. Semua terjemahan belum diperiksa oleh penutur asli, jadi koreksi sangat diharapkan.
+- **Terjemahannya kaku?** Edit file di `lang/`, atau README dalam bahasa Anda di `docs/`. Semua terjemahan belum diperiksa oleh penutur asli, jadi koreksi sangat diharapkan.
 - **Bahasa baru?** Salin `lang/en.json`, terjemahkan, tambahkan bahasa tersebut ke `public/i18n.js`, taruh terjemahan README ini di `docs/`, lalu jalankan `bun test tests/lang.test.js`.
 - **Ada masukan lain?** Kirim email ke llegoutpro@gmail.com.
 

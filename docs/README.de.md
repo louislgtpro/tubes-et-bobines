@@ -21,7 +21,7 @@ Ein Computer spielt die Ausschnitte ab, alle antworten auf ihrem Handy.
 </div>
 
 > [!IMPORTANT]
-> **Nur für den privaten Gebrauch.** Spielt zu Hause, kostenlos, mit Familie und Freunden. Nicht in der Öffentlichkeit, in Lokalen, auf Veranstaltungen, in Streams oder zu Erwerbszwecken.
+> **Nur für den privaten Gebrauch.** Spielen Sie zu Hause, kostenlos, mit Familie und Freunden. Nicht in der Öffentlichkeit, in Lokalen, auf Veranstaltungen, in Streams oder zu Erwerbszwecken.
 >
 > **Deezer könnte seine öffentliche API** im Januar 2027 schließen. Songs und Filmmusik ließen sich dann nicht mehr abspielen. Einzelheiten zu beidem stehen unter [Rechtliches](#legal).
 
@@ -34,7 +34,7 @@ Ein Computer spielt die Ausschnitte ab, alle antworten auf ihrem Handy.
 - **In Teams oder einzeln**, bis zu 6 Teams oder 12 Personen.
 - **Eingetippte Antworten**, bei denen Rechtschreibfehler verziehen werden, oder **Multiple Choice**.
 - **Fünf Schwierigkeitsstufen**, von „Leicht“ bis „Von Geburt an mit Dauerbeschallung eingesperrt“.
-- **Eure Regeln**: Zeitraum, Genres, Anzahl der Runden, Länge der Ausschnitte und der Antwortzeit.
+- **Ihre Regeln**: Zeitraum, Genres, Anzahl der Runden, Länge der Ausschnitte und der Antwortzeit.
 - **Zwölf Sprachen**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Jedes Gerät nutzt seine eigene. Filme und Serien laufen unter ihrem englischen Titel oder unter ihrem Originaltitel in der Sprache, in der sie gedreht wurden: Ein französischer Film behält auf einem auf Französisch eingestellten Gerät seinen französischen Titel.
 - **Wer über 4G / 5G mitspielt**, kommt über eine temporäre Adresse dazu, die sich mit einem Passwort schützen lässt.
 - **Steuerung per Tablet**, Liste früherer Spiele, Update-Angebot beim Start.
@@ -49,7 +49,7 @@ Ein Computer spielt die Ausschnitte ab, alle antworten auf ihrem Handy.
 
 ## Installation
 
-Du brauchst einen Computer, eine Internetverbindung und ein WLAN, das auch die Handys nutzen.
+Sie brauchen einen Computer, eine Internetverbindung und ein WLAN, das auch die Handys nutzen.
 
 **macOS und Linux**
 
@@ -63,7 +63,7 @@ curl -fsSL https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/i
 irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.ps1 | iex
 ```
 
-Das Skript sagt, was es tun wird, und wartet auf deine Bestätigung. Es installiert:
+Das Skript sagt, was es tun wird, und wartet auf Ihre Bestätigung. Es installiert:
 
 | | macOS, Linux | Windows |
 | --- | --- | --- |
@@ -71,13 +71,13 @@ Das Skript sagt, was es tun wird, und wartet auf deine Bestätigung. Es installi
 | Den Befehl `tubes` | `~/.local/bin` | `%LOCALAPPDATA%\tubes-et-bobines\bin` |
 | [Bun](https://bun.sh), falls es fehlt: das Programm, das das Spiel ausführt | `~/.bun` | `%USERPROFILE%\.bun` |
 
-Du kannst die Skripte vorher lesen: [install.sh](../install.sh), [install.ps1](../install.ps1).
+Sie können die Skripte vorher lesen: [install.sh](../install.sh), [install.ps1](../install.ps1).
 
 <a id="optional-programs"></a>
 
 ### Optionale Programme
 
-Das Spiel funktioniert auch ohne sie. Installiere sie und starte das Spiel dann neu.
+Das Spiel funktioniert auch ohne sie. Installieren Sie sie und starten Sie das Spiel dann neu.
 
 | | Film- und Serienausschnitte | Mitspielen über 4G / 5G |
 | --- | --- | --- |
@@ -94,12 +94,12 @@ Das Spiel funktioniert auch ohne sie. Installiere sie und starte das Spiel dann 
 tubes
 ```
 
-1. Der Hauptbildschirm öffnet sich im Browser. Zeig ihn möglichst auf dem Fernseher: Von dort kommt der Ton.
-2. Wähle Teams, Genres und Schwierigkeit und klicke dann auf **Spiel erstellen**.
-3. Jedes Team scannt seinen QR-Code. Falls der Computer fragt, ob eingehende Verbindungen angenommen werden sollen, sag Ja: Nur so kommen die Handys ins Spiel.
-4. **Start**, zuhören, antworten. Interpret, Titel und Jahr bringen je einen Punkt. Gleichstand an der Spitze? Klicke bei der Siegerehrung auf **Stechen**: Nur die gleichauf liegenden Personen oder Teams antworten, mit einem Versuch pro Runde, und wer zuerst den richtigen Titel sendet, gewinnt.
+1. Der Hauptbildschirm öffnet sich im Browser. Zeigen Sie ihn möglichst auf dem Fernseher: Von dort kommt der Ton.
+2. Wählen Sie Teams, Genres und Schwierigkeit und klicken Sie dann auf **Spiel erstellen**.
+3. Jedes Team scannt seinen QR-Code. Falls der Computer fragt, ob eingehende Verbindungen angenommen werden sollen, sagen Sie Ja: Nur so kommen die Handys ins Spiel.
+4. **Start**, zuhören, antworten. Interpret, Titel und Jahr bringen je einen Punkt. Gleichstand an der Spitze? Klicken Sie bei der Siegerehrung auf **Stechen**: Nur die gleichauf liegenden Personen oder Teams antworten, mit einem Versuch pro Runde, und wer zuerst den richtigen Titel sendet, gewinnt.
 
-Lass das Terminalfenster beim Spielen offen: Wenn du es schließt, endet das Spiel.
+Lassen Sie das Terminalfenster beim Spielen offen: Wenn Sie es schließen, endet das Spiel.
 
 | Befehl | |
 | --- | --- |
@@ -112,13 +112,13 @@ Lass das Terminalfenster beim Spielen offen: Wenn du es schließt, endet das Spi
 
 ## Aktualisieren
 
-Gibt es eine neue Version, meldet das Spiel das beim Start: Zum Installieren <kbd>U</kbd> eingeben und <kbd>Enter</kbd> drücken, zum Spielen einfach nur <kbd>Enter</kbd>. Die früheren Spiele bleiben erhalten. Schlägt der Download fehl, bleibt deine aktuelle Version unverändert.
+Gibt es eine neue Version, meldet das Spiel das beim Start: Zum Installieren <kbd>U</kbd> eingeben und <kbd>Enter</kbd> drücken, zum Spielen einfach nur <kbd>Enter</kbd>. Die früheren Spiele bleiben erhalten. Schlägt der Download fehl, bleibt Ihre aktuelle Version unverändert.
 
 <a id="uninstall"></a>
 
 ## Deinstallation
 
-Lösche den Spielordner und den Befehl `tubes`. Der Ordner enthält auch die früheren Spiele (`history.json`).
+Löschen Sie den Spielordner und den Befehl `tubes`. Der Ordner enthält auch die früheren Spiele (`history.json`).
 
 ```bash
 rm -r ~/.tubes-et-bobines ~/.local/bin/tubes
@@ -134,7 +134,7 @@ Remove-Item -Recurse "$env:LOCALAPPDATA\tubes-et-bobines"
 
 ## Konfiguration
 
-Die meisten Einstellungen findest du auf dem Hauptbildschirm hinter dem Zahnradsymbol: Sprache, Zugriff über 4G / 5G, QR-Code für das WLAN, Steuerung mit einem anderen Gerät.
+Die meisten Einstellungen finden Sie auf dem Hauptbildschirm hinter dem Zahnradsymbol: Sprache, Zugriff über 4G / 5G, QR-Code für das WLAN, Steuerung mit einem anderen Gerät.
 
 Den Rest decken einige Umgebungsvariablen ab:
 
@@ -150,7 +150,7 @@ PORT=3000 tubes
 ```
 
 > [!NOTE]
-> Der Zugriff über 4G / 5G öffnet über Cloudflare eine temporäre Internetadresse, die mit dem Spiel geschlossen wird. Lege ein Passwort fest: Ohne Passwort kann jeder beitreten, der die Adresse hat.
+> Der Zugriff über 4G / 5G öffnet über Cloudflare eine temporäre Internetadresse, die mit dem Spiel geschlossen wird. Legen Sie ein Passwort fest: Ohne Passwort kann jeder beitreten, der die Adresse hat.
 
 <a id="troubleshooting"></a>
 
@@ -159,7 +159,7 @@ PORT=3000 tubes
 <details>
 <summary><b>Ein Handy kann die Seite nicht öffnen</b></summary>
 
-Prüfe, ob es im selben WLAN wie der Computer ist und nicht in einem Gastnetzwerk, das Geräte oft voneinander trennt. Auch ein VPN auf dem Handy oder auf dem Computer kann die Verbindung blockieren. Funktioniert die Adresse mit der Endung `.local` nicht, nimm die darunter angezeigte mit Zahlen.
+Prüfen Sie, ob es im selben WLAN wie der Computer ist und nicht in einem Gastnetzwerk, das Geräte oft voneinander trennt. Auch ein VPN auf dem Handy oder auf dem Computer kann die Verbindung blockieren. Funktioniert die Adresse mit der Endung `.local` nicht, nehmen Sie die darunter angezeigte mit Zahlen.
 </details>
 
 <details>
@@ -171,7 +171,7 @@ Der übliche Port ist belegt oder reserviert. Alles funktioniert wie gewohnt, un
 <details>
 <summary><b>Ein Ausschnitt lädt nicht</b></summary>
 
-Klicke auf **Erneut laden**. Die Ausschnitte kommen während des Spiels aus dem Internet, prüfe also die Verbindung. Mit **Runde überspringen** geht es weiter.
+Klicken Sie auf **Erneut laden**. Die Ausschnitte kommen während des Spiels aus dem Internet, prüfen Sie also die Verbindung. Mit **Runde überspringen** geht es weiter.
 
 Fällt Deezer selbst aus, ersetzt **Ohne Deezer spielen** die Songs und die Filmmusik durch Filmbilder und Videoausschnitte, sofern **Filme & Serien** Teil des Spiels ist. Siehe auch [den Hinweis zu Deezer](#legal).
 </details>
@@ -185,7 +185,7 @@ FFmpeg fehlt: siehe [Optionale Programme](#optional-programs).
 <details>
 <summary><b><code>tubes</code>: Befehl nicht gefunden</b></summary>
 
-Öffne ein neues Terminalfenster. Falls das nicht reicht, füge `~/.local/bin` zu deinem `PATH` hinzu.
+Öffnen Sie ein neues Terminalfenster. Falls das nicht reicht, fügen Sie `~/.local/bin` zu Ihrem `PATH` hinzu.
 </details>
 
 <a id="development"></a>
@@ -215,10 +215,10 @@ Keine Abhängigkeiten, kein Build-Schritt. `bun test` spielt in etwa einer Minut
 
 ### Mitmachen
 
-- **Ein falsches Jahr, ein Titel im falschen Genre, eine richtige Antwort abgelehnt?** [Eröffne ein Issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
-- **Eine holprige Übersetzung?** Bearbeite die Datei in `lang/` oder das README in deiner Sprache in `docs/`. Die Übersetzungen wurden noch nicht von Muttersprachlern gegengelesen, Korrekturen sind also sehr willkommen.
-- **Eine neue Sprache?** Kopiere `lang/en.json`, übersetze die Datei, trage die Sprache in `public/i18n.js` ein, lege eine Übersetzung dieses README in `docs/` ab und führe dann `bun test tests/lang.test.js` aus.
-- **Sonstiges Feedback?** Schreib an llegoutpro@gmail.com.
+- **Ein falsches Jahr, ein Titel im falschen Genre, eine richtige Antwort abgelehnt?** [Eröffnen Sie ein Issue](https://github.com/louislgtpro/tubes-et-bobines/issues).
+- **Eine holprige Übersetzung?** Bearbeiten Sie die Datei in `lang/` oder das README in Ihrer Sprache in `docs/`. Die Übersetzungen wurden noch nicht von Muttersprachlern gegengelesen, Korrekturen sind also sehr willkommen.
+- **Eine neue Sprache?** Kopieren Sie `lang/en.json`, übersetzen Sie die Datei, tragen Sie die Sprache in `public/i18n.js` ein, legen Sie eine Übersetzung dieses README in `docs/` ab und führen Sie dann `bun test tests/lang.test.js` aus.
+- **Sonstiges Feedback?** Schreiben Sie an llegoutpro@gmail.com.
 
 Die Änderungen jeder Version stehen in [CHANGELOG.md](../CHANGELOG.md).
 

@@ -49,7 +49,7 @@
 
 ## 安装
 
-你需要一台电脑、互联网连接，以及一个与手机共用的 Wi-Fi 网络。
+您需要一台电脑、互联网连接，以及一个与手机共用的 Wi-Fi 网络。
 
 **macOS 和 Linux**
 
@@ -63,7 +63,7 @@ curl -fsSL https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/i
 irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.ps1 | iex
 ```
 
-脚本会先说明将要执行的操作，等你确认后才继续。它会安装：
+脚本会先说明将要执行的操作，等您确认后才继续。它会安装：
 
 | | macOS、Linux | Windows |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.
 | `tubes` 命令 | `~/.local/bin` | `%LOCALAPPDATA%\tubes-et-bobines\bin` |
 | [Bun](https://bun.sh)（若尚未安装）：运行游戏的程序 | `~/.bun` | `%USERPROFILE%\.bun` |
 
-你可以先查看脚本：[install.sh](../install.sh)、[install.ps1](../install.ps1)。
+您可以先查看脚本：[install.sh](../install.sh)、[install.ps1](../install.ps1)。
 
 <a id="optional-programs"></a>
 
@@ -94,7 +94,7 @@ irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.
 tubes
 ```
 
-1. 主控屏幕会在浏览器中打开。条件允许的话，把它放到电视上：声音从那里播放。
+1. 主控屏幕会在浏览器中打开。条件允许的话，请把它放到电视上：声音从那里播放。
 2. 选择队伍、类型和难度，然后点**创建游戏**。
 3. 每队扫描自己的二维码。如果电脑询问是否接受传入连接，请选择允许：这样手机才能连进来。
 4. 点**开始**，仔细听，然后作答。歌手、歌名和年份各计 1 分。第一名并列时，在最终排名画面点**加赛**：只有并列的玩家或队伍作答，每题只能答一次，最先答对歌名或片名者获胜。
@@ -118,7 +118,7 @@ tubes
 
 ## 卸载
 
-删除游戏文件夹和 `tubes` 命令即可。该文件夹中还包含你的游戏记录（`history.json`）。
+删除游戏文件夹和 `tubes` 命令即可。该文件夹中还包含您的游戏记录（`history.json`）。
 
 ```bash
 rm -r ~/.tubes-et-bobines ~/.local/bin/tubes
@@ -216,8 +216,8 @@ bun tubes.js
 ### 参与贡献
 
 - **年份错了、题目分错类型，或正确答案被判错**？[提交议题（issue）](https://github.com/louislgtpro/tubes-et-bobines/issues)。
-- **翻译得不自然**？请修改 `lang/` 中的文件，或 `docs/` 中你所用语言的 README。这些译文尚未经母语者校对，非常欢迎指正。
-- **想添加新语言**？复制 `lang/en.json` 并翻译，把该语言添加到 `public/i18n.js`，将本 README 翻译后放入 `docs/`，然后运行 `bun test tests/lang.test.js`。
+- **翻译得不自然**？请修改 `lang/` 中的文件，或 `docs/` 中您所用语言的 README。这些译文尚未经母语者校对，非常欢迎指正。
+- **想添加新语言**？请复制 `lang/en.json` 并翻译，把该语言添加到 `public/i18n.js`，将本 README 翻译后放入 `docs/`，然后运行 `bun test tests/lang.test.js`。
 - **还有其他反馈**？请发邮件至 llegoutpro@gmail.com。
 
 各版本的变更记录见 [CHANGELOG.md](../CHANGELOG.md)。

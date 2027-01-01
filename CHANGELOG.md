@@ -2,6 +2,10 @@
 
 The number comes from `package.json`. Every version published since 2.4.0 has its git tag (`vX.Y.Z`); earlier versions were published from a previous private repository.
 
+## 2.6.1 (2027-01-01)
+
+- **Polite address in every language**: the game and the READMEs now speak to you politely, with *vous* in French, *Sie* in German, *usted* in Spanish, *Lei* in Italian, *Anda* in Indonesian and *您* in Chinese. Russian, Hindi, Brazilian Portuguese (*você*) and Arabic already did. Short button labels keep the usual form of each language.
+
 ## 2.6.0 (2027-01-01)
 
 - **Tie-break**: when a game ends with a tie for first place, the podium offers a **Tie-break** button next to **New game**. Only the tied players or teams answer, and the first to send the right title wins. Everyone gets one try per round, and another clip is played if nobody finds it. Scores do not change: the winner simply ranks first. You can also keep the tie.

@@ -21,7 +21,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 </div>
 
 > [!IMPORTANT]
-> **Solo para uso privado.** Juega en casa, de forma gratuita, en familia o entre amistades. No en público, en un local, en un evento, en una transmisión en directo ni con ánimo de lucro.
+> **Solo para uso privado.** Juegue en casa, de forma gratuita, en familia o entre amistades. No en público, en un local, en un evento, en una transmisión en directo ni con ánimo de lucro.
 >
 > **Deezer podría cerrar su API pública** en enero de 2027. Las canciones y la música de cine dejarían entonces de sonar. Los detalles sobre ambos puntos están en el [Aviso legal](#legal).
 
@@ -34,7 +34,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 - **Por equipos o individual**, hasta 6 equipos o 12 participantes.
 - **Respuesta escrita**, con tolerancia a las faltas de ortografía, u **opción múltiple**.
 - **Cinco niveles de dificultad**, desde «Fácil» hasta «Bajo llave y con música 24/7 desde la cuna».
-- **Tus reglas**: años, géneros, número de rondas, duración de los clips y del tiempo de respuesta.
+- **Usted pone las reglas**: años, géneros, número de rondas, duración de los clips y del tiempo de respuesta.
 - **Doce idiomas**: English, Français, Español, Deutsch, Italiano, Português (Brasil), Bahasa Indonesia, Русский, العربية, हिन्दी, 简体中文, 繁體中文. Cada dispositivo usa el suyo. Las películas y las series aparecen con su título en inglés, o con su título original en el idioma en el que se rodaron: una película francesa conserva su título francés en un dispositivo configurado en francés.
 - **Quienes usen 4G / 5G** pueden unirse mediante una dirección temporal, que se puede proteger con contraseña.
 - **Control desde una tableta**, historial de partidas y actualizaciones que se ofrecen al arrancar.
@@ -49,7 +49,7 @@ Un ordenador reproduce los clips y cada participante responde desde su teléfono
 
 ## Instalación
 
-Necesitas un ordenador, conexión a Internet y una red Wi-Fi compartida con los teléfonos.
+Necesita un ordenador, conexión a Internet y una red Wi-Fi compartida con los teléfonos.
 
 **macOS y Linux**
 
@@ -63,7 +63,7 @@ curl -fsSL https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/i
 irm https://raw.githubusercontent.com/louislgtpro/tubes-et-bobines/main/install.ps1 | iex
 ```
 
-El script explica lo que va a hacer y espera tu confirmación. Instala:
+El script explica lo que va a hacer y espera su confirmación. Instala:
 
 | | macOS, Linux | Windows |
 | --- | --- | --- |
@@ -71,20 +71,20 @@ El script explica lo que va a hacer y espera tu confirmación. Instala:
 | El comando `tubes` | `~/.local/bin` | `%LOCALAPPDATA%\tubes-et-bobines\bin` |
 | [Bun](https://bun.sh), si no está instalado: el programa que ejecuta el juego | `~/.bun` | `%USERPROFILE%\.bun` |
 
-Puedes leer antes los scripts: [install.sh](../install.sh), [install.ps1](../install.ps1).
+Puede leer antes los scripts: [install.sh](../install.sh), [install.ps1](../install.ps1).
 
 <a id="optional-programs"></a>
 
 ### Programas opcionales
 
-El juego funciona sin ellos. Instálalos y reinicia el juego.
+El juego funciona sin ellos. Instálelos y reinicie el juego.
 
 | | Clips de películas y series | Participantes con 4G / 5G |
 | --- | --- | --- |
 | Programa | [FFmpeg](https://ffmpeg.org/download.html) | [cloudflared](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/downloads/) |
 | macOS, con [Homebrew](https://brew.sh) | `brew install ffmpeg` | `brew install cloudflared` |
 | Windows | `winget install Gyan.FFmpeg` | `winget install Cloudflare.cloudflared` |
-| Debian, Ubuntu | `sudo apt install ffmpeg` | consulta el enlace |
+| Debian, Ubuntu | `sudo apt install ffmpeg` | consulte el enlace |
 
 <a id="how-to-play"></a>
 
@@ -94,12 +94,12 @@ El juego funciona sin ellos. Instálalos y reinicia el juego.
 tubes
 ```
 
-1. La pantalla principal se abre en tu navegador. Si puedes, ponla en la tele: el sonido sale de ahí.
-2. Elige los equipos, los géneros y la dificultad, y pulsa **Crear partida**.
-3. Cada equipo escanea su código QR. Si tu ordenador pregunta si debe aceptar conexiones entrantes, di que sí: es lo que permite que entren los teléfonos.
-4. Pulsa **Empezar**, escucha y responde. El artista, el título y el año valen un punto cada uno. ¿Empate en el primer puesto? Pulsa **Desempate** en el podio: solo responden los participantes o equipos empatados, con un intento por ronda, y gana quien envíe primero el título correcto.
+1. La pantalla principal se abre en su navegador. Si puede, póngala en la tele: el sonido sale de ahí.
+2. Elija los equipos, los géneros y la dificultad, y pulse **Crear partida**.
+3. Cada equipo escanea su código QR. Si el ordenador pregunta si debe aceptar conexiones entrantes, diga que sí: es lo que permite que entren los teléfonos.
+4. Pulse **Empezar**, escuche y responda. El artista, el título y el año valen un punto cada uno. ¿Empate en el primer puesto? Pulse **Desempate** en el podio: solo responden los participantes o equipos empatados, con un intento por ronda, y gana quien envíe primero el título correcto.
 
-Deja abierta la ventana del terminal durante la partida: si la cierras, el juego se detiene.
+Deje abierta la ventana del terminal durante la partida: si la cierra, el juego se detiene.
 
 | Comando | |
 | --- | --- |
@@ -112,13 +112,13 @@ Deja abierta la ventana del terminal durante la partida: si la cierras, el juego
 
 ## Actualización
 
-Cuando hay una nueva versión, el juego te avisa al arrancar: escribe <kbd>U</kbd> y pulsa <kbd>Intro</kbd> para instalarla, o pulsa solo <kbd>Intro</kbd> para jugar. Tus partidas anteriores se conservan. Si la descarga falla, tu versión actual se queda como está.
+Cuando hay una nueva versión, el juego le avisa al arrancar: escriba <kbd>U</kbd> y pulse <kbd>Intro</kbd> para instalarla, o pulse solo <kbd>Intro</kbd> para jugar. Sus partidas anteriores se conservan. Si la descarga falla, su versión actual se queda como está.
 
 <a id="uninstall"></a>
 
 ## Desinstalación
 
-Elimina la carpeta del juego y el comando `tubes`. La carpeta también contiene tus partidas anteriores (`history.json`).
+Elimine la carpeta del juego y el comando `tubes`. La carpeta también contiene sus partidas anteriores (`history.json`).
 
 ```bash
 rm -r ~/.tubes-et-bobines ~/.local/bin/tubes
@@ -150,7 +150,7 @@ PORT=3000 tubes
 ```
 
 > [!NOTE]
-> El acceso por 4G / 5G abre, a través de Cloudflare, una dirección de Internet temporal que se cierra con el juego. Pon una contraseña: sin ella, cualquiera que tenga la dirección puede unirse.
+> El acceso por 4G / 5G abre, a través de Cloudflare, una dirección de Internet temporal que se cierra con el juego. Ponga una contraseña: sin ella, cualquiera que tenga la dirección puede unirse.
 
 <a id="troubleshooting"></a>
 
@@ -159,7 +159,7 @@ PORT=3000 tubes
 <details>
 <summary><b>Un teléfono no puede abrir la página</b></summary>
 
-Comprueba que esté en la misma red Wi-Fi que el ordenador, y no en una red «de invitados», que suele aislar los dispositivos. Una VPN en el teléfono o en el ordenador también puede bloquear la conexión. Si la dirección terminada en `.local` no funciona, usa la numérica que aparece debajo.
+Compruebe que esté en la misma red Wi-Fi que el ordenador, y no en una red «de invitados», que suele aislar los dispositivos. Una VPN en el teléfono o en el ordenador también puede bloquear la conexión. Si la dirección terminada en `.local` no funciona, use la numérica que aparece debajo.
 </details>
 
 <details>
@@ -171,21 +171,21 @@ El puerto habitual está ocupado o reservado. Todo funciona igual y los códigos
 <details>
 <summary><b>Un clip no se carga</b></summary>
 
-Haz clic en **Reintentar**. Los clips llegan de Internet durante la partida, así que comprueba la conexión. **Saltar esta ronda** permite seguir adelante.
+Haga clic en **Reintentar**. Los clips llegan de Internet durante la partida, así que compruebe la conexión. **Saltar esta ronda** permite seguir adelante.
 
-Si es Deezer lo que falla, **Jugar sin Deezer** sustituye las canciones y la música de cine por imágenes de películas y clips de vídeo, siempre que **Cine y TV** forme parte de la partida. Consulta también [la nota sobre Deezer](#legal).
+Si es Deezer lo que falla, **Jugar sin Deezer** sustituye las canciones y la música de cine por imágenes de películas y clips de vídeo, siempre que **Cine y TV** forme parte de la partida. Consulte también [la nota sobre Deezer](#legal).
 </details>
 
 <details>
 <summary><b>No hay clips de vídeo</b></summary>
 
-Falta FFmpeg: consulta [Programas opcionales](#optional-programs).
+Falta FFmpeg: consulte [Programas opcionales](#optional-programs).
 </details>
 
 <details>
 <summary><b><code>tubes</code>: comando no encontrado</b></summary>
 
-Abre una ventana de terminal nueva. Si no basta, añade `~/.local/bin` a tu `PATH`.
+Abra una ventana de terminal nueva. Si no basta, añada `~/.local/bin` a su `PATH`.
 </details>
 
 <a id="development"></a>
@@ -215,10 +215,10 @@ Sin dependencias y sin nada que compilar. `bun test` juega partidas reales en un
 
 ### Contribuir
 
-- **¿Un año equivocado, un título en el género que no es, una respuesta correcta rechazada?** [Abre una incidencia](https://github.com/louislgtpro/tubes-et-bobines/issues).
-- **¿Una traducción torpe?** Edita el archivo de `lang/`, o el README en tu idioma en `docs/`. Las traducciones todavía no las han revisado hablantes nativos, así que las correcciones son muy bienvenidas.
-- **¿Un idioma nuevo?** Copia `lang/en.json`, tradúcelo, añade el idioma a `public/i18n.js`, traduce este README en `docs/` y ejecuta `bun test tests/lang.test.js`.
-- **¿Algún otro comentario?** Escribe a llegoutpro@gmail.com.
+- **¿Un año equivocado, un título en el género que no es, una respuesta correcta rechazada?** [Abra una incidencia](https://github.com/louislgtpro/tubes-et-bobines/issues).
+- **¿Una traducción torpe?** Edite el archivo de `lang/`, o el README en su idioma en `docs/`. Las traducciones todavía no las han revisado hablantes nativos, así que las correcciones son muy bienvenidas.
+- **¿Un idioma nuevo?** Copie `lang/en.json`, tradúzcalo, añada el idioma a `public/i18n.js`, traduzca este README en `docs/` y ejecute `bun test tests/lang.test.js`.
+- **¿Algún otro comentario?** Escriba a llegoutpro@gmail.com.
 
 Los cambios de cada versión figuran en [CHANGELOG.md](../CHANGELOG.md).
 
@@ -232,12 +232,12 @@ Esto es una traducción: en caso de duda, prevalecerá la [versión en inglés](
 
 **Las obras.** Este repositorio no contiene ningún audio, ningún vídeo ni ninguna imagen de película. Durante una partida, el ordenador solicita fragmentos a Deezer y Apple e imágenes a TMDB. Estos contenidos pertenecen a sus titulares de derechos. El proyecto no tiene ningún acuerdo con estos servicios y no concede ningún derecho sobre sus contenidos.
 
-**Solo para uso privado.** Con la música, los fragmentos y las imágenes que carga, el juego solo debe usarse en privado: en casa, de forma gratuita, en familia o entre amistades. Todo uso en público, en un local, en un evento, en una transmisión en directo o con ánimo de lucro está prohibido sin la autorización previa de los titulares de derechos. Las condiciones de uso de Deezer, Apple y TMDB se te aplican incluso en privado, y es responsabilidad tuya cumplirlas.
+**Solo para uso privado.** Con la música, los fragmentos y las imágenes que carga, el juego solo debe usarse en privado: en casa, de forma gratuita, en familia o entre amistades. Todo uso en público, en un local, en un evento, en una transmisión en directo o con ánimo de lucro está prohibido sin la autorización previa de los titulares de derechos. Las condiciones de uso de Deezer, Apple y TMDB se le aplican incluso en privado, y le corresponde a usted cumplirlas.
 
 > [!IMPORTANT]
 > En diciembre de 2026, Deezer [escribió en una respuesta de su foro](https://web.archive.org/web/20261221073927/https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699) que el acceso sin identificación a su API pública terminaría en enero de 2027. Desde entonces, esa respuesta se ha reescrito: ahora dice que [Deezer está revisando el calendario](https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699). No están confirmados ni el cierre ni ninguna fecha. Las canciones y la música de cine, unas tres cuartas partes del catálogo, proceden de Deezer y pueden dejar de sonar sin previo aviso. Las imágenes de películas y los clips de vídeo no dependen de Deezer. Si Deezer cierra este acceso, se buscará otra fuente de música.
 
-**Datos personales.** Los nombres, las respuestas y las puntuaciones se quedan en tu ordenador. Durante una partida, Deezer, Apple y TMDB reciben solicitudes y, por tanto, tu dirección IP. Al arrancar, el juego consulta a GitHub si existe una nueva versión. Si activas el acceso por 4G / 5G, el tráfico de quienes lo usan pasa por Cloudflare.
+**Datos personales.** Los nombres, las respuestas y las puntuaciones se quedan en su ordenador. Durante una partida, Deezer, Apple y TMDB reciben solicitudes y, por tanto, ven su dirección IP. Al arrancar, el juego consulta a GitHub si existe una nueva versión. Si activa el acceso por 4G / 5G, el tráfico de quienes lo usan pasa por Cloudflare.
 
 **Créditos**
 
